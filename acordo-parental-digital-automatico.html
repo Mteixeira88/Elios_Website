@@ -1,0 +1,1413 @@
+<!DOCTYPE html>
+<html lang="pt-pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Acordo Parental Digital Online | Elios</title>
+    <meta name="description" content="Crie o seu acordo parental online. Ferramenta digital para regulação das responsabilidades parentais. Preencha grátis, pague só ao gerar o documento. Sem registo.">
+    <meta name="keywords" content="acordo parental online, regulação responsabilidades parentais, acordo parental digital, acordo parental portugal, guarda partilhada, residência alternada">
+    <meta name="theme-color" content="#3B82F6">
+    <link rel="canonical" href="https://elios.pt/acordo-parental-digital-automatico">
+    <meta property="og:title" content="Acordo Parental Digital Online | Elios">
+    <meta property="og:description" content="Crie o seu acordo parental online. Ferramenta digital para regulação das responsabilidades parentais. Preencha grátis, pague só ao gerar.">
+    <meta property="og:image" content="https://elios.pt/og-image.png">
+    <meta property="og:url" content="https://elios.pt/acordo-parental-digital-automatico">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="pt_PT">
+    <meta property="og:site_name" content="Elios">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Acordo Parental Digital Online | Elios">
+    <meta name="twitter:description" content="Crie o seu acordo parental online. Ferramenta digital para regulação das responsabilidades parentais. Preencha grátis, pague só ao gerar.">
+    <meta name="twitter:image" content="https://elios.pt/og-image.png">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'media',
+            theme: {
+                extend: {
+                    colors: {
+                        'elios-blue': '#3B82F6',
+                        'elios-orange': '#F97316',
+                        'elios-dark': '#0F172A',
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "Acordo Parental Digital Online",
+        "description": "Crie o seu acordo parental online. Ferramenta digital para regulação das responsabilidades parentais. Preencha grátis, pague só ao gerar o documento.",
+        "url": "https://elios.pt/acordo-parental-digital-automatico",
+        "applicationCategory": "BusinessApplication",
+        "operatingSystem": "All",
+        "offers": {
+            "@type": "Offer",
+            "price": "9.99",
+            "priceCurrency": "EUR"
+        },
+        "provider": {
+            "@type": "Organization",
+            "name": "Elios",
+            "url": "https://elios.pt"
+        }
+    }
+    </script>
+    <style>
+        body { font-family: 'Plus Jakarta Sans', sans-serif; scroll-behavior: smooth; }
+        .gradient-text { background: linear-gradient(90deg, #F97316, #EA580C); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+        .legal-gradient { background: linear-gradient(135deg, #0F172A 0%, #1E293B 100%); }
+        .scroll-reveal { opacity: 0; transform: translateY(30px); transition: all 1s ease-out; }
+        .scroll-reveal.visible { opacity: 1; transform: translateY(0); }
+
+        /* Wizard styles */
+        .wizard-sidebar {
+            width: 280px;
+            min-width: 280px;
+            max-height: calc(100vh - 80px);
+            overflow-y: auto;
+            position: sticky;
+            top: 80px;
+        }
+        .wizard-sidebar::-webkit-scrollbar { width: 4px; }
+        .wizard-sidebar::-webkit-scrollbar-track { background: transparent; }
+        .wizard-sidebar::-webkit-scrollbar-thumb { background: #CBD5E1; border-radius: 4px; }
+
+        .sidebar-item {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            padding: 10px 16px;
+            border-radius: 12px;
+            cursor: pointer;
+            transition: all 0.2s;
+            font-size: 13px;
+            font-weight: 500;
+            color: #64748B;
+        }
+        .sidebar-item:hover { background: #F1F5F9; color: #334155; }
+        .sidebar-item.active { background: #EFF6FF; color: #2563EB; font-weight: 700; }
+        .sidebar-item.completed { color: #16A34A; }
+
+        @media (prefers-color-scheme: dark) {
+            .sidebar-item:hover { background: #1E293B; color: #CBD5E1; }
+            .sidebar-item.active { background: #1E3A5F; color: #60A5FA; }
+            .sidebar-item.completed { color: #4ADE80; }
+        }
+
+        .sidebar-dot {
+            width: 24px;
+            height: 24px;
+            min-width: 24px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 11px;
+            font-weight: 700;
+        }
+        .sidebar-dot.pending { border: 2px solid #CBD5E1; background: transparent; }
+        .sidebar-dot.current { border: 2px solid #3B82F6; background: #3B82F6; color: white; }
+        .sidebar-dot.done { border: 2px solid #22C55E; background: #22C55E; color: white; }
+
+        @media (prefers-color-scheme: dark) {
+            .sidebar-dot.pending { border-color: #475569; }
+        }
+
+        /* Field styles */
+        .field-group { margin-bottom: 20px; }
+        .field-label {
+            display: block;
+            font-size: 14px;
+            font-weight: 600;
+            color: #334155;
+            margin-bottom: 6px;
+        }
+        @media (prefers-color-scheme: dark) { .field-label { color: #CBD5E1; } }
+        .field-info {
+            font-size: 12px;
+            color: #94A3B8;
+            margin-bottom: 8px;
+            line-height: 1.5;
+        }
+        .field-input {
+            width: 100%;
+            padding: 10px 14px;
+            border: 1.5px solid #E2E8F0;
+            border-radius: 12px;
+            font-size: 14px;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background: white;
+            color: #0F172A;
+            transition: border-color 0.2s, box-shadow 0.2s;
+            -webkit-appearance: none;
+            appearance: none;
+        }
+        .field-input:focus {
+            outline: none;
+            border-color: #3B82F6;
+            box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+        }
+        @media (prefers-color-scheme: dark) {
+            .field-input {
+                background: #1E293B;
+                border-color: #334155;
+                color: #E2E8F0;
+            }
+            .field-input:focus {
+                border-color: #60A5FA;
+                box-shadow: 0 0 0 3px rgba(96, 165, 250, 0.15);
+            }
+        }
+        .field-textarea { min-height: 100px; resize: vertical; }
+        .field-error {
+            display: none;
+            color: #EF4444;
+            font-size: 0.8rem;
+            margin-top: 4px;
+            font-weight: 500;
+        }
+        .field-input-error {
+            border-color: #EF4444 !important;
+            box-shadow: 0 0 0 2px rgba(239, 68, 68, 0.15) !important;
+        }
+        .field-input-error:focus {
+            border-color: #EF4444 !important;
+            box-shadow: 0 0 0 3px rgba(239, 68, 68, 0.2) !important;
+        }
+        .info-text-box {
+            padding: 12px 16px;
+            background: #F8FAFC;
+            border: 1px solid #E2E8F0;
+            border-radius: 12px;
+            font-size: 13px;
+            color: #64748B;
+            line-height: 1.6;
+        }
+        @media (prefers-color-scheme: dark) {
+            .info-text-box { background: #0F172A; border-color: #334155; color: #94A3B8; }
+        }
+
+        /* Child card */
+        .child-card {
+            border: 1.5px solid #E2E8F0;
+            border-radius: 16px;
+            padding: 20px;
+            margin-bottom: 16px;
+            background: #FAFBFC;
+        }
+        @media (prefers-color-scheme: dark) {
+            .child-card { border-color: #334155; background: #0F172A; }
+        }
+
+        /* Preview document */
+        .preview-document {
+            background:
+                url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='220'%3E%3Ctext x='160' y='110' text-anchor='middle' dominant-baseline='middle' transform='rotate(-35 160 110)' font-family='sans-serif' font-size='24' font-weight='800' fill='%233b82f6' fill-opacity='0.06' letter-spacing='5'%3ERASCUNHO%3C/text%3E%3C/svg%3E")
+                repeat,
+                white;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 40px;
+            -webkit-user-select: none;
+            user-select: none;
+            border-radius: 16px;
+            box-shadow: 0 4px 24px rgba(0,0,0,0.08);
+            font-family: 'Georgia', 'Times New Roman', serif;
+            font-size: 14px;
+            line-height: 1.7;
+            color: #1a1a1a;
+        }
+        @media (prefers-color-scheme: dark) {
+            .preview-document {
+                background:
+                    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='220'%3E%3Ctext x='160' y='110' text-anchor='middle' dominant-baseline='middle' transform='rotate(-35 160 110)' font-family='sans-serif' font-size='24' font-weight='800' fill='%2360a5fa' fill-opacity='0.06' letter-spacing='5'%3ERASCUNHO%3C/text%3E%3C/svg%3E")
+                    repeat,
+                    #1E293B;
+                color: #E2E8F0;
+            }
+        }
+        .preview-document h1 { font-size: 18px; text-align: center; margin: 1.5em 0 1em; font-weight: bold; }
+        .preview-document h2 { font-size: 16px; margin: 1.5em 0 0.5em; border-bottom: 1px solid #CBD5E1; padding-bottom: 6px; }
+        .preview-document h3 { font-size: 14px; margin: 1em 0 0.5em; font-style: italic; color: #475569; }
+        .preview-document p { margin: 0.5em 0; text-align: justify; }
+        .preview-document strong { color: #0F172A; }
+        .preview-document ul { padding-left: 1.5em; margin: 0.5em 0; }
+        .preview-document li { margin: 0.25em 0; }
+        .preview-document li.alpha { list-style-type: lower-alpha; }
+        .preview-document hr { border: none; border-top: 2px solid #1E293B; margin: 2em 0; }
+        @media (prefers-color-scheme: dark) {
+            .preview-document h3 { color: #94A3B8; }
+            .preview-document strong { color: #F1F5F9; }
+            .preview-document h2 { border-color: #475569; }
+            .preview-document hr { border-color: #CBD5E1; }
+        }
+
+        /* Unfilled placeholder — blank underline */
+        .preview-document .unfilled {
+            display: inline-block;
+            min-width: 120px;
+            border-bottom: 2px solid #CBD5E1;
+            padding: 0 2px;
+            margin: 0 2px;
+            vertical-align: baseline;
+        }
+        @media (prefers-color-scheme: dark) {
+            .preview-document .unfilled { border-bottom-color: #475569; }
+        }
+
+        /* Resume prompt */
+        .resume-overlay {
+            position: fixed;
+            inset: 0;
+            background: rgba(0,0,0,0.5);
+            z-index: 100;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 24px;
+        }
+        .resume-dialog {
+            background: white;
+            border-radius: 24px;
+            padding: 32px;
+            max-width: 420px;
+            width: 100%;
+            text-align: center;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.2);
+        }
+        @media (prefers-color-scheme: dark) {
+            .resume-dialog { background: #1E293B; }
+        }
+
+        /* Mobile progress */
+        .mobile-progress-bar {
+            height: 4px;
+            background: #E2E8F0;
+            border-radius: 2px;
+            overflow: hidden;
+        }
+        @media (prefers-color-scheme: dark) {
+            .mobile-progress-bar { background: #334155; }
+        }
+        .mobile-progress-fill {
+            height: 100%;
+            background: #3B82F6;
+            border-radius: 2px;
+            transition: width 0.3s ease;
+        }
+
+    </style>
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "Acordo Parental Digital Online - Elios",
+        "description": "Ferramenta digital para criar acordos parentais. Regulação das responsabilidades parentais online.",
+        "url": "https://elios.pt/acordo-parental-digital-automatico",
+        "applicationCategory": "LegalService",
+        "operatingSystem": "Web",
+        "provider": {
+            "@type": "Organization",
+            "name": "Elios",
+            "url": "https://elios.pt"
+        }
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "LegalService",
+        "name": "Elios - Acordo Parental Digital",
+        "description": "Plataforma gratuita para criação de acordos parentais digitais em Portugal. Regulação das responsabilidades parentais.",
+        "url": "https://elios.pt/acordo-parental-digital-automatico",
+        "areaServed": {
+            "@type": "Country",
+            "name": "Portugal"
+        },
+        "provider": {
+            "@type": "Organization",
+            "name": "Elios",
+            "url": "https://elios.pt"
+        }
+    }
+    </script>
+</head>
+<body class="bg-white dark:bg-slate-900 text-slate-900 dark:text-slate-100 overflow-x-hidden">
+
+    <!-- Navigation (injected by site-components.js) -->
+    <div id="site-nav"></div>
+
+    <!-- HERO -->
+    <section class="pt-32 pb-12 px-6 legal-gradient text-white">
+        <div class="max-w-4xl mx-auto">
+            <span class="inline-block px-4 py-1 bg-blue-500 text-white rounded-full text-[10px] font-black mb-6 uppercase tracking-widest">Preencha Gr&aacute;tis &bull; Pague s&oacute; ao Gerar</span>
+            <h1 class="text-4xl md:text-6xl font-extrabold mb-6 tracking-tight">Acordo Parental Digital</h1>
+            <p class="text-lg md:text-xl text-slate-300 leading-relaxed font-medium max-w-2xl mb-8">Crie o seu acordo de regula&ccedil;&atilde;o das responsabilidades parentais passo a passo, diretamente no navegador. Sem registo, privado e seguro.</p>
+            <div class="flex flex-col sm:flex-row gap-4 max-w-2xl">
+                <div class="flex items-center gap-3 bg-white/10 backdrop-blur-sm rounded-xl px-4 py-3 border border-white/10">
+                    <div class="w-9 h-9 min-w-[36px] bg-green-500/20 rounded-lg flex items-center justify-center">
+                        <svg class="w-5 h-5 text-green-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"></path></svg>
+                    </div>
+                    <div>
+                        <p class="text-white text-sm font-bold">Feito para fam&iacute;lias</p>
+                        <p class="text-slate-400 text-xs">Sem complica&ccedil;&otilde;es, sem intermedi&aacute;rios</p>
+                    </div>
+                </div>
+                <div class="flex items-center gap-3 bg-white/10 backdrop-blur-sm rounded-xl px-4 py-3 border border-white/10">
+                    <div class="w-9 h-9 min-w-[36px] bg-blue-500/20 rounded-lg flex items-center justify-center">
+                        <svg class="w-5 h-5 text-blue-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path></svg>
+                    </div>
+                    <div>
+                        <p class="text-white text-sm font-bold">Conforme a Lei Portuguesa</p>
+                        <p class="text-slate-400 text-xs">Estruturado segundo o C&oacute;digo Civil e pronto para o Minist&eacute;rio P&uacute;blico</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- INFO BANNER -->
+    <section class="px-6 -mt-1 pb-6 legal-gradient">
+        <div class="max-w-4xl mx-auto">
+            <div class="bg-blue-500/20 border border-blue-400/30 rounded-2xl p-5 flex items-start gap-4">
+                <div class="w-10 h-10 min-w-[40px] bg-blue-500/30 rounded-xl flex items-center justify-center mt-0.5">
+                    <svg class="w-5 h-5 text-blue-300" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                </div>
+                <div>
+                    <p class="text-blue-100 text-sm font-semibold mb-1">Preencha ao seu ritmo</p>
+                    <p class="text-blue-200/80 text-xs leading-relaxed">O seu progresso &eacute; guardado automaticamente neste navegador. Pode come&ccedil;ar agora e continuar quando quiser &mdash; basta n&atilde;o limpar os dados do navegador (cache/hist&oacute;rico).</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- WIZARD -->
+    <section id="wizard-section" class="py-8 px-4 md:px-6">
+        <div class="max-w-6xl mx-auto">
+            <!-- Resume prompt (hidden by default) -->
+            <div id="resume-overlay" class="resume-overlay" style="display: none;">
+                <div class="resume-dialog">
+                    <div class="w-16 h-16 bg-blue-100 dark:bg-blue-900/50 rounded-2xl flex items-center justify-center mx-auto mb-5">
+                        <svg class="w-8 h-8 text-blue-600 dark:text-blue-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path></svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 dark:text-white mb-2">Tem um acordo em progresso</h3>
+                    <p class="text-slate-500 dark:text-slate-400 text-sm mb-6">Deseja continuar de onde parou ou come&ccedil;ar de novo?</p>
+                    <div class="flex flex-col gap-3">
+                        <button onclick="resumeProgress()" class="w-full py-3 bg-blue-600 text-white rounded-xl font-bold hover:bg-blue-700 transition-all">Continuar</button>
+                        <button onclick="startFresh()" class="w-full py-3 bg-slate-100 dark:bg-slate-700 text-slate-700 dark:text-slate-200 rounded-xl font-bold hover:bg-slate-200 dark:hover:bg-slate-600 transition-all">Come&ccedil;ar de Novo</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Download complete modal (hidden by default) -->
+            <div id="download-complete-overlay" class="resume-overlay" style="display: none;">
+                <div class="resume-dialog" style="max-width: 420px;">
+                    <div class="w-16 h-16 bg-green-100 dark:bg-green-900/50 rounded-2xl flex items-center justify-center mx-auto mb-5">
+                        <svg class="w-8 h-8 text-green-600 dark:text-green-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 dark:text-white mb-2">PDF Descarregado</h3>
+                    <p class="text-slate-500 dark:text-slate-400 text-sm mb-6">O seu acordo parental foi gerado e descarregado com sucesso. Por motivos de seguran&ccedil;a, os dados preenchidos ser&atilde;o apagados. Se precisar de gerar um novo documento, poder&aacute; iniciar o processo novamente.</p>
+                    <button onclick="acknowledgeDownload()" class="w-full py-3 bg-blue-600 text-white rounded-xl font-bold hover:bg-blue-700 transition-all">Entendido</button>
+                </div>
+            </div>
+
+            <!-- Payment email prompt (hidden by default) -->
+            <div id="payment-overlay" class="resume-overlay" style="display: none;">
+                <div class="resume-dialog" style="max-width: 420px;">
+                    <div class="w-16 h-16 bg-green-100 dark:bg-green-900/50 rounded-2xl flex items-center justify-center mx-auto mb-5">
+                        <svg class="w-8 h-8 text-green-600 dark:text-green-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 10h18M7 15h1m4 0h1m-7 4h12a3 3 0 003-3V8a3 3 0 00-3-3H6a3 3 0 00-3 3v8a3 3 0 003 3z"></path></svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 dark:text-white mb-2">Gerar o seu Acordo</h3>
+                    <p class="text-slate-500 dark:text-slate-400 text-sm mb-6">Para gerar e imprimir o documento, &eacute; necess&aacute;rio um pagamento &uacute;nico. Indique o seu email para receber o recibo.</p>
+                    <div class="mb-4">
+                        <input type="email" id="payment-email" placeholder="O seu email" class="w-full px-4 py-3 bg-slate-50 dark:bg-slate-700 border border-slate-200 dark:border-slate-600 rounded-xl text-slate-900 dark:text-white text-sm focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent">
+                    </div>
+                    <div class="mb-4">
+                        <button onclick="document.getElementById('promo-field').style.display = document.getElementById('promo-field').style.display === 'none' ? 'block' : 'none'" class="text-xs text-blue-600 dark:text-blue-400 hover:underline cursor-pointer font-medium">Tem um c&oacute;digo promocional?</button>
+                        <div id="promo-field" style="display: none;" class="mt-2">
+                            <input type="text" id="payment-promo" placeholder="C&oacute;digo promocional" class="w-full px-4 py-3 bg-slate-50 dark:bg-slate-700 border border-slate-200 dark:border-slate-600 rounded-xl text-slate-900 dark:text-white text-sm focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent">
+                        </div>
+                    </div>
+                    <p class="text-slate-400 dark:text-slate-500 text-xs mb-4 flex items-center justify-center gap-1.5">
+                        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"></path></svg>
+                        Pagamento seguro via Stripe &mdash; Cart&atilde;o, MB Way, Apple Pay, Google Pay
+                    </p>
+                    <div class="flex flex-col gap-3">
+                        <button id="payment-btn" onclick="startPayment()" class="w-full py-3 bg-green-600 text-white rounded-xl font-bold hover:bg-green-700 transition-all flex items-center justify-center gap-2">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 10h18M7 15h1m4 0h1m-7 4h12a3 3 0 003-3V8a3 3 0 00-3-3H6a3 3 0 00-3 3v8a3 3 0 003 3z"></path></svg>
+                            Pagar e Gerar Documento
+                        </button>
+                        <button onclick="closePaymentOverlay()" class="w-full py-3 bg-slate-100 dark:bg-slate-700 text-slate-700 dark:text-slate-200 rounded-xl font-bold hover:bg-slate-200 dark:hover:bg-slate-600 transition-all">Voltar</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="flex gap-8">
+                <!-- Sidebar (desktop) -->
+                <aside id="wizard-sidebar" class="wizard-sidebar hidden md:block">
+                    <div class="bg-white dark:bg-slate-800 rounded-2xl border border-slate-200 dark:border-slate-700 p-4">
+                        <div class="flex items-center justify-between mb-4">
+                            <h3 class="text-sm font-bold text-slate-900 dark:text-white uppercase tracking-wider">Sec&ccedil;&otilde;es</h3>
+                            <button onclick="clearAllProgress()" class="text-[11px] text-red-500 hover:text-red-600 font-semibold transition-colors">Limpar</button>
+                        </div>
+                        <div id="sidebar-list"></div>
+                    </div>
+                </aside>
+
+                <!-- Main content -->
+                <div class="flex-1 min-w-0">
+                    <!-- Mobile progress (mobile only) -->
+                    <div id="mobile-header" class="md:hidden mb-6">
+                        <div class="flex items-center justify-between mb-3">
+                            <span id="mobile-step-label" class="text-sm font-bold text-slate-500 dark:text-slate-400"></span>
+                            <button onclick="clearAllProgress()" class="text-[11px] text-red-500 hover:text-red-600 font-semibold transition-colors">Limpar Progresso</button>
+                        </div>
+                        <div class="mobile-progress-bar">
+                            <div id="mobile-progress-fill" class="mobile-progress-fill" style="width: 0%"></div>
+                        </div>
+                    </div>
+
+                    <!-- Step content -->
+                    <div id="step-content" class="bg-white dark:bg-slate-800 rounded-2xl border border-slate-200 dark:border-slate-700 p-6 md:p-8 mb-6"></div>
+
+                    <!-- Navigation buttons -->
+                    <div id="step-nav" class="flex items-center justify-between gap-4"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TODO: Uncomment when ready to promote the app
+    <section class="py-16 px-6 bg-gradient-to-r from-blue-600 to-blue-700">
+        <div class="max-w-3xl mx-auto text-center text-white">
+            <h2 class="text-2xl md:text-3xl font-extrabold mb-4 tracking-tight">Quer negociar o acordo com o seu parceiro?</h2>
+            <p class="text-blue-100 text-base md:text-lg mb-8 leading-relaxed max-w-xl mx-auto">Na app Elios, ambos os pais preenchem os seus dados e negoceiam cl&aacute;usula a cl&aacute;usula at&eacute; chegarem a acordo. Tudo encriptado e privado.</p>
+            <a href="https://app.elios.pt" class="inline-flex items-center gap-2 px-8 py-4 bg-white text-blue-600 rounded-2xl font-extrabold text-lg hover:bg-blue-50 transition-all shadow-lg">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+                Aceder &agrave; App
+            </a>
+        </div>
+    </section>
+    -->
+
+    <!-- Footer (injected by site-components.js) -->
+    <div id="site-footer"></div>
+    <script src="/js/site-components.js"></script>
+
+    <!-- SCRIPTS -->
+    <script type="module">
+        import { ACORDO_TEMPLATE } from './js/acordo-data.js'
+        import { renderField, substituteTemplate, markdownToHtml, saveProgress, loadProgress, clearProgress, hasProgress, escapeHtml, evaluateCondition, getOptionLabel, formatDate, validateField, validateAllFields, setupValidation } from './js/document-engine.js'
+
+        // =============================================
+        // State
+        // =============================================
+        const STORAGE_KEY = 'elios_acordo_digital_progress'
+        const PAYMENT_KEY = 'elios_acordo_paid'
+        const API_BASE = 'https://elios.pt/api/elios_api.php'
+        const TOTAL_SECTIONS = ACORDO_TEMPLATE.sections.length  // 14 sections
+        const TOTAL_STEPS = TOTAL_SECTIONS + 1  // +1 for preview
+
+        let state = {
+            currentStep: 0,
+            values: {},
+            children: [{ name: '', cc: '', naturalidade: '', cc_validade: '', nif: '', data_nascimento: '' }]
+        }
+
+        let isPaid = false
+        let acordoPrice = null  // { amount: 9.99, currency: 'EUR' }
+        let saveTimeout = null
+
+        // =============================================
+        // Initialization
+        // =============================================
+        async function init() {
+            // Check payment return from Stripe
+            const urlParams = new URLSearchParams(window.location.search)
+            if (urlParams.get('paid') === '1' && urlParams.get('session_id')) {
+                await verifyPayment(urlParams.get('session_id'))
+                // Clean URL without reloading
+                window.history.replaceState({}, '', window.location.pathname)
+            } else if (urlParams.get('canceled') === '1') {
+                window.history.replaceState({}, '', window.location.pathname)
+            }
+
+            // Check stored payment
+            if (sessionStorage.getItem(PAYMENT_KEY) === '1') {
+                isPaid = true
+            }
+
+            // Fetch price (non-blocking)
+            fetchAcordoPrice()
+
+            // If returning from payment, restore progress and jump to preview
+            if (isPaid && hasProgress(STORAGE_KEY)) {
+                const saved = loadProgress(STORAGE_KEY)
+                if (saved) {
+                    state.values = saved.values || {}
+                    state.children = saved.children || [{ name: '', cc: '', naturalidade: '', cc_validade: '', nif: '', data_nascimento: '' }]
+                }
+                state.currentStep = TOTAL_SECTIONS  // Go to preview
+                renderCurrentStep()
+            } else if (hasProgress(STORAGE_KEY)) {
+                document.getElementById('resume-overlay').style.display = 'flex'
+            } else {
+                renderCurrentStep()
+            }
+
+            // Scroll reveal
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => { if (entry.isIntersecting) entry.target.classList.add('visible') })
+            }, { threshold: 0.1 })
+            document.querySelectorAll('.scroll-reveal').forEach(el => observer.observe(el))
+        }
+
+        // =============================================
+        // Payment flow
+        // =============================================
+        async function verifyPayment(sessionId) {
+            try {
+                const res = await fetch(API_BASE + '?action=verify_acordo_payment', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ session_id: sessionId })
+                })
+                const data = await res.json()
+                if (data.success && data.paid) {
+                    isPaid = true
+                    sessionStorage.setItem(PAYMENT_KEY, '1')
+                }
+            } catch (e) {
+                console.error('Payment verification failed:', e)
+            }
+        }
+
+        async function fetchAcordoPrice() {
+            try {
+                const res = await fetch(API_BASE + '?action=get_acordo_price')
+                const data = await res.json()
+                if (data.success) {
+                    acordoPrice = { amount: data.amount, currency: data.currency }
+                    // Update price displays if preview is visible
+                    const priceEl = document.getElementById('acordo-price-display')
+                    if (priceEl) priceEl.textContent = formatPrice(acordoPrice)
+                    const priceBtnEl = document.getElementById('acordo-price-btn')
+                    if (priceBtnEl) priceBtnEl.textContent = formatPrice(acordoPrice)
+                }
+            } catch (e) {
+                console.warn('Could not fetch price:', e)
+            }
+        }
+
+        function formatPrice(price) {
+            if (!price) return '—'
+            return price.amount.toFixed(2).replace('.', ',') + ' €'
+        }
+
+        window.startPayment = async function() {
+            const btn = document.getElementById('payment-btn')
+            const email = document.getElementById('payment-email').value.trim()
+            const promoCode = (document.getElementById('payment-promo') ? document.getElementById('payment-promo').value.trim() : '')
+            const btnDefault = '<svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 10h18M7 15h1m4 0h1m-7 4h12a3 3 0 003-3V8a3 3 0 00-3-3H6a3 3 0 00-3 3v8a3 3 0 003 3z"></path></svg> Pagar e Gerar Documento'
+
+            btn.disabled = true
+            btn.innerHTML = '<svg class="w-5 h-5 animate-spin" fill="none" viewBox="0 0 24 24"><circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle><path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4z"></path></svg> A processar...'
+
+            try {
+                const body = {}
+                if (email) body.email = email
+                if (promoCode) body.promo_code = promoCode
+
+                const res = await fetch(API_BASE + '?action=create_acordo_checkout', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify(body)
+                })
+                const data = await res.json()
+
+                if (data.success && data.promo) {
+                    // Valid promo code — skip payment
+                    sessionStorage.setItem(PAYMENT_KEY, '1')
+                    isPaid = true
+                    closePaymentOverlay()
+                    renderCurrentStep()
+                    btn.disabled = false
+                    btn.innerHTML = btnDefault
+                } else if (data.success && data.checkout_url) {
+                    window.location.href = data.checkout_url
+                } else {
+                    alert(data.error || 'Erro ao iniciar pagamento. Tente novamente.')
+                    btn.disabled = false
+                    btn.innerHTML = btnDefault
+                }
+            } catch (e) {
+                alert('Erro de ligação. Verifique a sua internet e tente novamente.')
+                btn.disabled = false
+                btn.innerHTML = btnDefault
+            }
+        }
+
+        window.showPaymentOverlay = function() {
+            document.getElementById('payment-overlay').style.display = 'flex'
+            // Notify lead (fire and forget)
+            try {
+                fetch('https://elios.pt/api/elios_api.php?action=notify_lead', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ type: 'acordo_checkout', details: 'Acordo Parental - modal aberto' })
+                }).catch(function() {})
+            } catch(e) {}
+        }
+
+        window.closePaymentOverlay = function() {
+            document.getElementById('payment-overlay').style.display = 'none'
+        }
+
+        // Expose global functions for onclick handlers
+        window.resumeProgress = function() {
+            const saved = loadProgress(STORAGE_KEY)
+            if (saved) {
+                state.currentStep = saved.currentStep || 0
+                state.values = saved.values || {}
+                state.children = saved.children || [{ name: '', cc: '', naturalidade: '', cc_validade: '', nif: '', data_nascimento: '' }]
+            }
+            document.getElementById('resume-overlay').style.display = 'none'
+            renderCurrentStep()
+        }
+
+        window.startFresh = function() {
+            clearProgress(STORAGE_KEY)
+            state = {
+                currentStep: 0,
+                values: {},
+                children: [{ name: '', cc: '', naturalidade: '', cc_validade: '', nif: '', data_nascimento: '' }]
+            }
+            document.getElementById('resume-overlay').style.display = 'none'
+            renderCurrentStep()
+        }
+
+        window.clearAllProgress = function() {
+            if (confirm('Tem a certeza que deseja limpar todo o progresso? Esta ação não pode ser desfeita.')) {
+                clearProgress(STORAGE_KEY)
+                state = {
+                    currentStep: 0,
+                    values: {},
+                    children: [{ name: '', cc: '', naturalidade: '', cc_validade: '', nif: '', data_nascimento: '' }]
+                }
+                renderCurrentStep()
+            }
+        }
+
+        window.goToStep = function(step) {
+            collectCurrentValues()
+            state.currentStep = step
+            debouncedSave()
+            renderCurrentStep()
+            scrollToWizard()
+        }
+
+        window.nextStep = function() {
+            collectCurrentValues()
+            // Validate current step before proceeding
+            const content = document.getElementById('step-content')
+            if (!validateAllFields(content)) return
+            if (state.currentStep < TOTAL_STEPS - 1) {
+                state.currentStep++
+                debouncedSave()
+                renderCurrentStep()
+                scrollToWizard()
+            }
+        }
+
+        window.prevStep = function() {
+            collectCurrentValues()
+            if (state.currentStep > 0) {
+                state.currentStep--
+                debouncedSave()
+                renderCurrentStep()
+                scrollToWizard()
+            }
+        }
+
+        window.addChild = function() {
+            collectCurrentValues()
+            state.children.push({ name: '', cc: '', naturalidade: '', cc_validade: '', nif: '', data_nascimento: '' })
+            debouncedSave()
+            renderCurrentStep()
+        }
+
+        window.removeChild = function(index) {
+            if (state.children.length <= 1) return
+            collectCurrentValues()
+            state.children.splice(index, 1)
+            // Clean up per-child values for removed child index and re-index higher ones
+            const newValues = {}
+            for (const [key, val] of Object.entries(state.values)) {
+                const childMatch = key.match(/^(.+):child:(\d+)$/)
+                if (childMatch) {
+                    const fieldKey = childMatch[1]
+                    const childIdx = parseInt(childMatch[2])
+                    if (childIdx === index) continue  // skip removed
+                    const newIdx = childIdx > index ? childIdx - 1 : childIdx
+                    newValues[`${fieldKey}:child:${newIdx}`] = val
+                } else {
+                    newValues[key] = val
+                }
+            }
+            state.values = newValues
+            debouncedSave()
+            renderCurrentStep()
+        }
+
+        window.onFieldChange = function() {
+            collectCurrentValues()
+            debouncedSave()
+            applyConditions()
+            updateSidebar()
+        }
+
+        window.downloadPDF = async function() {
+            var btn = document.getElementById('download-pdf-btn')
+            if (btn) {
+                btn.disabled = true
+                btn.innerHTML = '<svg class="w-5 h-5 animate-spin" fill="none" viewBox="0 0 24 24"><circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle><path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4z"></path></svg> A gerar PDF...'
+            }
+
+            try {
+                // Load jsPDF on demand (no html2canvas — direct text rendering)
+                if (!window.jspdf) {
+                    await new Promise(function(resolve, reject) {
+                        var script = document.createElement('script')
+                        script.src = 'https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js'
+                        script.onload = resolve
+                        script.onerror = function() { reject(new Error('Erro ao carregar biblioteca')) }
+                        document.head.appendChild(script)
+                    })
+                }
+
+                // Get raw substituted markdown (before HTML conversion)
+                var parentNames = {
+                    parent1: state.values['parent_name:1'] || 'Progenitor 1',
+                    parent2: state.values['parent_name:2'] || 'Progenitor 2'
+                }
+                var content = substituteTemplate(
+                    ACORDO_TEMPLATE.body_template,
+                    state.values,
+                    state.children,
+                    ACORDO_TEMPLATE.sections,
+                    parentNames
+                )
+
+                var pdf = new window.jspdf.jsPDF({ unit: 'mm', format: 'a4', orientation: 'portrait' })
+                var pageWidth = pdf.internal.pageSize.getWidth()
+                var pageHeight = pdf.internal.pageSize.getHeight()
+                var margin = 20
+                var contentWidth = pageWidth - margin * 2
+                var y = margin
+
+                function checkPage(needed) {
+                    if (y + needed > pageHeight - margin) { pdf.addPage(); y = margin }
+                }
+
+                function writeText(text, fontSize, opts) {
+                    opts = opts || {}
+                    pdf.setFontSize(fontSize)
+                    pdf.setFont('times', opts.bold ? 'bold' : 'normal')
+                    var c = opts.color || 0
+                    pdf.setTextColor(c, c, c)
+                    var lines = pdf.splitTextToSize(text.trim(), contentWidth)
+                    var lineHeight = fontSize * 0.5
+                    checkPage(lines.length * lineHeight)
+                    var align = opts.align || 'left'
+                    var xPos = align === 'center' ? pageWidth / 2 : margin
+                    pdf.text(lines, xPos, y, { align: align, maxWidth: contentWidth })
+                    y += lines.length * lineHeight
+                }
+
+                var rawLines = content.split('\n')
+                for (var i = 0; i < rawLines.length; i++) {
+                    var line = rawLines[i]
+                    if (line.trim() === '') { y += 3; continue }
+                    if (/^_{3,}$/.test(line.trim()) || /^-{3,}$/.test(line.trim())) {
+                        checkPage(8); y += 4; pdf.setDrawColor(200); pdf.line(margin, y, pageWidth - margin, y); y += 4; continue
+                    }
+                    if (line.startsWith('# ')) { checkPage(14); y += 6; writeText(line.slice(2).toUpperCase(), 16, { bold: true, align: 'center' }); y += 6; continue }
+                    if (line.startsWith('## ')) { checkPage(12); y += 5; writeText(line.slice(3), 14, { bold: true }); y += 3; continue }
+                    if (line.startsWith('### ')) { checkPage(10); y += 4; writeText(line.slice(4), 12, { bold: true }); y += 2; continue }
+                    var cleanLine = line.replace(/\*\*(.*?)\*\*/g, '$1')
+                    writeText(cleanLine, 11)
+                    y += 2
+                }
+
+                checkPage(20); y += 10; pdf.setDrawColor(200); pdf.line(margin, y, pageWidth - margin, y); y += 5
+                var dateStr = new Date().toLocaleDateString('pt-PT', { day: 'numeric', month: 'long', year: 'numeric' })
+                writeText('Documento gerado pela plataforma Elios — elios.pt', 9, { color: 150, align: 'center' })
+                y += 3
+                writeText('Gerado em: ' + dateStr, 9, { color: 150, align: 'center' })
+
+                var parentName = state.values['parent_name:1'] || 'Acordo'
+                var fileName = 'Acordo_Parental_' + parentName.replace(/\s+/g, '_') + '.pdf'
+                pdf.save(fileName)
+
+                // Show success modal — data will be cleared on acknowledge
+                document.getElementById('download-complete-overlay').style.display = 'flex'
+            } catch (e) {
+                console.error('PDF generation error:', e)
+                alert('Erro ao gerar o PDF. Tente novamente.')
+            } finally {
+                if (btn) {
+                    btn.disabled = false
+                    btn.innerHTML = '<svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path></svg> Descarregar PDF'
+                }
+            }
+        }
+
+        window.acknowledgeDownload = function() {
+            document.getElementById('download-complete-overlay').style.display = 'none'
+            // Clear all data: localStorage progress + session payment flag
+            clearProgress(STORAGE_KEY)
+            sessionStorage.removeItem(PAYMENT_KEY)
+            isPaid = false
+            state = {
+                currentStep: 0,
+                values: {},
+                children: [{ name: '', cc: '', naturalidade: '', cc_validade: '', nif: '', data_nascimento: '' }]
+            }
+            renderCurrentStep()
+        }
+
+        window.goBackToEdit = function() {
+            // Go to last section
+            state.currentStep = TOTAL_SECTIONS - 1
+            renderCurrentStep()
+            scrollToWizard()
+        }
+
+        // =============================================
+        // Scroll helper
+        // =============================================
+        function scrollToWizard() {
+            const el = document.getElementById('wizard-section')
+            if (el) {
+                const top = el.getBoundingClientRect().top + window.scrollY - 100
+                window.scrollTo({ top, behavior: 'smooth' })
+            }
+        }
+
+        // =============================================
+        // Debounced Save
+        // =============================================
+        function debouncedSave() {
+            if (saveTimeout) clearTimeout(saveTimeout)
+            saveTimeout = setTimeout(() => {
+                saveProgress(STORAGE_KEY, {
+                    currentStep: state.currentStep,
+                    values: state.values,
+                    children: state.children
+                })
+            }, 500)
+        }
+
+        // =============================================
+        // Collect values from current form
+        // =============================================
+        function collectCurrentValues() {
+            if (state.currentStep >= TOTAL_SECTIONS) return  // preview step, nothing to collect
+
+            const section = ACORDO_TEMPLATE.sections[state.currentStep]
+            if (!section) return
+
+            // Children repeater (section 2)
+            if (state.currentStep === 2) {
+                state.children.forEach((child, idx) => {
+                    const subFields = ['name', 'naturalidade', 'cc', 'cc_validade', 'nif', 'data_nascimento']
+                    subFields.forEach(sf => {
+                        const el = document.getElementById(`child_${idx}_${sf}`)
+                        if (el) child[sf] = el.value
+                    })
+                })
+                return
+            }
+
+            const isPerChild = section.per_child === true
+
+            section.fields.forEach(field => {
+                if (field.type === 'info_text' || field.type === 'repeater_input') return
+
+                if (isPerChild) {
+                    state.children.forEach((child, idx) => {
+                        const fieldId = `${field.key}:child:${idx}`
+                        const el = document.getElementById(fieldId)
+                        if (el) state.values[fieldId] = el.value
+                    })
+                } else {
+                    const fieldId = field.parent ? `${field.key}:${field.parent}` : field.key
+                    const el = document.getElementById(fieldId)
+                    if (el) state.values[fieldId] = el.value
+                }
+            })
+        }
+
+        // =============================================
+        // Check if section is completed
+        // =============================================
+        function isSectionCompleted(sectionIndex) {
+            if (sectionIndex >= TOTAL_SECTIONS) return false
+            const section = ACORDO_TEMPLATE.sections[sectionIndex]
+            if (!section) return false
+
+            // Children section
+            if (sectionIndex === 2) {
+                return state.children.length > 0 && state.children.every(c => c.name && c.name.trim() !== '')
+            }
+
+            const isPerChild = section.per_child === true
+            let hasRequired = false
+            let allFilled = true
+
+            section.fields.forEach(field => {
+                if (field.type === 'info_text' || field.type === 'repeater_input') return
+                if (field.optional) return
+
+                // Check condition
+                if (field.condition && !evaluateCondition(field.condition, state.values)) return
+
+                if (isPerChild) {
+                    state.children.forEach((child, idx) => {
+                        hasRequired = true
+                        const fieldId = `${field.key}:child:${idx}`
+                        const val = state.values[fieldId]
+                        if (!val || val.trim() === '') allFilled = false
+                    })
+                } else {
+                    hasRequired = true
+                    const fieldId = field.parent ? `${field.key}:${field.parent}` : field.key
+                    const val = state.values[fieldId]
+                    if (!val || String(val).trim() === '') allFilled = false
+                }
+            })
+
+            return hasRequired && allFilled
+        }
+
+        // =============================================
+        // Render sidebar
+        // =============================================
+        function updateSidebar() {
+            const sidebarList = document.getElementById('sidebar-list')
+            if (!sidebarList) return
+
+            const sectionNames = ACORDO_TEMPLATE.sections.map(s => s.section_title)
+            sectionNames.push('Pré-visualização')
+
+            let html = ''
+            sectionNames.forEach((name, idx) => {
+                const isActive = idx === state.currentStep
+                const isCompleted = idx < TOTAL_SECTIONS ? isSectionCompleted(idx) : false
+                const isPreview = idx === TOTAL_SECTIONS
+
+                let dotClass = 'pending'
+                let dotContent = ''
+                let itemClass = ''
+
+                if (isActive) {
+                    dotClass = 'current'
+                    dotContent = String(idx + 1)
+                    itemClass = 'active'
+                } else if (isCompleted) {
+                    dotClass = 'done'
+                    dotContent = '<svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"></path></svg>'
+                    itemClass = 'completed'
+                } else {
+                    dotContent = String(idx + 1)
+                }
+
+                // Short display name
+                let displayName = name
+                if (displayName.length > 35) {
+                    displayName = displayName.substring(0, 35) + '...'
+                }
+
+                html += `<div class="sidebar-item ${itemClass}" onclick="goToStep(${idx})">
+                    <div class="sidebar-dot ${dotClass}">${dotContent}</div>
+                    <span>${escapeHtml(displayName)}</span>
+                </div>`
+            })
+
+            sidebarList.innerHTML = html
+        }
+
+        // =============================================
+        // Render mobile header
+        // =============================================
+        function updateMobileHeader() {
+            const label = document.getElementById('mobile-step-label')
+            const fill = document.getElementById('mobile-progress-fill')
+            if (label) label.textContent = `Passo ${state.currentStep + 1} de ${TOTAL_STEPS}`
+            if (fill) fill.style.width = `${((state.currentStep + 1) / TOTAL_STEPS) * 100}%`
+        }
+
+        // =============================================
+        // Render current step
+        // =============================================
+        function renderCurrentStep() {
+            updateSidebar()
+            updateMobileHeader()
+
+            const content = document.getElementById('step-content')
+            const nav = document.getElementById('step-nav')
+
+            if (state.currentStep >= TOTAL_SECTIONS) {
+                // Preview step
+                renderPreview(content)
+                nav.innerHTML = `
+                    <button onclick="prevStep()" class="px-6 py-3 bg-slate-100 dark:bg-slate-700 text-slate-700 dark:text-slate-200 rounded-xl font-bold hover:bg-slate-200 dark:hover:bg-slate-600 transition-all flex items-center gap-2">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"></path></svg>
+                        Anterior
+                    </button>
+                    <div></div>
+                `
+                return
+            }
+
+            const section = ACORDO_TEMPLATE.sections[state.currentStep]
+            renderSection(section, content)
+            setupValidation(content)
+
+            // Nav buttons
+            const prevBtn = state.currentStep > 0
+                ? `<button onclick="prevStep()" class="px-6 py-3 bg-slate-100 dark:bg-slate-700 text-slate-700 dark:text-slate-200 rounded-xl font-bold hover:bg-slate-200 dark:hover:bg-slate-600 transition-all flex items-center gap-2">
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"></path></svg>
+                    Anterior
+                </button>`
+                : '<div></div>'
+
+            const isLast = state.currentStep === TOTAL_SECTIONS - 1
+            const nextLabel = isLast ? 'Pré-visualizar' : 'Seguinte'
+            const nextBtn = `<button onclick="nextStep()" class="px-6 py-3 bg-blue-600 text-white rounded-xl font-bold hover:bg-blue-700 transition-all flex items-center gap-2">
+                ${escapeHtml(nextLabel)}
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+            </button>`
+
+            nav.innerHTML = prevBtn + nextBtn
+        }
+
+        // =============================================
+        // Render a section
+        // =============================================
+        function renderSection(section, container) {
+            let html = `<h2 class="text-xl md:text-2xl font-bold text-slate-900 dark:text-white mb-2">${escapeHtml(section.section_title)}</h2>`
+
+            if (section.info) {
+                html += `<p class="text-slate-500 dark:text-slate-400 text-sm mb-6 leading-relaxed">${escapeHtml(section.info)}</p>`
+            } else {
+                html += '<div class="mb-6"></div>'
+            }
+
+            if (section.optional_section) {
+                html += `<div class="bg-orange-50 dark:bg-orange-900/20 border border-orange-200 dark:border-orange-800/40 rounded-xl p-3 mb-6 flex items-center gap-3">
+                    <svg class="w-5 h-5 text-orange-500 min-w-[20px]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                    <span class="text-orange-700 dark:text-orange-300 text-xs font-semibold">Secção opcional &mdash; pode deixar em branco se não for aplicável.</span>
+                </div>`
+            }
+
+            // Children repeater (section index 2)
+            if (state.currentStep === 2) {
+                html += renderChildrenRepeater()
+            } else if (section.per_child) {
+                // Per-child fields
+                html += renderPerChildSection(section)
+            } else {
+                // Normal fields
+                section.fields.forEach(field => {
+                    if (field.type === 'repeater_input') return  // handled by children repeater
+                    const fieldId = field.parent ? `${field.key}:${field.parent}` : field.key
+                    const value = state.values[fieldId]
+                    const conditionMet = field.condition ? evaluateCondition(field.condition, state.values) : true
+                    const wrapper = conditionMet ? '' : 'style="display:none"'
+                    html += `<div class="conditional-field" data-condition="${escapeHtml(field.condition || '')}" ${wrapper}>`
+                    html += renderField(field, value, fieldId, { onchange: 'onFieldChange()' })
+                    html += `</div>`
+                })
+            }
+
+            container.innerHTML = html
+        }
+
+        // =============================================
+        // Children repeater
+        // =============================================
+        function renderChildrenRepeater() {
+            const repeaterField = ACORDO_TEMPLATE.sections[2].fields[0]
+            let html = ''
+
+            if (repeaterField.info) {
+                html += `<p class="text-slate-500 dark:text-slate-400 text-sm mb-4 leading-relaxed">${escapeHtml(repeaterField.info)}</p>`
+            }
+
+            state.children.forEach((child, idx) => {
+                html += `<div class="child-card">
+                    <div class="flex items-center justify-between mb-4">
+                        <h3 class="font-bold text-slate-900 dark:text-white text-sm">Menor ${idx + 1}</h3>
+                        ${state.children.length > 1 ? `<button onclick="removeChild(${idx})" class="text-xs text-red-500 hover:text-red-600 font-semibold transition-colors flex items-center gap-1">
+                            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16"></path></svg>
+                            Remover
+                        </button>` : ''}
+                    </div>`
+
+                const subFields = repeaterField.sub_fields
+                subFields.forEach(sf => {
+                    const sfId = `child_${idx}_${sf.key}`
+                    const val = child[sf.key] || ''
+                    html += renderField(sf, val, sfId, { onchange: 'onFieldChange()' })
+                })
+
+                html += '</div>'
+            })
+
+            html += `<button onclick="addChild()" class="w-full py-3 border-2 border-dashed border-slate-300 dark:border-slate-600 rounded-xl text-slate-500 dark:text-slate-400 font-semibold text-sm hover:border-blue-400 hover:text-blue-600 dark:hover:border-blue-500 dark:hover:text-blue-400 transition-all flex items-center justify-center gap-2">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4"></path></svg>
+                ${escapeHtml(repeaterField.add_label || 'Adicionar Outro Menor')}
+            </button>`
+
+            return html
+        }
+
+        // =============================================
+        // Per-child section
+        // =============================================
+        function renderPerChildSection(section) {
+            let html = ''
+
+            if (state.children.length === 0 || (state.children.length === 1 && !state.children[0].name)) {
+                html += `<div class="bg-yellow-50 dark:bg-yellow-900/20 border border-yellow-200 dark:border-yellow-800/40 rounded-xl p-4 text-center">
+                    <p class="text-yellow-700 dark:text-yellow-300 text-sm font-semibold">Adicione pelo menos um menor na secção "Identificação dos Menores" para preencher esta secção.</p>
+                </div>`
+                return html
+            }
+
+            state.children.forEach((child, idx) => {
+                const childName = child.name || `Menor ${idx + 1}`
+                html += `<div class="mb-6">
+                    <div class="flex items-center gap-3 mb-4 pb-2 border-b border-slate-200 dark:border-slate-700">
+                        <div class="w-8 h-8 bg-blue-100 dark:bg-blue-900/50 rounded-lg flex items-center justify-center">
+                            <svg class="w-4 h-4 text-blue-600 dark:text-blue-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"></path></svg>
+                        </div>
+                        <h3 class="font-bold text-slate-900 dark:text-white">${escapeHtml(childName)}</h3>
+                    </div>`
+
+                section.fields.forEach(field => {
+                    if (field.type === 'info_text') {
+                        html += renderField(field, null, `${field.key}_info_${idx}`, {})
+                        return
+                    }
+                    const fieldId = `${field.key}:child:${idx}`
+                    const value = state.values[fieldId]
+                    html += renderField(field, value, fieldId, { onchange: 'onFieldChange()' })
+                })
+
+                html += '</div>'
+            })
+
+            return html
+        }
+
+        // =============================================
+        // Apply conditional visibility
+        // =============================================
+        function applyConditions() {
+            const condFields = document.querySelectorAll('.conditional-field')
+            condFields.forEach(el => {
+                const cond = el.getAttribute('data-condition')
+                if (!cond) return
+                const show = evaluateCondition(cond, state.values)
+                el.style.display = show ? '' : 'none'
+            })
+        }
+
+        // =============================================
+        // Preview
+        // =============================================
+        function generatePreviewHtml() {
+            const parentNames = {
+                parent1: state.values['parent_name:1'] || 'Progenitor 1',
+                parent2: state.values['parent_name:2'] || 'Progenitor 2'
+            }
+
+            const rendered = substituteTemplate(
+                ACORDO_TEMPLATE.body_template,
+                state.values,
+                state.children,
+                ACORDO_TEMPLATE.sections,
+                parentNames
+            )
+
+            return markdownToHtml(rendered)
+        }
+
+        function renderPreview(container) {
+            let htmlBody = generatePreviewHtml()
+
+            // Replace unfilled placeholders with blank underlines
+            htmlBody = htmlBody.replace(/\[([^\]]+)\]/g, '<span class="unfilled">&nbsp;</span>')
+
+            const priceDisplay = acordoPrice ? formatPrice(acordoPrice) : '...'
+
+            // Top banner: price info + action buttons (always visible)
+            let topBanner = ''
+            let actionButtons = ''
+
+            var downloadDisclaimer = `
+                    <div class="bg-amber-50/80 dark:bg-amber-950/30 border border-amber-300 dark:border-amber-700 rounded-2xl p-5 md:p-6 mb-5 shadow-sm">
+                        <div class="flex items-start gap-3.5 mb-4">
+                            <div class="w-10 h-10 min-w-[40px] bg-amber-100 dark:bg-amber-900/40 rounded-full flex items-center justify-center mt-0.5 shadow-inner">
+                                <svg class="w-5 h-5 text-amber-600 dark:text-amber-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-2.5L13.732 4.5c-.77-.833-2.694-.833-3.464 0L3.34 16.5c-.77.833.192 2.5 1.732 2.5z"></path></svg>
+                            </div>
+                            <div class="flex-1">
+                                <p class="text-amber-900 dark:text-amber-100 text-[15px] font-extrabold tracking-tight">Aten&ccedil;&atilde;o: Leia antes de prosseguir</p>
+                            </div>
+                        </div>
+                        <div class="space-y-3 ml-[54px]">
+                            <div class="flex items-start gap-2.5">
+                                <span class="text-amber-500 dark:text-amber-500 font-extrabold text-sm leading-5 min-w-[18px]">1.</span>
+                                <p class="text-amber-900/85 dark:text-amber-100/80 text-[13px] leading-5">O PDF s&oacute; pode ser descarregado <strong class="text-amber-900 dark:text-amber-100">uma &uacute;nica vez</strong>. Ap&oacute;s o download, todos os dados introduzidos ser&atilde;o <strong class="text-amber-900 dark:text-amber-100">permanentemente apagados</strong>.</p>
+                            </div>
+                            <div class="flex items-start gap-2.5">
+                                <span class="text-amber-500 dark:text-amber-500 font-extrabold text-sm leading-5 min-w-[18px]">2.</span>
+                                <p class="text-amber-900/85 dark:text-amber-100/80 text-[13px] leading-5">Pode voltar para <strong class="text-amber-900 dark:text-amber-100">editar os campos</strong> as vezes que quiser antes de descarregar &mdash; o pagamento n&atilde;o ser&aacute; perdido.</p>
+                            </div>
+                            <div class="flex items-start gap-2.5">
+                                <span class="text-amber-500 dark:text-amber-500 font-extrabold text-sm leading-5 min-w-[18px]">3.</span>
+                                <p class="text-amber-900/85 dark:text-amber-100/80 text-[13px] leading-5">Se limpar os dados do navegador (cache, cookies ou hist&oacute;rico), <strong class="text-amber-900 dark:text-amber-100">perder&aacute; o acesso ao download</strong> e ter&aacute; de efetuar novo pagamento.</p>
+                            </div>
+                            <div class="flex items-start gap-2.5">
+                                <span class="text-amber-500 dark:text-amber-500 font-extrabold text-sm leading-5 min-w-[18px]">4.</span>
+                                <p class="text-amber-900/85 dark:text-amber-100/80 text-[13px] leading-5">O Elios fornece apenas o modelo do documento. Todo o conte&uacute;do preenchido &eacute; da <strong class="text-amber-900 dark:text-amber-100">inteira responsabilidade do utilizador</strong>.</p>
+                            </div>
+                        </div>
+                        <div class="border-t border-amber-200/80 dark:border-amber-800/50 mt-4 pt-3 ml-[54px]">
+                            <p class="text-amber-600/70 dark:text-amber-400/50 text-[11px] leading-4">Certifique-se de que todos os dados est&atilde;o corretos antes de descarregar.</p>
+                        </div>
+                    </div>`
+
+            if (isPaid) {
+                // Already paid — success banner + download
+                topBanner = `
+                    <div class="bg-green-50 dark:bg-green-900/20 border border-green-200 dark:border-green-800/40 rounded-2xl p-5 mb-6 flex items-center gap-4">
+                        <div class="w-10 h-10 min-w-[40px] bg-green-100 dark:bg-green-900/40 rounded-xl flex items-center justify-center">
+                            <svg class="w-5 h-5 text-green-600 dark:text-green-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                        </div>
+                        <div>
+                            <p class="text-green-800 dark:text-green-200 text-sm font-bold">Pagamento confirmado</p>
+                            <p class="text-green-700/80 dark:text-green-300/70 text-xs">J&aacute; pode descarregar o seu acordo em PDF.</p>
+                        </div>
+                    </div>`
+                actionButtons = `
+                    ${downloadDisclaimer}
+                    <div class="flex flex-col sm:flex-row gap-3 mb-8">
+                        <button id="download-pdf-btn" onclick="downloadPDF()" class="flex-1 py-3 bg-blue-600 text-white rounded-xl font-bold hover:bg-blue-700 transition-all flex items-center justify-center gap-2">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path></svg>
+                            Descarregar PDF
+                        </button>
+                        <button onclick="goBackToEdit()" class="flex-1 py-3 bg-slate-100 dark:bg-slate-700 text-slate-700 dark:text-slate-200 rounded-xl font-bold hover:bg-slate-200 dark:hover:bg-slate-600 transition-all flex items-center justify-center gap-2">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z"></path></svg>
+                            Voltar para Editar
+                        </button>
+                    </div>`
+            } else {
+                // Not paid — price banner + pay button
+                topBanner = `
+                    <div class="bg-blue-50 dark:bg-blue-900/20 border border-blue-200 dark:border-blue-800/40 rounded-2xl p-5 mb-6">
+                        <div class="flex items-center gap-4 mb-3">
+                            <div class="w-10 h-10 min-w-[40px] bg-blue-100 dark:bg-blue-900/40 rounded-xl flex items-center justify-center">
+                                <svg class="w-5 h-5 text-blue-600 dark:text-blue-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path></svg>
+                            </div>
+                            <div>
+                                <p class="text-blue-900 dark:text-blue-100 text-sm font-bold">Descarregue o seu acordo por <span id="acordo-price-display" class="text-lg">${priceDisplay}</span></p>
+                                <p class="text-blue-700/70 dark:text-blue-300/60 text-xs">Pagamento &uacute;nico &mdash; Cart&atilde;o, MB Way, Apple Pay, Google Pay</p>
+                            </div>
+                        </div>
+                        <p class="text-blue-800/60 dark:text-blue-200/50 text-[12px] leading-relaxed mb-3">A Elios nasceu para ajudar as fam&iacute;lias. Cobramos um valor simb&oacute;lico para garantir que os nossos servidores permanecem seguros, os seus dados encriptados e para continuarmos a oferecer minutas atualizadas conforme a lei portuguesa.</p>
+                        <p class="text-blue-600/60 dark:text-blue-400/50 text-[11px] flex items-center gap-1.5">
+                            <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"></path></svg>
+                            Reveja o documento abaixo antes de pagar. Pagamento seguro via Stripe.
+                        </p>
+                    </div>`
+                actionButtons = `
+                    ${downloadDisclaimer}
+                    <div class="flex flex-col sm:flex-row gap-3 mb-8">
+                        <button onclick="showPaymentOverlay()" class="flex-1 py-3 bg-green-600 text-white rounded-xl font-bold hover:bg-green-700 transition-all flex items-center justify-center gap-2 shadow-lg shadow-green-500/20">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path></svg>
+                            Pagar <span id="acordo-price-btn">${priceDisplay}</span> e Descarregar PDF
+                        </button>
+                        <button onclick="goBackToEdit()" class="flex-1 py-3 bg-slate-100 dark:bg-slate-700 text-slate-700 dark:text-slate-200 rounded-xl font-bold hover:bg-slate-200 dark:hover:bg-slate-600 transition-all flex items-center justify-center gap-2">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z"></path></svg>
+                            Voltar para Editar
+                        </button>
+                    </div>`
+            }
+
+            container.innerHTML = `
+                <h2 class="text-xl md:text-2xl font-bold text-slate-900 dark:text-white mb-2">Pr&eacute;-visualiza&ccedil;&atilde;o do Acordo</h2>
+                <p class="text-slate-500 dark:text-slate-400 text-sm mb-6">Reveja o documento completo. Espa&ccedil;os em branco (______) indicam campos por preencher.</p>
+
+                ${topBanner}
+                ${actionButtons}
+
+                <div id="acordo-preview-doc" class="preview-document">${htmlBody}</div>
+
+                <div class="mt-8 bg-slate-50 dark:bg-slate-800/50 border border-slate-200 dark:border-slate-700 rounded-xl p-4 text-center">
+                    <p class="text-slate-500 dark:text-slate-400 text-xs leading-relaxed">
+                        Este documento foi gerado pela Elios e serve como modelo orientador.
+                        Para validade jur&iacute;dica, considere a homologa&ccedil;&atilde;o junto da Conservat&oacute;ria do Registo Civil ou consulte um profissional jur&iacute;dico.
+                    </p>
+                </div>
+
+                <!-- TODO: Uncomment when ready to promote the app
+                <div class="mt-4 bg-orange-50 dark:bg-orange-900/20 border border-orange-200 dark:border-orange-800/40 rounded-2xl p-5 flex items-start gap-4">
+                    <div class="w-10 h-10 min-w-[40px] bg-orange-100 dark:bg-orange-900/40 rounded-xl flex items-center justify-center mt-0.5">
+                        <svg class="w-5 h-5 text-orange-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z"></path></svg>
+                    </div>
+                    <div>
+                        <p class="text-orange-800 dark:text-orange-200 text-sm font-bold mb-1">Utilizadores Premium</p>
+                        <p class="text-orange-700/80 dark:text-orange-300/70 text-xs leading-relaxed">Na <a href="https://app.elios.pt" class="underline font-semibold hover:text-orange-900 dark:hover:text-orange-100">app Elios</a>, utilizadores Premium podem gerar acordos ilimitados e negociar cl&aacute;usulas com o parceiro em tempo real.</p>
+                    </div>
+                </div>
+                -->
+            `
+        }
+
+        // =============================================
+        // Cookie banner
+        // =============================================
+        ;(function() {
+            if (localStorage.getItem('elios_cookie_ok')) return
+            var banner = document.createElement('div')
+            banner.id = 'cookie-banner'
+            banner.style.cssText = 'position:fixed;bottom:0;left:0;right:0;z-index:9999;padding:0 1rem 1rem;pointer-events:none;'
+            banner.innerHTML = '<div style="max-width:540px;margin:0 auto;pointer-events:auto;background:white;border:1px solid #e2e8f0;border-radius:1rem;padding:1.25rem 1.5rem;box-shadow:0 -4px 24px rgba(0,0,0,.08);display:flex;align-items:flex-start;gap:0.875rem;" class="dark:!bg-slate-800 dark:!border-slate-700">'
+                + '<div style="min-width:36px;width:36px;height:36px;border-radius:50%;background:#EFF6FF;display:flex;align-items:center;justify-content:center;margin-top:2px;" class="dark:!bg-blue-900/40">'
+                + '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#3B82F6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg>'
+                + '</div>'
+                + '<div style="flex:1;min-width:0;">'
+                + '<p style="margin:0 0 4px;font-weight:700;font-size:13px;color:#0f172a;" class="dark:!text-white">Preencha ao seu ritmo</p>'
+                + '<p style="margin:0;font-size:12px;line-height:1.5;color:#64748b;" class="dark:!text-slate-400">O seu progresso \u00e9 guardado automaticamente neste navegador. Pode come\u00e7ar agora e continuar quando quiser \u2014 <strong style="color:#334155;" class="dark:!text-slate-300">basta n\u00e3o limpar os dados do navegador (cache/hist\u00f3rico).</strong></p>'
+                + '</div>'
+                + '<button onclick="localStorage.setItem(\'elios_cookie_ok\',\'1\');document.getElementById(\'cookie-banner\').remove()" style="min-width:72px;padding:8px 14px;border:none;border-radius:0.5rem;background:#3B82F6;color:white;font-weight:700;font-size:12px;cursor:pointer;white-space:nowrap;margin-top:2px;" onmouseover="this.style.background=\'#2563EB\'" onmouseout="this.style.background=\'#3B82F6\'">Entendido</button>'
+                + '</div>'
+            document.body.appendChild(banner)
+        })()
+
+        // =============================================
+        // Start
+        // =============================================
+        init()
+    </script>
+</body>
+</html>

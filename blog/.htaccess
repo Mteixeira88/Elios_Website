@@ -1,0 +1,5 @@
+# Allow JSON files in blog directory (overrides parent block)
+<FilesMatch "\.json$">
+    Order allow,deny
+    Allow from all
+</FilesMatch>

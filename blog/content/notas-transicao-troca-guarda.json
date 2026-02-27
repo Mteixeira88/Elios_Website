@@ -1,0 +1,63 @@
+{
+  "sections": [
+    { "type": "text", "content": "A troca de guarda é um dos momentos mais delicados na rotina de famílias com guarda partilhada. Para as crianças, representa a passagem entre dois mundos que, apesar de diferentes, devem funcionar como um só. As **notas de transição** são uma ferramenta simples mas poderosa que pode transformar este momento, garantindo que informações essenciais não se perdem entre casas." },
+    { "type": "heading", "content": "O que são notas de transição?" },
+    { "type": "text", "content": "As notas de transição são breves comunicações escritas que acompanham a criança na troca de guarda. Funcionam como uma espécie de \"diário de bordo\" que permite ao progenitor que recebe a criança saber exatamente o que aconteceu nos dias anteriores: como esteve de saúde, que tarefas escolares tem pendentes, se tomou alguma medicação, ou simplesmente como se sentiu emocionalmente." },
+    { "type": "text", "content": "Ao contrário de uma conversa presencial na porta de casa — que pode facilmente tornar-se tensa ou ser interrompida — as notas escritas permitem uma comunicação estruturada, objetiva e consultável a qualquer momento." },
+    { "type": "heading", "content": "Porque são tão importantes?" },
+    { "type": "text", "content": "A continuidade é fundamental para o bem-estar das crianças. Quando uma informação importante se perde na transição — como uma dose de medicação, um recado da escola, ou o facto de a criança ter tido um dia emocionalmente difícil — as consequências podem ser significativas. As notas de transição resolvem este problema ao criarem um canal de comunicação fiável e consistente." },
+    { "type": "list", "items": [
+      "**Reduzem mal-entendidos:** A informação escrita é clara e não está sujeita a interpretações diferentes.",
+      "**Diminuem o conflito:** Evitam conversas presenciais potencialmente tensas na porta de casa.",
+      "**Protegem a criança:** A criança não precisa de ser a mensageira entre os pais.",
+      "**Criam um registo:** Podem ser consultadas posteriormente se surgir alguma dúvida."
+    ]},
+    { "type": "heading", "content": "O que incluir nas notas de transição" },
+    { "type": "text", "content": "Uma boa nota de transição não precisa de ser longa. O objetivo é transmitir o essencial de forma rápida e organizada. Eis as categorias mais importantes:" },
+    { "type": "subheading", "content": "Saúde e medicação" },
+    { "type": "text", "content": "Se a criança está a tomar medicação, é absolutamente crucial que esta informação seja partilhada. Inclua o nome do medicamento, a dosagem, os horários e quando foi administrada a última dose. Se houve alguma ida ao médico ou sintomas novos, registe-os também." },
+    { "type": "subheading", "content": "Estado emocional" },
+    { "type": "text", "content": "As crianças nem sempre conseguem verbalizar o que sentem. Se a criança teve um dia particularmente difícil, um conflito com um amigo, ou se esteve ansiosa com algo, essa informação ajuda o outro progenitor a estar mais atento e a oferecer o suporte adequado." },
+    { "type": "subheading", "content": "Escola e trabalhos de casa" },
+    { "type": "text", "content": "Testes marcados, trabalhos por entregar, projetos em curso — tudo isto deve ser comunicado. Nada é mais frustrante para uma criança do que chegar à escola sem o trabalho feito porque a informação se perdeu na transição." },
+    { "type": "subheading", "content": "Alimentação e rotinas" },
+    { "type": "text", "content": "Se a criança comeu menos do que o habitual, se recusou determinado alimento, ou se houve alguma alteração na rotina de sono, vale a pena mencionar. Estas pequenas informações ajudam a manter a consistência." },
+    { "type": "subheading", "content": "Eventos e compromissos" },
+    { "type": "text", "content": "Festas de aniversário de amigos, atividades extracurriculares com horário diferente, consultas marcadas — qualquer evento que caia no período de guarda do outro progenitor deve ser comunicado com antecedência." },
+    { "type": "heading", "content": "Como manter o tom adequado" },
+    { "type": "text", "content": "A regra de ouro das notas de transição é simples: **mantenha o foco na criança**. As notas não são o lugar para discutir questões entre os pais, fazer críticas, ou expressar frustrações. O tom deve ser factual, neutro e construtivo." },
+    { "type": "quote", "content": "Em vez de \"Ele não quis fazer nada o fim de semana todo\", prefira \"O João esteve mais cansado este fim de semana. Pode precisar de descansar um pouco mais nos próximos dias.\"" },
+    { "type": "text", "content": "Algumas dicas para manter o tom adequado:" },
+    { "type": "ordered-list", "items": [
+      "Escreva como se um juiz fosse ler a nota — mantenha-a profissional e respeitosa.",
+      "Use linguagem descritiva em vez de avaliativa. Descreva comportamentos, não julgue.",
+      "Evite sarcasmo, ironia ou comentários passivo-agressivos.",
+      "Foque-se em factos e observações, não em interpretações.",
+      "Se estiver emocionalmente carregado, espere antes de escrever."
+    ]},
+    { "type": "heading", "content": "A consistência faz a diferença" },
+    { "type": "text", "content": "As notas de transição funcionam melhor quando são um hábito, não uma exceção. Mesmo que \"não haja nada de especial para dizer\", uma breve nota com \"Tudo correu bem, sem novidades\" transmite cuidado e compromisso com a comunicação. Com o tempo, este hábito torna-se natural e ambos os progenitores passam a contar com esta informação." },
+    { "type": "heading", "content": "A tecnologia como aliada" },
+    { "type": "text", "content": "Antigamente, as notas de transição podiam ser feitas num caderno que acompanhava a mochila da criança. Hoje, existem ferramentas digitais que tornam este processo muito mais prático e seguro. Plataformas como o **Elios** permitem adicionar notas de transição diretamente associadas aos eventos de guarda, garantindo que a informação está sempre disponível, encriptada e organizada." },
+    { "type": "text", "content": "As vantagens de usar uma plataforma digital incluem:" },
+    { "type": "list", "items": [
+      "A informação não se perde (ao contrário de um papel ou caderno).",
+      "Ambos os progenitores têm acesso imediato, mesmo antes da troca física.",
+      "As notas ficam associadas a datas específicas, criando um histórico consultável.",
+      "A encriptação garante que apenas os progenitores podem ler o conteúdo."
+    ]},
+    { "type": "heading", "content": "Tornar a transição mais suave para as crianças" },
+    { "type": "text", "content": "Para além das notas escritas, há práticas que ajudam a tornar o momento da troca menos stressante para os mais pequenos:" },
+    { "type": "list", "items": [
+      "**Mantenha a pontualidade:** Atrasos geram ansiedade. Respeite os horários acordados.",
+      "**Seja positivo:** Encoraje a criança a divertir-se na casa do outro progenitor.",
+      "**Evite conflitos à porta:** Se há assuntos por resolver, tratem-nos noutro momento.",
+      "**Permita objetos de conforto:** Um peluche ou cobertor que viaja entre casas pode ser reconfortante.",
+      "**Não interrogue a criança:** Evite perguntas sobre o que aconteceu na outra casa mal ela chega."
+    ]},
+    { "type": "heading", "content": "Evitar usar as transições como campo de batalha" },
+    { "type": "text", "content": "Um dos erros mais comuns é transformar o momento da troca de guarda numa oportunidade para discutir questões pendentes, fazer cobranças, ou expressar descontentamento. As crianças são extremamente sensíveis a estas tensões, mesmo quando os pais pensam que estão a ser discretos." },
+    { "type": "text", "content": "As notas de transição ajudam precisamente a separar a comunicação prática da emocional. As questões sobre a criança ficam registadas por escrito; as questões entre os pais podem ser tratadas noutro contexto, preferencialmente por mensagem ou através de uma plataforma dedicada, longe dos olhos e ouvidos das crianças." },
+    { "type": "text", "content": "As notas de transição não são apenas um detalhe organizativo — são um ato de cuidado. Ao investir cinco minutos a escrever o essencial antes de cada troca, está a garantir que o seu filho tem a continuidade e o suporte de que precisa, independentemente da casa onde estiver. E isso, a longo prazo, faz toda a diferença." }
+  ]
+}

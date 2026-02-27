@@ -1,0 +1,71 @@
+{
+  "sections": [
+    { "type": "text", "content": "A pensão de alimentos é, provavelmente, o tema mais sensível — e mais pesquisado — entre pais separados em Portugal. Quanto se paga? Como se calcula? O que fazer quando o outro progenitor não cumpre? Neste guia, explicamos tudo o que precisa de saber sobre a pensão de alimentos a menores em 2026, com base na legislação portuguesa em vigor." },
+    { "type": "heading", "content": "1. O Que é a Pensão de Alimentos?" },
+    { "type": "text", "content": "A pensão de alimentos é uma prestação mensal obrigatória que um dos progenitores paga ao outro para garantir o sustento, a habitação, o vestuário, a educação e a saúde dos filhos menores. Está prevista no **Código Civil (artigos 1878.º a 1880.º e 2003.º a 2023.º)** e é fixada por acordo entre os pais ou por decisão do tribunal." },
+    { "type": "text", "content": "A obrigação não se limita a crianças: a pensão pode estender-se até aos **25 anos** se o filho estiver a frequentar o ensino superior ou formação profissional e não tiver ainda autonomia financeira." },
+    { "type": "heading", "content": "2. Como se Calcula o Valor?" },
+    { "type": "text", "content": "Não existe uma fórmula fixa na lei portuguesa. O valor é determinado com base em dois critérios fundamentais:" },
+    { "type": "ordered-list", "items": [
+      "**As necessidades do menor** — alimentação, habitação, educação, saúde, vestuário, atividades extracurriculares e lazer.",
+      "**A capacidade económica do progenitor obrigado** — rendimentos líquidos, despesas fixas, outras obrigações familiares e o custo de vida na região."
+    ]},
+    { "type": "text", "content": "Na prática, os tribunais portugueses tendem a fixar valores entre **150€ e 500€ por filho**, dependendo do caso. Em situações de rendimentos mais elevados, o valor pode ser significativamente superior. Quando o progenitor obrigado está desempregado ou sem rendimentos comprovados, o tribunal pode fixar um valor mínimo — frequentemente entre **100€ e 150€**." },
+    { "type": "quote", "content": "O tribunal decide sempre com base no interesse superior da criança. Mesmo que o progenitor alegue não ter rendimentos, o juiz pode arbitrar um valor mínimo com base na presunção de capacidade para trabalhar." },
+    { "type": "heading", "content": "3. Pensão de Alimentos vs. Despesas Extraordinárias" },
+    { "type": "text", "content": "É fundamental distinguir estes dois conceitos, porque são fonte de muitos conflitos entre pais separados:" },
+    { "type": "list", "items": [
+      "**Pensão de alimentos** — cobre as despesas correntes e previsíveis do dia-a-dia (alimentação, habitação, vestuário, transporte, material escolar básico).",
+      "**Despesas extraordinárias** — são gastos imprevisíveis ou excepcionais que não estão cobertos pela pensão (aparelhos dentários, óculos, explicações, atividades desportivas, viagens escolares, tratamentos médicos especializados)."
+    ]},
+    { "type": "text", "content": "As despesas extraordinárias são, regra geral, divididas em **partes iguais (50/50)** entre os progenitores, salvo acordo diferente. O Acordo de Regulação das Responsabilidades Parentais deve especificar claramente esta divisão para evitar ambiguidades." },
+    { "type": "heading", "content": "4. Como é Fixada a Pensão?" },
+    { "type": "text", "content": "Existem três vias para fixar a pensão de alimentos:" },
+    { "type": "subheading", "content": "a) Por Mútuo Acordo (Conservatória)" },
+    { "type": "text", "content": "Se ambos os pais concordarem com o valor, o acordo pode ser formalizado na **Conservatória do Registo Civil**, num processo rápido e com custos reduzidos (aproximadamente **275€**). O acordo é depois enviado ao Ministério Público para homologação." },
+    { "type": "subheading", "content": "b) Por Mediação Familiar" },
+    { "type": "text", "content": "O **Sistema de Mediação Familiar (SMF)** é um serviço público e gratuito que ajuda os pais a chegarem a acordo com o apoio de um mediador certificado. É uma alternativa menos adversarial ao tribunal." },
+    { "type": "subheading", "content": "c) Por Decisão Judicial" },
+    { "type": "text", "content": "Quando não há acordo, o processo segue para o **Tribunal de Família e Menores**, onde o juiz fixa o valor com base nas provas apresentadas (recibos de vencimento, declarações de IRS, despesas documentadas)." },
+    { "type": "heading", "content": "5. Quando o Outro Progenitor Não Paga" },
+    { "type": "text", "content": "O incumprimento da pensão de alimentos é um dos problemas mais frequentes e pode ter **consequências graves** para quem não paga:" },
+    { "type": "ordered-list", "items": [
+      "**Ação de execução** — O progenitor credor pode requerer a execução judicial da dívida, com penhora de vencimento, contas bancárias ou bens do devedor.",
+      "**Crime de violação de obrigação de alimentos** — Nos termos do **artigo 250.º do Código Penal**, o incumprimento pode constituir crime punível com pena de multa até 120 dias ou prisão até 1 ano.",
+      "**Fundo de Garantia de Alimentos Devidos a Menores (FGADM)** — Quando o devedor não paga e não tem meios, o Estado pode assegurar uma prestação mensal ao menor, que depois cobra ao devedor."
+    ]},
+    { "type": "text", "content": "Para acionar qualquer destas vias, é essencial ter **documentação organizada**: comprovativos de pagamentos feitos, comunicações sobre atrasos e um registo claro dos valores em dívida." },
+    { "type": "heading", "content": "6. Como Pedir a Alteração do Valor" },
+    { "type": "text", "content": "A pensão de alimentos não é imutável. Pode ser revista sempre que haja uma **alteração superveniente das circunstâncias** — tanto para aumentar como para reduzir o valor." },
+    { "type": "text", "content": "Situações que justificam a revisão:" },
+    { "type": "list", "items": [
+      "O filho mudou de escola para um estabelecimento mais caro.",
+      "Surgiram necessidades médicas ou terapêuticas novas.",
+      "O progenitor obrigado perdeu o emprego ou teve uma redução significativa de rendimentos.",
+      "O progenitor obrigado passou a ter rendimentos muito superiores.",
+      "O custo de vida aumentou significativamente desde a última fixação."
+    ]},
+    { "type": "text", "content": "O pedido de revisão pode ser feito por mútuo acordo na Conservatória ou, na falta de acordo, através de requerimento ao Tribunal de Família." },
+    { "type": "heading", "content": "7. Dicas Práticas Para Evitar Conflitos" },
+    { "type": "text", "content": "A maioria dos conflitos sobre pensão de alimentos nasce da falta de transparência e de documentação. Seguir estas práticas pode poupar-lhe muitas dores de cabeça:" },
+    { "type": "ordered-list", "items": [
+      "**Faça sempre transferência bancária** — Evite pagamentos em dinheiro. A transferência fica registada e serve como comprovativo.",
+      "**Guarde todos os recibos de despesas extraordinárias** — Fotografe ou digitalize cada recibo no momento da compra.",
+      "**Comunique por escrito** — Pedidos de reembolso e propostas de despesas extraordinárias devem ser sempre por escrito, nunca apenas verbais.",
+      "**Reveja anualmente** — No início de cada ano letivo, avalie se o valor fixado ainda é adequado às necessidades reais do menor.",
+      "**Use uma plataforma de gestão** — Centralizar pagamentos, recibos e comunicação num único local elimina o \"disse que disse\"."
+    ]},
+    { "type": "heading", "content": "8. Como a Elios Ajuda na Gestão da Pensão" },
+    { "type": "text", "content": "A Elios foi desenhada para resolver exatamente estes problemas. Com o módulo de **Finanças**, ambos os pais têm acesso a:" },
+    { "type": "list", "items": [
+      "**Registo de despesas com comprovativo** — Faça upload de recibos diretamente na app, organizados por mês e categoria.",
+      "**Balanço atualizado** — Saiba exatamente quem deve a quem, a qualquer momento.",
+      "**Minutas legais prontas** — Se precisar de formalizar um pedido de reembolso ou notificar uma dívida, tem documentos profissionais disponíveis.",
+      "**Encriptação total** — Todos os dados financeiros são encriptados ponta-a-ponta. Nem a Elios tem acesso às suas informações."
+    ]},
+    { "type": "heading", "content": "Conclusão" },
+    { "type": "text", "content": "A pensão de alimentos existe para proteger o bem-estar dos filhos, não para punir nenhum dos pais. Quando há transparência, documentação e boa-fé, a gestão financeira entre casas torna-se previsível e menos conflituosa. Se está numa situação de incumprimento ou precisa de rever o valor, não hesite em procurar aconselhamento jurídico — e mantenha sempre os seus registos organizados." },
+    { "type": "text", "content": "*Este artigo tem fins meramente informativos e não substitui a consulta de um advogado ou solicitador.*" },
+    { "type": "text", "content": "Precisa de organizar as despesas dos seus filhos? **[Experimente a Elios gratuitamente](https://app.elios.pt)**." }
+  ]
+}

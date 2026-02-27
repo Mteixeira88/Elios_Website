@@ -1,0 +1,305 @@
+{
+  "categories": {
+    "guarda": {
+      "label": "Guarda Partilhada",
+      "color": "blue"
+    },
+    "comunicacao": {
+      "label": "Comunicação",
+      "color": "green"
+    },
+    "financas": {
+      "label": "Finanças",
+      "color": "orange"
+    },
+    "legal": {
+      "label": "Direitos Legais",
+      "color": "purple"
+    },
+    "bem-estar": {
+      "label": "Bem-Estar",
+      "color": "teal"
+    }
+  },
+  "posts": [
+    {
+      "slug": "guarda-partilhada-portugal",
+      "url": "/blog/guarda-partilhada-portugal",
+      "canonical": "https://elios.pt/blog/guarda-partilhada-portugal",
+      "title": "Guarda Partilhada em Portugal: O Que Precisa de Saber",
+      "description": "Saiba tudo sobre a guarda partilhada em Portugal: legislação, diferenças entre guarda conjunta e residência alternada, direitos dos pais e dicas práticas.",
+      "excerpt": "Conheça os seus direitos e deveres na guarda partilhada. Desde a legislação portuguesa às melhores práticas para o bem-estar das crianças.",
+      "category": "guarda",
+      "breadcrumb": "Guarda Partilhada",
+      "image": "/assets/blog/guarda_partilhada/main.png",
+      "imageAlt": "Pais a organizarem o calendário de guarda partilhada dos filhos",
+      "date": "2026-02-01",
+      "readTime": 8,
+      "relatedSlugs": ["comunicacao-ex-parceiro", "despesas-partilhadas-separacao", "direitos-criancas-divorcio"],
+      "relatedMinutas": [
+        { "title": "Troca Temporária de Dias", "url": "/minutas/regime/troca-dias-guarda" },
+        { "title": "Plano de Férias Anual", "url": "/minutas/regime/plano-ferias-filhos" },
+        { "title": "Autorização de Saída do País", "url": "/minutas/travel/autorizacao-saida-pais-menor" }
+      ],
+      "relatedSimulators": [
+        { "title": "Simulador Pensão de Alimentos", "url": "/simulador-pensao-alimentos" }
+      ],
+      "showAcordo": true
+    },
+    {
+      "slug": "comunicacao-ex-parceiro",
+      "url": "/blog/comunicacao-ex-parceiro",
+      "canonical": "https://elios.pt/blog/comunicacao-ex-parceiro",
+      "title": "Como Comunicar Eficazmente com o Ex-Parceiro Sobre os Filhos",
+      "description": "Estratégias práticas para manter uma comunicação saudável e eficaz com o ex-parceiro sobre os filhos. Dicas para uma co-parentalidade positiva e sem conflitos.",
+      "excerpt": "Estratégias práticas para manter uma comunicação respeitosa e focada nas crianças, mesmo em situações difíceis.",
+      "category": "comunicacao",
+      "breadcrumb": "Comunicação com o Ex-Parceiro",
+      "image": "/assets/blog/comunicar_eficazmente/main.png",
+      "imageAlt": "Comunicação positiva entre pais separados sobre os filhos",
+      "date": "2026-02-03",
+      "readTime": 7,
+      "relatedSlugs": ["guarda-partilhada-portugal", "despesas-partilhadas-separacao", "direitos-criancas-divorcio"],
+      "relatedMinutas": [
+        { "title": "Comunicação de Viagem Nacional", "url": "/minutas/travel/comunicacao-viagem-nacional" },
+        { "title": "Comunicação de Saúde/Alergia", "url": "/minutas/health/comunicacao-saude-alergia" }
+      ]
+    },
+    {
+      "slug": "despesas-partilhadas-separacao",
+      "url": "/blog/despesas-partilhadas-separacao",
+      "canonical": "https://elios.pt/blog/despesas-partilhadas-separacao",
+      "title": "Gestão de Despesas Partilhadas Após a Separação",
+      "description": "Guia completo para gerir despesas partilhadas com o ex-parceiro após a separação. Como dividir custos dos filhos, registar despesas e evitar conflitos financeiros.",
+      "excerpt": "Como dividir despesas escolares, médicas e extracurriculares de forma justa e transparente entre ambos os pais.",
+      "category": "financas",
+      "breadcrumb": "Despesas Partilhadas",
+      "image": "/assets/blog/gestao_despesas/main.png",
+      "imageAlt": "Organização de despesas partilhadas entre pais separados",
+      "date": "2026-02-05",
+      "readTime": 8,
+      "relatedSlugs": ["guarda-partilhada-portugal", "comunicacao-ex-parceiro", "direitos-criancas-divorcio"],
+      "relatedMinutas": [
+        { "title": "Pedido de Reembolso", "url": "/minutas/expenses/pedido-reembolso-despesas" },
+        { "title": "Proposta de Despesa Extra", "url": "/minutas/expenses/proposta-despesa-extraordinaria" },
+        { "title": "Interpelação de Dívida", "url": "/minutas/compliance/divida-pensao-alimentos" }
+      ],
+      "relatedSimulators": [
+        { "title": "Simulador Pensão de Alimentos", "url": "/simulador-pensao-alimentos" }
+      ]
+    },
+    {
+      "slug": "notas-transicao-troca-guarda",
+      "url": "/blog/notas-transicao-troca-guarda",
+      "canonical": "https://elios.pt/blog/notas-transicao-troca-guarda",
+      "title": "Notas de Transição: Como Facilitar a Troca de Guarda",
+      "description": "Descubra como as notas de transição podem transformar a troca de guarda numa experiência mais tranquila para os seus filhos. Dicas práticas e exemplos.",
+      "excerpt": "A importância de partilhar informações relevantes durante as transições de guarda para garantir continuidade e segurança.",
+      "category": "guarda",
+      "breadcrumb": "Notas de Transição",
+      "image": "/assets/blog/notas_transicao/main.png",
+      "imageAlt": "Momento de transição de guarda entre pais com notas importantes",
+      "date": "2026-02-06",
+      "readTime": 7,
+      "relatedSlugs": ["guarda-partilhada-portugal", "rotina-estavel-duas-casas", "comunicacao-ex-parceiro"],
+      "relatedMinutas": [
+        { "title": "Troca Temporária de Dias", "url": "/minutas/regime/troca-dias-guarda" },
+        { "title": "Incumprimento de Horário", "url": "/minutas/compliance/incumprimento-horario-guarda" }
+      ]
+    },
+    {
+      "slug": "direitos-criancas-divorcio",
+      "url": "/blog/direitos-criancas-divorcio",
+      "canonical": "https://elios.pt/blog/direitos-criancas-divorcio",
+      "title": "Direitos das Crianças no Divórcio em Portugal",
+      "description": "Conheça os direitos das crianças no contexto de divórcio em Portugal. Legislação, proteção dos menores, audição da criança e como garantir o seu superior interesse.",
+      "excerpt": "O que diz a lei portuguesa sobre os direitos das crianças durante e após o processo de divórcio dos pais.",
+      "category": "legal",
+      "breadcrumb": "Direitos das Crianças",
+      "image": "/assets/blog/direitos_crianca/main.png",
+      "imageAlt": "Direitos legais das crianças no contexto do divórcio em Portugal",
+      "date": "2026-02-07",
+      "readTime": 9,
+      "relatedSlugs": ["guarda-partilhada-portugal", "acordo-parental-entendimento", "comunicacao-ex-parceiro"],
+      "relatedMinutas": [
+        { "title": "Autorização de Imagem", "url": "/minutas/misc/autorizacao-imagem-menor" },
+        { "title": "Consentimento Ato Médico", "url": "/minutas/health/consentimento-ato-medico-menor" }
+      ],
+      "relatedSimulators": [
+        { "title": "Simulador Pensão de Alimentos", "url": "/simulador-pensao-alimentos" }
+      ],
+      "showAcordo": true
+    },
+    {
+      "slug": "rotina-estavel-duas-casas",
+      "url": "/blog/rotina-estavel-duas-casas",
+      "canonical": "https://elios.pt/blog/rotina-estavel-duas-casas",
+      "title": "Como Criar uma Rotina Estável Entre Duas Casas",
+      "description": "Guia prático para criar uma rotina consistente para crianças que vivem entre duas casas. Horários, regras e estratégias para uma transição suave.",
+      "excerpt": "Dicas para manter consistência nas rotinas das crianças, desde horários de sono até regras e responsabilidades.",
+      "category": "bem-estar",
+      "breadcrumb": "Rotina Estável",
+      "image": "/assets/blog/rotina/main.png",
+      "imageAlt": "Criança feliz com rotina estável entre as duas casas dos pais",
+      "date": "2026-02-08",
+      "readTime": 7,
+      "relatedSlugs": ["notas-transicao-troca-guarda", "guarda-partilhada-portugal", "co-parentalidade-positiva"],
+      "relatedMinutas": [
+        { "title": "Troca Temporária de Dias", "url": "/minutas/regime/troca-dias-guarda" },
+        { "title": "Plano de Férias Anual", "url": "/minutas/regime/plano-ferias-filhos" }
+      ]
+    },
+    {
+      "slug": "co-parentalidade-positiva",
+      "url": "/blog/co-parentalidade-positiva",
+      "canonical": "https://elios.pt/blog/co-parentalidade-positiva",
+      "title": "A Importância da Co-Parentalidade Positiva",
+      "description": "Descubra como a co-parentalidade positiva beneficia as crianças após a separação. Estratégias práticas para uma relação parental saudável e colaborativa.",
+      "excerpt": "Como uma relação colaborativa entre pais separados impacta positivamente o desenvolvimento emocional das crianças.",
+      "category": "bem-estar",
+      "breadcrumb": "Co-Parentalidade Positiva",
+      "image": "/assets/blog/co_parentalidade_positiva/main.png",
+      "imageAlt": "Família a praticar co-parentalidade positiva com as crianças felizes",
+      "date": "2026-02-10",
+      "readTime": 8,
+      "relatedSlugs": ["comunicacao-ex-parceiro", "rotina-estavel-duas-casas", "direitos-criancas-divorcio"],
+      "relatedMinutas": [
+        { "title": "Comunicação de Viagem Nacional", "url": "/minutas/travel/comunicacao-viagem-nacional" },
+        { "title": "Comunicação de Saúde/Alergia", "url": "/minutas/health/comunicacao-saude-alergia" }
+      ]
+    },
+    {
+      "slug": "acordo-parental-entendimento",
+      "url": "/blog/acordo-parental-entendimento",
+      "canonical": "https://elios.pt/blog/acordo-parental-entendimento",
+      "title": "Acordo Parental: Como Chegar a um Entendimento",
+      "description": "Saiba como criar um acordo parental justo e equilibrado após a separação. Guia completo sobre mediação, negociação e os elementos essenciais do acordo em Portugal.",
+      "excerpt": "Guia prático para negociar e formalizar um acordo parental justo, desde responsabilidades até decisões sobre educação.",
+      "category": "legal",
+      "breadcrumb": "Acordo Parental",
+      "image": "/assets/blog/acordo_parental/main.png",
+      "imageAlt": "Pais a negociarem um acordo parental em conjunto",
+      "date": "2026-02-12",
+      "readTime": 10,
+      "relatedSlugs": ["direitos-criancas-divorcio", "guarda-partilhada-portugal", "despesas-partilhadas-separacao"],
+      "relatedMinutas": [
+        { "title": "Plano de Férias Anual", "url": "/minutas/regime/plano-ferias-filhos" },
+        { "title": "Autorização de Saída do País", "url": "/minutas/travel/autorizacao-saida-pais-menor" }
+      ],
+      "relatedSimulators": [
+        { "title": "Simulador Pensão de Alimentos", "url": "/simulador-pensao-alimentos" }
+      ],
+      "showAcordo": true
+    },
+    {
+      "slug": "regulacao-responsabilidades-parentais",
+      "url": "/blog/regulacao-responsabilidades-parentais",
+      "canonical": "https://elios.pt/blog/regulacao-responsabilidades-parentais",
+      "title": "Regulação das Responsabilidades Parentais: Guia Completo",
+      "description": "Tudo o que precisa de saber sobre a Regulação das Responsabilidades Parentais (RERP) em Portugal: o que deve constar no acordo, como funciona o mútuo acordo na Conservatória, e como obter validação do Ministério Público.",
+      "excerpt": "Saiba o que deve constar obrigatoriamente na RERP, como funciona o mútuo acordo na Conservatória e como evitar que o seu acordo seja devolvido pelo Ministério Público.",
+      "category": "legal",
+      "breadcrumb": "RERP em Portugal",
+      "image": "/assets/blog/stoy_image.png",
+      "imageAlt": "Documento de Regulação das Responsabilidades Parentais em Portugal",
+      "date": "2026-02-14",
+      "readTime": 10,
+      "relatedSlugs": ["guarda-partilhada-portugal", "acordo-parental-entendimento", "direitos-criancas-divorcio"],
+      "relatedMinutas": [
+        { "title": "Plano de Férias Anual", "url": "/minutas/regime/plano-ferias-filhos" },
+        { "title": "Autorização de Saída do País", "url": "/minutas/travel/autorizacao-saida-pais-menor" }
+      ],
+      "relatedSimulators": [
+        { "title": "Simulador Pensão de Alimentos", "url": "/simulador-pensao-alimentos" }
+      ],
+      "showAcordo": true
+    },
+    {
+      "slug": "guarda-partilhada-irs",
+      "url": "/blog/guarda-partilhada-irs",
+      "canonical": "https://elios.pt/blog/guarda-partilhada-irs",
+      "title": "Guarda Partilhada e IRS: Como Declarar os Filhos e as Despesas Sem Erros",
+      "description": "Guia completo sobre IRS em regime de guarda partilhada em Portugal: como declarar dependentes em residência alternada, dividir despesas no e-Fatura e evitar erros com a Autoridade Tributária.",
+      "excerpt": "Saiba como declarar os filhos no IRS em regime de residência alternada, dividir as despesas no e-Fatura e evitar os erros mais comuns com a Autoridade Tributária.",
+      "category": "financas",
+      "breadcrumb": "Guarda Partilhada e IRS",
+      "image": "/assets/blog/guarda_partilhada_irs/main.png",
+      "imageAlt": "Declaração de IRS em regime de guarda partilhada com filhos",
+      "date": "2026-02-15",
+      "readTime": 8,
+      "relatedSlugs": ["guarda-partilhada-portugal", "despesas-partilhadas-separacao", "acordo-parental-entendimento"],
+      "relatedMinutas": [
+        { "title": "Pedido de Reembolso", "url": "/minutas/expenses/pedido-reembolso-despesas" },
+        { "title": "Proposta de Despesa Extra", "url": "/minutas/expenses/proposta-despesa-extraordinaria" }
+      ],
+      "relatedSimulators": [
+        { "title": "Simulador IRS", "url": "/simulador-irs" },
+        { "title": "Simulador Pensão de Alimentos", "url": "/simulador-pensao-alimentos" }
+      ]
+    },
+    {
+      "slug": "co-parentalidade-digital",
+      "url": "/blog/co-parentalidade-digital",
+      "canonical": "https://elios.pt/blog/co-parentalidade-digital",
+      "title": "Gestão da Co-Parentalidade Digital: Como a Tecnologia Simplifica o Dia-a-Dia",
+      "description": "Descubra como plataformas digitais de co-parentalidade ajudam pais separados a organizar calendários, despesas e comunicação. Guia prático com o Elios.",
+      "excerpt": "Como a tecnologia transforma a gestão familiar após a separação: calendários partilhados, despesas documentadas e comunicação estruturada.",
+      "category": "comunicacao",
+      "breadcrumb": "Co-Parentalidade Digital",
+      "image": "/assets/blog/co_parentalidade_digital/main.png",
+      "imageAlt": "Pais separados a gerir a co-parentalidade através de uma plataforma digital",
+      "date": "2026-02-17",
+      "readTime": 8,
+      "relatedSlugs": ["comunicacao-ex-parceiro", "despesas-partilhadas-separacao", "notas-transicao-troca-guarda"],
+      "showAcordo": true
+    },
+    {
+      "slug": "problemas-comuns-co-parentalidade",
+      "url": "/blog/problemas-comuns-co-parentalidade",
+      "canonical": "https://elios.pt/blog/problemas-comuns-co-parentalidade",
+      "title": "5 Problemas Comuns na Co-Parentalidade (e Como Resolvê-los)",
+      "description": "Os 5 problemas mais frequentes entre pais separados — despesas, comunicação, calendários, filhos como mensageiros e falta de documentação — e soluções práticas para cada um.",
+      "excerpt": "Despesas por dividir, informação que não chega, filhos no meio da comunicação. Conheça os 5 problemas mais comuns e como resolvê-los.",
+      "category": "bem-estar",
+      "breadcrumb": "Problemas Comuns",
+      "image": "/assets/blog/problemas_comuns_co_parentalidade/main.png",
+      "imageAlt": "Pais separados a resolver problemas comuns da co-parentalidade",
+      "date": "2026-02-19",
+      "readTime": 9,
+      "relatedSlugs": ["co-parentalidade-positiva", "co-parentalidade-digital", "comunicacao-ex-parceiro"],
+      "relatedMinutas": [
+        { "title": "Pedido de Reembolso", "url": "/minutas/expenses/pedido-reembolso-despesas" },
+        { "title": "Incumprimento de Horário", "url": "/minutas/compliance/incumprimento-horario-guarda" },
+        { "title": "Troca Temporária de Dias", "url": "/minutas/regime/troca-dias-guarda" }
+      ],
+      "relatedSimulators": [
+        { "title": "Simulador Pensão de Alimentos", "url": "/simulador-pensao-alimentos" }
+      ]
+    },
+    {
+      "slug": "pensao-alimentos-portugal",
+      "url": "/blog/pensao-alimentos-portugal",
+      "canonical": "https://elios.pt/blog/pensao-alimentos-portugal",
+      "title": "Pensão de Alimentos em Portugal: Guia Completo para 2026",
+      "description": "Tudo sobre pensão de alimentos a menores em Portugal: como se calcula, como é fixada, o que fazer em caso de incumprimento e como pedir a revisão do valor.",
+      "excerpt": "Quanto se paga de pensão de alimentos? Como se calcula? O que fazer quando o outro progenitor não cumpre? Guia completo com a legislação portuguesa em vigor.",
+      "category": "legal",
+      "breadcrumb": "Pensão de Alimentos",
+      "image": "/assets/blog/pensao_alimentos/main.png",
+      "imageAlt": "Gestão de pensão de alimentos entre pais separados em Portugal",
+      "date": "2026-02-25",
+      "readTime": 9,
+      "relatedSlugs": ["despesas-partilhadas-separacao", "guarda-partilhada-irs", "regulacao-responsabilidades-parentais"],
+      "relatedMinutas": [
+        { "title": "Interpelação de Dívida de Pensão", "url": "/minutas/compliance/divida-pensao-alimentos" },
+        { "title": "Pedido de Reembolso de Despesas", "url": "/minutas/expenses/pedido-reembolso-despesas" },
+        { "title": "Proposta de Despesa Extraordinária", "url": "/minutas/expenses/proposta-despesa-extraordinaria" }
+      ],
+      "relatedSimulators": [
+        { "title": "Simulador Pensão de Alimentos", "url": "/simulador-pensao-alimentos" },
+        { "title": "Simulador IRS", "url": "/simulador-irs" }
+      ],
+      "showAcordo": true
+    }
+  ]
+}

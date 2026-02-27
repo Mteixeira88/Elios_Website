@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="pt-pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=AW-17957417918"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'AW-17957417918');
+      gtag('config', 'G-9QCKJQ0TMZ');
+    </script>
+    <title>Verificar Documento - Elios</title>
+    <meta name="description" content="Verifique a autenticidade de documentos gerados pela Elios. Insira o código de verificação para confirmar a validade do documento.">
+    <meta name="theme-color" content="#3B82F6">
+    <link rel="canonical" href="https://elios.pt/verificar">
+    <meta property="og:title" content="Verificar Documento - Elios">
+    <meta property="og:description" content="Verifique a autenticidade de documentos gerados pela Elios. Insira o código de verificação para confirmar a validade do documento.">
+    <meta property="og:image" content="https://elios.pt/og-image.png">
+    <meta property="og:url" content="https://elios.pt/verificar">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="pt_PT">
+    <meta property="og:site_name" content="Elios">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Verificar Documento - Elios">
+    <meta name="twitter:description" content="Verifique a autenticidade de documentos gerados pela Elios. Insira o código de verificação para confirmar a validade do documento.">
+    <meta name="twitter:image" content="https://elios.pt/og-image.png">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = { darkMode: 'media' }
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Plus Jakarta Sans', sans-serif; }
+        .scroll-reveal { opacity: 0; transform: translateY(30px); transition: all 1s ease-out; }
+        .scroll-reveal.visible { opacity: 1; transform: translateY(0); }
+    </style>
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "name": "Verificar Documento - Elios",
+        "description": "Verifique a autenticidade de documentos gerados pela Elios. Insira o código de verificação para confirmar a validade do documento.",
+        "url": "https://elios.pt/verificar",
+        "isPartOf": {
+            "@type": "WebSite",
+            "name": "Elios",
+            "url": "https://elios.pt"
+        }
+    }
+    </script>
+</head>
+<body class="bg-slate-50 dark:bg-slate-900 text-slate-900 dark:text-slate-100 min-h-screen">
+
+    <!-- Navigation (injected by site-components.js) -->
+    <div id="site-nav"></div>
+
+    <main class="pt-32 pb-24 px-6">
+        <div class="max-w-2xl mx-auto">
+            <!-- Header -->
+            <div class="text-center mb-12 scroll-reveal">
+                <div class="w-20 h-20 bg-green-100 rounded-3xl flex items-center justify-center mx-auto mb-6">
+                    <svg class="w-10 h-10 text-green-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path></svg>
+                </div>
+                <h1 class="text-4xl font-extrabold text-slate-900 dark:text-white mb-4 tracking-tight">Verificar Documento</h1>
+                <p class="text-lg text-slate-500 dark:text-slate-400">Confirme a autenticidade de um tópico ou relatório da Elios.</p>
+            </div>
+
+            <!-- Verification Form -->
+            <div class="bg-white dark:bg-slate-800 rounded-[32px] shadow-xl p-8 md:p-12 scroll-reveal">
+                <form id="verification-form" class="space-y-6">
+                    <div>
+                        <label for="code" class="block text-sm font-bold text-slate-700 dark:text-slate-300 mb-2">Código de Verificação</label>
+                        <input
+                            type="text"
+                            id="code"
+                            name="code"
+                            placeholder="Ex: ELIOS-ABC123"
+                            class="w-full px-6 py-4 border-2 border-slate-200 dark:border-slate-600 dark:bg-slate-700 dark:text-white rounded-2xl text-lg font-mono focus:border-blue-500 focus:outline-none transition-colors"
+                            required
+                        >
+                        <p class="text-sm text-slate-400 mt-2">O código encontra-se no rodapé do documento ou relatório.</p>
+                    </div>
+
+                    <!-- Optional File Upload -->
+                    <div class="border-t border-slate-100 dark:border-slate-700 pt-6">
+                        <label class="block text-sm font-bold text-slate-700 dark:text-slate-300 mb-2">
+                            Verificar Integridade do Ficheiro
+                            <span class="font-normal text-slate-400">(opcional)</span>
+                        </label>
+                        <div id="file-drop-zone" class="relative border-2 border-dashed border-slate-200 dark:border-slate-600 rounded-2xl p-6 text-center hover:border-blue-400 transition-colors cursor-pointer">
+                            <input
+                                type="file"
+                                id="file-input"
+                                name="file"
+                                class="absolute inset-0 w-full h-full opacity-0 cursor-pointer"
+                                accept=".pdf,.png,.jpg,.jpeg"
+                            >
+                            <div id="file-placeholder" class="space-y-2">
+                                <svg class="w-10 h-10 mx-auto text-slate-300 dark:text-slate-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 16a4 4 0 01-.88-7.903A5 5 0 1115.9 6L16 6a5 5 0 011 9.9M15 13l-3-3m0 0l-3 3m3-3v12"></path></svg>
+                                <p class="text-sm text-slate-500 dark:text-slate-400">Arraste o ficheiro ou clique para selecionar</p>
+                                <p class="text-xs text-slate-400">PDF, PNG ou JPG</p>
+                            </div>
+                            <div id="file-selected" class="hidden">
+                                <div class="flex items-center justify-center gap-3">
+                                    <svg class="w-8 h-8 text-blue-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path></svg>
+                                    <div class="text-left">
+                                        <p id="file-name" class="text-sm font-semibold text-slate-700 dark:text-slate-200 truncate max-w-[200px]"></p>
+                                        <p id="file-size" class="text-xs text-slate-400"></p>
+                                    </div>
+                                    <button type="button" id="clear-file" class="ml-2 text-slate-400 hover:text-red-500 transition-colors">
+                                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                        <p class="text-xs text-slate-400 mt-2">Carregue o ficheiro original para verificar se não foi alterado.</p>
+                    </div>
+
+                    <button
+                        type="submit"
+                        id="submit-btn"
+                        class="w-full py-4 bg-blue-600 text-white rounded-2xl font-bold text-lg hover:bg-blue-700 transition-all shadow-lg shadow-blue-500/20 flex items-center justify-center gap-2"
+                    >
+                        <span id="btn-text">Verificar Autenticidade</span>
+                        <svg id="btn-spinner" class="hidden w-5 h-5 animate-spin" fill="none" viewBox="0 0 24 24"><circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle><path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path></svg>
+                    </button>
+                </form>
+
+                <!-- Result Area (hidden by default) -->
+                <div id="result-area" class="hidden mt-8 pt-8 border-t border-slate-100 dark:border-slate-700">
+                    <!-- Success State - Code Valid -->
+                    <div id="result-success" class="hidden">
+                        <div class="flex items-center gap-4 mb-6">
+                            <div class="w-14 h-14 bg-green-100 dark:bg-green-900/30 rounded-2xl flex items-center justify-center">
+                                <svg class="w-8 h-8 text-green-600" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path></svg>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-bold text-green-700 dark:text-green-400">Código Verificado</h3>
+                                <p class="text-green-600 dark:text-green-500 text-sm">Este código é autêntico e foi emitido pela Elios.</p>
+                            </div>
+                        </div>
+
+                        <!-- File Hash Verification Result -->
+                        <div id="hash-result" class="hidden mb-6">
+                            <!-- Hash Match -->
+                            <div id="hash-match" class="hidden flex items-center gap-3 p-4 bg-green-50 dark:bg-green-900/20 rounded-xl border border-green-200 dark:border-green-800">
+                                <svg class="w-6 h-6 text-green-600 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path></svg>
+                                <div>
+                                    <p class="font-bold text-green-700 dark:text-green-400">Ficheiro Íntegro</p>
+                                    <p class="text-sm text-green-600 dark:text-green-500">O ficheiro corresponde ao original e não foi alterado.</p>
+                                </div>
+                            </div>
+                            <!-- Hash Mismatch -->
+                            <div id="hash-mismatch" class="hidden flex items-center gap-3 p-4 bg-red-50 dark:bg-red-900/20 rounded-xl border border-red-200 dark:border-red-800">
+                                <svg class="w-6 h-6 text-red-600 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M18 10a8 8 0 11-16 0 8 8 0 0116 0zm-7 4a1 1 0 11-2 0 1 1 0 012 0zm-1-9a1 1 0 00-1 1v4a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd"></path></svg>
+                                <div>
+                                    <p class="font-bold text-red-700 dark:text-red-400">Ficheiro Alterado</p>
+                                    <p class="text-sm text-red-600 dark:text-red-500">O ficheiro foi modificado após a criação. Pode ter sido adulterado.</p>
+                                </div>
+                            </div>
+                            <!-- No Hash to Compare -->
+                            <div id="hash-unavailable" class="hidden flex items-center gap-3 p-4 bg-yellow-50 dark:bg-yellow-900/20 rounded-xl border border-yellow-200 dark:border-yellow-800">
+                                <svg class="w-6 h-6 text-yellow-600 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M18 10a8 8 0 11-16 0 8 8 0 0116 0zm-7-4a1 1 0 11-2 0 1 1 0 012 0zM9 9a1 1 0 000 2v3a1 1 0 001 1h1a1 1 0 100-2v-3a1 1 0 00-1-1H9z" clip-rule="evenodd"></path></svg>
+                                <div>
+                                    <p class="font-bold text-yellow-700 dark:text-yellow-400">Hash Não Disponível</p>
+                                    <p class="text-sm text-yellow-600 dark:text-yellow-500">Este documento não tem hash registado para comparação.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="bg-slate-50 dark:bg-slate-700/50 rounded-2xl p-6 space-y-3 text-sm">
+                            <div class="flex justify-between">
+                                <span class="text-slate-500 dark:text-slate-400">Tipo de Documento:</span>
+                                <span id="doc-type" class="font-bold text-slate-900 dark:text-white">-</span>
+                            </div>
+                            <div class="flex justify-between">
+                                <span class="text-slate-500 dark:text-slate-400">Data de Criação:</span>
+                                <span id="doc-date" class="font-bold text-slate-900 dark:text-white">-</span>
+                            </div>
+                            <div class="flex justify-between">
+                                <span class="text-slate-500 dark:text-slate-400">Criado por:</span>
+                                <span id="doc-family" class="font-bold text-slate-900 dark:text-white">-</span>
+                            </div>
+                            <div class="flex justify-between items-start">
+                                <span class="text-slate-500 dark:text-slate-400">Código:</span>
+                                <span id="doc-code" class="font-mono text-xs text-slate-700 dark:text-slate-300 text-right">-</span>
+                            </div>
+                            <div id="hash-row" class="hidden flex justify-between items-start pt-3 border-t border-slate-200 dark:border-slate-600">
+                                <span class="text-slate-500 dark:text-slate-400">Hash Original:</span>
+                                <span id="doc-hash" class="font-mono text-xs text-slate-700 dark:text-slate-300 text-right break-all max-w-[180px]">-</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Error State - Code Invalid -->
+                    <div id="result-error" class="hidden">
+                        <div class="flex items-center gap-4 mb-6">
+                            <div class="w-14 h-14 bg-red-100 dark:bg-red-900/30 rounded-2xl flex items-center justify-center">
+                                <svg class="w-8 h-8 text-red-600" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zM8.707 7.293a1 1 0 00-1.414 1.414L8.586 10l-1.293 1.293a1 1 0 101.414 1.414L10 11.414l1.293 1.293a1 1 0 001.414-1.414L11.414 10l1.293-1.293a1 1 0 00-1.414-1.414L10 8.586 8.707 7.293z" clip-rule="evenodd"></path></svg>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-bold text-red-700 dark:text-red-400">Código Não Encontrado</h3>
+                                <p class="text-red-600 dark:text-red-500 text-sm">Não foi possível verificar este código.</p>
+                            </div>
+                        </div>
+                        <div class="bg-red-50 dark:bg-red-900/20 rounded-2xl p-6 text-sm text-red-700 dark:text-red-400">
+                            <p class="mb-2"><strong>Possíveis causas:</strong></p>
+                            <ul class="list-disc list-inside space-y-1 text-red-600 dark:text-red-500">
+                                <li>O código foi digitado incorretamente</li>
+                                <li>O documento não existe no sistema</li>
+                                <li>O documento pode ter sido adulterado</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Info Section -->
+            <div class="mt-12 space-y-6 scroll-reveal">
+                <h2 class="text-2xl font-bold text-slate-900 dark:text-white">Como funciona a verificação?</h2>
+                <div class="grid md:grid-cols-2 gap-6">
+                    <div class="bg-white dark:bg-slate-800 rounded-2xl p-6 shadow-sm">
+                        <div class="w-10 h-10 bg-blue-100 dark:bg-blue-900/30 rounded-xl flex items-center justify-center mb-4">
+                            <svg class="w-5 h-5 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 20l4-16m2 16l4-16M6 9h14M4 15h14"></path></svg>
+                        </div>
+                        <h3 class="font-bold text-slate-900 dark:text-white mb-2">1. Código Único</h3>
+                        <p class="text-slate-500 dark:text-slate-400 text-sm">Cada documento Elios tem um código único gerado no momento da criação.</p>
+                    </div>
+                    <div class="bg-white dark:bg-slate-800 rounded-2xl p-6 shadow-sm">
+                        <div class="w-10 h-10 bg-green-100 dark:bg-green-900/30 rounded-xl flex items-center justify-center mb-4">
+                            <svg class="w-5 h-5 text-green-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path></svg>
+                        </div>
+                        <h3 class="font-bold text-slate-900 dark:text-white mb-2">2. Hash de Integridade</h3>
+                        <p class="text-slate-500 dark:text-slate-400 text-sm">Opcionalmente, carregue o ficheiro para verificar que não foi alterado (SHA-256).</p>
+                    </div>
+                    <div class="bg-white dark:bg-slate-800 rounded-2xl p-6 shadow-sm">
+                        <div class="w-10 h-10 bg-purple-100 dark:bg-purple-900/30 rounded-xl flex items-center justify-center mb-4">
+                            <svg class="w-5 h-5 text-purple-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"></path></svg>
+                        </div>
+                        <h3 class="font-bold text-slate-900 dark:text-white mb-2">3. Dados Protegidos</h3>
+                        <p class="text-slate-500 dark:text-slate-400 text-sm">A verificação não revela o conteúdo do documento, apenas a sua autenticidade.</p>
+                    </div>
+                    <div class="bg-white dark:bg-slate-800 rounded-2xl p-6 shadow-sm">
+                        <div class="w-10 h-10 bg-orange-100 dark:bg-orange-900/30 rounded-xl flex items-center justify-center mb-4">
+                            <svg class="w-5 h-5 text-orange-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                        </div>
+                        <h3 class="font-bold text-slate-900 dark:text-white mb-2">4. Timestamp Oficial</h3>
+                        <p class="text-slate-500 dark:text-slate-400 text-sm">Cada documento tem uma data e hora de criação registadas de forma imutável.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer (injected by site-components.js) -->
+    <div id="site-footer"></div>
+    <script src="/js/site-components.js"></script>
+
+    <script>
+        // File handling
+        const fileInput = document.getElementById('file-input');
+        const filePlaceholder = document.getElementById('file-placeholder');
+        const fileSelected = document.getElementById('file-selected');
+        const fileName = document.getElementById('file-name');
+        const fileSize = document.getElementById('file-size');
+        const clearFileBtn = document.getElementById('clear-file');
+        const dropZone = document.getElementById('file-drop-zone');
+
+        let selectedFile = null;
+
+        fileInput.addEventListener('change', (e) => {
+            if (e.target.files.length > 0) {
+                selectFile(e.target.files[0]);
+            }
+        });
+
+        clearFileBtn.addEventListener('click', (e) => {
+            e.preventDefault();
+            e.stopPropagation();
+            clearFile();
+        });
+
+        // Drag and drop
+        dropZone.addEventListener('dragover', (e) => {
+            e.preventDefault();
+            dropZone.classList.add('border-blue-400', 'bg-blue-50', 'dark:bg-blue-900/20');
+        });
+
+        dropZone.addEventListener('dragleave', (e) => {
+            e.preventDefault();
+            dropZone.classList.remove('border-blue-400', 'bg-blue-50', 'dark:bg-blue-900/20');
+        });
+
+        dropZone.addEventListener('drop', (e) => {
+            e.preventDefault();
+            dropZone.classList.remove('border-blue-400', 'bg-blue-50', 'dark:bg-blue-900/20');
+            if (e.dataTransfer.files.length > 0) {
+                selectFile(e.dataTransfer.files[0]);
+            }
+        });
+
+        function selectFile(file) {
+            selectedFile = file;
+            fileName.textContent = file.name;
+            fileSize.textContent = formatFileSize(file.size);
+            filePlaceholder.classList.add('hidden');
+            fileSelected.classList.remove('hidden');
+        }
+
+        function clearFile() {
+            selectedFile = null;
+            fileInput.value = '';
+            filePlaceholder.classList.remove('hidden');
+            fileSelected.classList.add('hidden');
+        }
+
+        function formatFileSize(bytes) {
+            if (bytes < 1024) return bytes + ' B';
+            if (bytes < 1024 * 1024) return (bytes / 1024).toFixed(1) + ' KB';
+            return (bytes / (1024 * 1024)).toFixed(1) + ' MB';
+        }
+
+        // Calculate SHA-256 hash of file
+        async function calculateFileHash(file) {
+            const buffer = await file.arrayBuffer();
+            const hashBuffer = await crypto.subtle.digest('SHA-256', buffer);
+            const hashArray = Array.from(new Uint8Array(hashBuffer));
+            return hashArray.map(b => b.toString(16).padStart(2, '0')).join('');
+        }
+
+        // Form submission
+        document.getElementById('verification-form').addEventListener('submit', async function(e) {
+            e.preventDefault();
+
+            const code = document.getElementById('code').value.trim().toUpperCase();
+            const resultArea = document.getElementById('result-area');
+            const successResult = document.getElementById('result-success');
+            const errorResult = document.getElementById('result-error');
+            const submitBtn = document.getElementById('submit-btn');
+            const btnText = document.getElementById('btn-text');
+            const btnSpinner = document.getElementById('btn-spinner');
+
+            // Reset states
+            resultArea.classList.add('hidden');
+            successResult.classList.add('hidden');
+            errorResult.classList.add('hidden');
+            document.getElementById('hash-result').classList.add('hidden');
+            document.getElementById('hash-match').classList.add('hidden');
+            document.getElementById('hash-mismatch').classList.add('hidden');
+            document.getElementById('hash-unavailable').classList.add('hidden');
+            document.getElementById('hash-row').classList.add('hidden');
+
+            if (!code) {
+                resultArea.classList.remove('hidden');
+                errorResult.classList.remove('hidden');
+                return;
+            }
+
+            // Show loading state
+            submitBtn.disabled = true;
+            btnText.textContent = 'A verificar...';
+            btnSpinner.classList.remove('hidden');
+
+            const API_BASE = 'https://elios.pt/api/elios_api.php';
+
+            async function tryVerification(action, codigo, hash = null) {
+                let url = `${API_BASE}?action=${action}&codigo=${encodeURIComponent(codigo)}`;
+                if (hash) {
+                    url += `&hash=${encodeURIComponent(hash)}`;
+                }
+                console.log('Trying verification:', url);
+                const response = await fetch(url);
+                const data = await response.json();
+                console.log('Response from', action, ':', data);
+                return data;
+            }
+
+            try {
+                // Calculate file hash if file is selected
+                let fileHash = null;
+                if (selectedFile) {
+                    btnText.textContent = 'A calcular hash...';
+                    fileHash = await calculateFileHash(selectedFile);
+                    console.log('Calculated file hash:', fileHash);
+                }
+
+                btnText.textContent = 'A verificar código...';
+
+                // Try minuta verification first
+                let data = await tryVerification('verificar_codigo_minuta', code, fileHash);
+
+                // If not found in minutas, try partilhas
+                if (!data.valido) {
+                    data = await tryVerification('verificar_partilha', code, fileHash);
+                }
+
+                resultArea.classList.remove('hidden');
+
+                if (data.status === 'success' && data.valido) {
+                    successResult.classList.remove('hidden');
+
+                    const doc = data.documento;
+                    if (doc) {
+                        // Determine document type
+                        let docType = 'Documento Elios';
+                        if (doc.estado) {
+                            docType = doc.titulo || 'Minuta/Acordo';
+                        } else if (doc.tipo) {
+                            docType = 'Tópico';
+                            if (doc.categoria) {
+                                docType += ` (${doc.categoria})`;
+                            }
+                        }
+
+                        document.getElementById('doc-type').textContent = docType;
+                        document.getElementById('doc-date').textContent = doc.criado_em || doc.data_upload || doc.verificado_em || '-';
+                        document.getElementById('doc-family').textContent = doc.enviado_por || doc.criado_por || '-';
+                        document.getElementById('doc-code').textContent = doc.codigo_verificacao || code;
+
+                        // Show hash if available
+                        const storedHash = doc.hash || doc.hash_assinado || doc.hash_original;
+                        if (storedHash) {
+                            document.getElementById('hash-row').classList.remove('hidden');
+                            document.getElementById('doc-hash').textContent = storedHash;
+                        }
+
+                        // Show hash comparison result if file was uploaded
+                        if (selectedFile) {
+                            document.getElementById('hash-result').classList.remove('hidden');
+
+                            if (!storedHash) {
+                                // No hash stored to compare
+                                document.getElementById('hash-unavailable').classList.remove('hidden');
+                            } else if (data.hash_valido === true) {
+                                // Hash matches
+                                document.getElementById('hash-match').classList.remove('hidden');
+                            } else {
+                                // Hash mismatch
+                                document.getElementById('hash-mismatch').classList.remove('hidden');
+                            }
+                        }
+                    }
+                } else {
+                    console.log('Verification failed. Final data:', data);
+                    errorResult.classList.remove('hidden');
+                }
+            } catch (error) {
+                console.error('Verification error:', error);
+                resultArea.classList.remove('hidden');
+                errorResult.classList.remove('hidden');
+            } finally {
+                // Reset button state
+                submitBtn.disabled = false;
+                btnText.textContent = 'Verificar Autenticidade';
+                btnSpinner.classList.add('hidden');
+            }
+        });
+
+        // Scroll reveal
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => { if (entry.isIntersecting) entry.target.classList.add('visible'); });
+        }, { threshold: 0.1 });
+        document.querySelectorAll('.scroll-reveal').forEach((el) => observer.observe(el));
+    </script>
+</body>
+</html>

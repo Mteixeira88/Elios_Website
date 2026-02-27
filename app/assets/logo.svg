@@ -1,0 +1,43 @@
+<svg width="1024" height="1024" viewBox="0 0 1024 1024" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_4268_53)">
+<path d="M1024 0H0V1024H1024V0Z" fill="url(#paint0_radial_4268_53)"/>
+<g opacity="0.4" filter="url(#filter0_f_4268_53)">
+<path d="M512 767.997C667.523 767.997 793.6 641.92 793.6 486.397C793.6 330.873 667.523 204.797 512 204.797C356.477 204.797 230.4 330.873 230.4 486.397C230.4 641.92 356.477 767.997 512 767.997Z" fill="url(#paint1_radial_4268_53)"/>
+</g>
+<path d="M512 870.405H128L409.6 204.805L512 486.405V870.405Z" fill="white" fill-opacity="0.2"/>
+<path d="M512 870.405H896L614.4 204.805L512 486.405V870.405Z" fill="white" fill-opacity="0.8"/>
+<path d="M512 153.602L604.16 435.202L512 522.242L419.84 435.202L512 153.602Z" fill="#F97316"/>
+<path d="M486.399 394.243H537.599L511.999 307.203L486.399 394.243Z" fill="#F97316"/>
+<path d="M604.16 460.805V512.005L691.2 486.405L604.16 460.805Z" fill="#F97316"/>
+<path d="M537.6 578.562H486.4L512 665.602L537.6 578.562Z" fill="#F97316"/>
+<path d="M419.84 512V460.8L332.8 486.4L419.84 512Z" fill="#F97316"/>
+<path d="M512 588.8C568.554 588.8 614.4 542.954 614.4 486.4C614.4 429.846 568.554 384 512 384C455.446 384 409.6 429.846 409.6 486.4C409.6 542.954 455.446 588.8 512 588.8Z" fill="url(#paint2_radial_4268_53)"/>
+<path opacity="0.6" d="M481.28 476.163C492.591 476.163 501.76 466.994 501.76 455.683C501.76 444.372 492.591 435.203 481.28 435.203C469.969 435.203 460.8 444.372 460.8 455.683C460.8 466.994 469.969 476.163 481.28 476.163Z" fill="white"/>
+<path d="M409.6 261.117C440.704 261.117 465.92 235.901 465.92 204.797C465.92 173.692 440.704 148.477 409.6 148.477C378.495 148.477 353.28 173.692 353.28 204.797C353.28 235.901 378.495 261.117 409.6 261.117Z" fill="white" fill-opacity="0.4"/>
+<path d="M614.4 261.117C645.505 261.117 670.72 235.901 670.72 204.797C670.72 173.692 645.505 148.477 614.4 148.477C583.295 148.477 558.08 173.692 558.08 204.797C558.08 235.901 583.295 261.117 614.4 261.117Z" fill="white" fill-opacity="0.9"/>
+</g>
+<defs>
+<filter id="filter0_f_4268_53" x="189.44" y="163.837" width="645.12" height="645.123" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="20.48" result="effect1_foregroundBlur_4268_53"/>
+</filter>
+<radialGradient id="paint0_radial_4268_53" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(512 563.2) scale(665.6)">
+<stop stop-color="#3B82F6"/>
+<stop offset="0.7" stop-color="#1D4ED8"/>
+<stop offset="1" stop-color="#0F172A"/>
+</radialGradient>
+<radialGradient id="paint1_radial_4268_53" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(512 486.397) scale(281.6)">
+<stop stop-color="white"/>
+<stop offset="0.4" stop-color="#F97316"/>
+<stop offset="1" stop-color="#F97316" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="paint2_radial_4268_53" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(947.2 896) scale(153.6)">
+<stop stop-color="#FFF4CC"/>
+<stop offset="1" stop-color="#F97316"/>
+</radialGradient>
+<clipPath id="clip0_4268_53">
+<rect width="1024" height="1024" rx="200" fill="white"/>
+</clipPath>
+</defs>
+</svg>

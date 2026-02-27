@@ -1,0 +1,425 @@
+{
+  "sections": [
+    {
+      "type": "text",
+      "content": "Em Portugal, cerca de 90% dos divórcios são realizados por mútuo acordo. Se está a passar por este processo e existem filhos menores, o documento central que vai definir a nova organização familiar é a **Regulação das Responsabilidades Parentais (RERP)**. Não se trata de um simples formulário burocrático: é o documento que vai reger a vida dos seus filhos durante anos, determinando onde vivem, como se dividem os tempos, quem toma as decisões importantes e como se partilham as despesas."
+    },
+    {
+      "type": "text",
+      "content": "Apesar da sua importância, muitos pais chegam à Conservatória com acordos vagos, incompletos ou que não cobrem as exigências legais mínimas. O resultado? Atrasos, pareceres negativos do Ministério Público e, nos piores casos, a necessidade de refazer todo o processo. Este guia explica, de forma clara e prática, tudo o que precisa de saber para elaborar uma RERP sólida que seja aprovada à primeira."
+    },
+    {
+      "type": "heading",
+      "content": "O que é a Regulação das Responsabilidades Parentais?"
+    },
+    {
+      "type": "text",
+      "content": "A Regulação das Responsabilidades Parentais é o instrumento jurídico que define como ambos os progenitores vão exercer os seus deveres e direitos em relação aos filhos menores após a separação ou divórcio. Mais do que um \"papel do tribunal\", é o **manual de instruções para a nova vida familiar** dos seus filhos."
+    },
+    {
+      "type": "text",
+      "content": "A RERP abrange todas as dimensões essenciais da vida de uma criança: onde vai viver, com quem vai passar os fins de semana e as férias, quem decide sobre a escola ou o médico, e quanto cada progenitor contribui financeiramente. Em Portugal, a RERP é obrigatória sempre que existam filhos menores, quer o divórcio seja por mútuo acordo quer seja litigioso."
+    },
+    {
+      "type": "text",
+      "content": "O enquadramento legal encontra-se no **Código Civil (artigos 1905.º a 1912.º)** e no **Regime Jurídico do Processo de Inventário**, sendo que o princípio orientador é sempre o **interesse superior da criança** — conceito que o tribunal avalia caso a caso, tendo em conta a idade, maturidade, rotinas e necessidades específicas de cada menor."
+    },
+    {
+      "type": "heading",
+      "content": "O que deve constar obrigatoriamente na RERP"
+    },
+    {
+      "type": "text",
+      "content": "Um dos erros mais comuns é apresentar um acordo demasiado genérico. Frases como \"os pais partilham a guarda\" ou \"as despesas serão divididas\" não são suficientes. O Ministério Público espera um documento **detalhado e específico** que não deixe margem para ambiguidades. Eis os elementos obrigatórios:"
+    },
+    {
+      "type": "subheading",
+      "content": "1. Exercício das responsabilidades parentais"
+    },
+    {
+      "type": "text",
+      "content": "O acordo deve definir claramente quem exerce as responsabilidades parentais e em que termos. Em Portugal, a regra geral é o **exercício conjunto** das responsabilidades parentais quanto às **questões de particular importância** (saúde, educação, mudança de residência, viagens ao estrangeiro). Isto significa que, independentemente do regime de residência, ambos os progenitores devem ser consultados e concordar nestas matérias."
+    },
+    {
+      "type": "text",
+      "content": "Quanto aos **atos da vida corrente** — como as rotinas diárias, alimentação, horas de deitar ou atividades de lazer —, a decisão cabe ao progenitor com quem a criança se encontra naquele momento. No entanto, é importante que o acordo estabeleça linhas gerais de orientação para manter consistência entre as duas casas."
+    },
+    {
+      "type": "subheading",
+      "content": "2. Residência da criança"
+    },
+    {
+      "type": "text",
+      "content": "O acordo deve especificar onde a criança vai residir. Existem essencialmente dois modelos:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Residência fixa (com um progenitor):** A criança vive predominantemente com um dos pais e tem um regime de visitas com o outro. Continua a ser o modelo mais comum, embora esteja a perder terreno.",
+        "**Residência alternada:** A criança alterna entre as duas casas em períodos regulares (tipicamente semana a semana ou quinzena a quinzena). Este modelo tem vindo a crescer significativamente em Portugal e é cada vez mais recomendado pelos tribunais quando ambos os progenitores reúnem condições adequadas."
+      ]
+    },
+    {
+      "type": "text",
+      "content": "Se optarem pela residência alternada, o acordo deve ser **extremamente específico** quanto aos dias e horários de troca, o local onde a transição ocorre e quem transporta a criança. Acordos vagos como \"semanas alternadas\" sem definir o dia e hora da troca são frequentemente devolvidos."
+    },
+    {
+      "type": "subheading",
+      "content": "3. Regime de convívio (visitas)"
+    },
+    {
+      "type": "text",
+      "content": "No caso de residência fixa, o acordo deve detalhar o regime de convívio com o progenitor não residente. Este deve incluir:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Fins de semana:** Quais e com que frequência (alternados é o mais comum). Horário de início e fim (ex.: sexta às 18h até domingo às 19h).",
+        "**Dias de semana:** Se há pernoitas ou visitas durante a semana (ex.: quartas-feiras das 17h às 20h).",
+        "**Feriados:** Como se dividem os feriados nacionais e pontes. Muitos acordos alternam feriados em anos pares e ímpares.",
+        "**Aniversários:** Da criança, de cada progenitor e de avós/familiares próximos.",
+        "**Dia do Pai e Dia da Mãe:** Especificar que a criança passa estes dias com o respetivo progenitor."
+      ]
+    },
+    {
+      "type": "subheading",
+      "content": "4. Férias escolares"
+    },
+    {
+      "type": "text",
+      "content": "As férias são uma das áreas que mais conflitos gera se não estiver bem regulada. O acordo deve definir:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Férias de verão:** Divisão do período (tipicamente metade para cada progenitor). Definir quem fica com a primeira metade em anos pares e ímpares.",
+        "**Natal e Ano Novo:** Alternância anual (ex.: anos pares a véspera e dia de Natal com a mãe, passagem de ano com o pai; anos ímpares ao contrário).",
+        "**Páscoa:** Divisão ou alternância do período de férias.",
+        "**Carnaval e outras pausas:** Como se dividem os períodos mais curtos.",
+        "**Viagens ao estrangeiro:** Necessidade de autorização do outro progenitor e prazos para comunicar a viagem."
+      ]
+    },
+    {
+      "type": "subheading",
+      "content": "5. Pensão de alimentos"
+    },
+    {
+      "type": "text",
+      "content": "O acordo deve fixar o valor mensal da pensão de alimentos que o progenitor não residente (ou, na residência alternada, o progenitor com maiores rendimentos) paga ao outro. Este valor destina-se a cobrir as **despesas ordinárias** da criança: alimentação, vestuário, habitação, material escolar, saúde corrente e atividades de lazer."
+    },
+    {
+      "type": "text",
+      "content": "Para além da pensão mensal, o acordo deve prever a divisão das **despesas extraordinárias** — aquelas que não são previsíveis nem regulares, como tratamentos ortodônticos, explicações, atividades extracurriculares ou viagens de estudo. O mais comum é uma divisão 50/50, mas pode ser proporcional aos rendimentos de cada progenitor."
+    },
+    {
+      "type": "text",
+      "content": "O Ministério Público analisa se o valor proposto é adequado às necessidades da criança e aos rendimentos de cada progenitor. Valores manifestamente baixos ou desproporcionais serão questionados. Como referência, o **mínimo legal** equivale atualmente a cerca de um quinto do Indexante de Apoios Sociais (IAS), mas o valor real deve refletir as necessidades concretas da criança."
+    },
+    {
+      "type": "subheading",
+      "content": "6. Decisões sobre saúde e educação"
+    },
+    {
+      "type": "text",
+      "content": "O acordo deve explicitar como serão tomadas as decisões sobre **questões de particular importância**, nomeadamente:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Saúde:** Escolha do médico de família, decisões sobre cirurgias, tratamentos prolongados, acompanhamento psicológico e vacinação.",
+        "**Educação:** Escolha da escola (pública ou privada), mudança de estabelecimento, decisões sobre retenção, apoio escolar especializado.",
+        "**Atividades extracurriculares:** Desporto, música, arte — especialmente quando implicam custos significativos ou compromisso de horários.",
+        "**Religião:** Se aplicável, a orientação religiosa da criança.",
+        "**Viagens e mudança de residência:** Autorizações para viagens internacionais e regras sobre mudança de residência para outra localidade."
+      ]
+    },
+    {
+      "type": "heading",
+      "content": "Mútuo acordo vs. processo litigioso"
+    },
+    {
+      "type": "text",
+      "content": "Existem dois caminhos para regular as responsabilidades parentais em Portugal: o **mútuo acordo** e o **processo litigioso**. As diferenças entre ambos são significativas em termos de custo, duração, desgaste emocional e controlo sobre o resultado."
+    },
+    {
+      "type": "subheading",
+      "content": "Divórcio por mútuo acordo (Conservatória)"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Custo:** Cerca de 280 euros de taxa na Conservatória, mais eventuais honorários de advogado (opcional, mas recomendado).",
+        "**Duração:** Tipicamente 1 a 3 meses, dependendo da complexidade e da agenda da Conservatória.",
+        "**Processo:** Os progenitores apresentam o acordo já elaborado. O conservador verifica os requisitos formais e remete ao Ministério Público para parecer.",
+        "**Controlo:** Máximo — os pais definem todos os termos. O MP apenas verifica se o acordo protege a criança.",
+        "**Advogado:** Não é obrigatório, mas é altamente aconselhável para garantir que o acordo cobre todas as exigências."
+      ]
+    },
+    {
+      "type": "subheading",
+      "content": "Processo litigioso (Tribunal)"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Custo:** Significativamente maior — custas judiciais, honorários de advogado obrigatório para cada parte, eventualmente perícias psicológicas.",
+        "**Duração:** Entre 6 meses a 2 anos (ou mais), dependendo da complexidade e da comarca.",
+        "**Processo:** Um juiz decide após ouvir ambas as partes, podendo ordenar audição da criança, relatórios sociais e pareceres técnicos.",
+        "**Controlo:** Limitado — o juiz pode definir termos diferentes dos pretendidos por qualquer das partes.",
+        "**Desgaste emocional:** Elevado para todos, incluindo as crianças que podem ser chamadas a pronunciar-se."
+      ]
+    },
+    {
+      "type": "quote",
+      "content": "Sempre que possível, o mútuo acordo é o caminho preferível. Não apenas por ser mais rápido e económico, mas porque as decisões tomadas em conjunto pelos pais tendem a ser mais respeitadas e melhor adaptadas à realidade de cada família."
+    },
+    {
+      "type": "heading",
+      "content": "O processo na Conservatória: passo a passo"
+    },
+    {
+      "type": "text",
+      "content": "Se ambos os progenitores estão de acordo, o processo de regulação das responsabilidades parentais por mútuo consentimento decorre na Conservatória do Registo Civil. Eis como funciona, passo a passo:"
+    },
+    {
+      "type": "ordered-list",
+      "items": [
+        "**Preparação do acordo:** Os progenitores elaboram a RERP em conjunto, cobrindo todos os pontos obrigatórios (residência, convívio, pensão, decisões). Podem fazê-lo sozinhos, com ajuda de advogado ou após mediação familiar.",
+        "**Requerimento na Conservatória:** Ambos os progenitores apresentam o requerimento de divórcio por mútuo consentimento (ou de regulação, se não eram casados), acompanhado do acordo sobre as responsabilidades parentais e, se aplicável, dos acordos sobre partilha de bens e uso da casa de morada de família.",
+        "**Análise pelo conservador:** O conservador verifica se o requerimento está completo e se os documentos necessários foram apresentados (certidões de nascimento dos filhos, certidão de casamento, identificação dos progenitores).",
+        "**Parecer do Ministério Público:** O acordo é obrigatoriamente remetido ao Ministério Público, que tem 30 dias para emitir parecer. O MP verifica se o acordo **protege adequadamente os interesses dos menores**.",
+        "**Conferência (se necessário):** Se o conservador ou o MP tiver reservas, pode ser convocada uma conferência com os progenitores para esclarecer pontos ou propor alterações.",
+        "**Homologação:** Se o parecer do MP for favorável, o conservador homologa o acordo, que passa a ter força de sentença judicial. Ambos os progenitores ficam vinculados ao seu cumprimento."
+      ]
+    },
+    {
+      "type": "text",
+      "content": "É importante notar que, se os progenitores não eram casados, o processo de regulação das responsabilidades parentais segue diretamente para o **Tribunal de Família e Menores**, salvo se ambos chegarem a acordo e o apresentarem na Conservatória no âmbito de um processo de regulação voluntária. Na prática, muitos casais não casados recorrem à mediação familiar para chegar a um acordo que depois é apresentado em tribunal para homologação."
+    },
+    {
+      "type": "heading",
+      "content": "A validação do Ministério Público"
+    },
+    {
+      "type": "text",
+      "content": "Muitos pais ficam surpreendidos ao saber que, mesmo num acordo totalmente amigável, o Ministério Público tem de dar um parecer obrigatório. O MP atua como **defensor dos interesses dos menores** e a sua função é verificar que o acordo não prejudica as crianças, mesmo que ambos os pais estejam satisfeitos com os termos."
+    },
+    {
+      "type": "text",
+      "content": "O Ministério Público analisa, entre outros aspetos:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Se o acordo contempla todos os elementos obrigatórios (residência, convívio, pensão, decisões)",
+        "Se o regime de convívio garante contacto regular e significativo com ambos os progenitores",
+        "Se a pensão de alimentos é adequada às necessidades da criança e proporcional aos rendimentos dos pais",
+        "Se as disposições sobre férias e feriados são equilibradas",
+        "Se o acordo respeita o direito da criança a manter relações com avós e outros familiares próximos",
+        "Se há indícios de que o acordo resulta de pressão ou desigualdade de poder entre os progenitores"
+      ]
+    },
+    {
+      "type": "text",
+      "content": "Se o MP considerar que o acordo não salvaguarda adequadamente os interesses da criança, pode emitir **parecer desfavorável**, propor alterações ou solicitar esclarecimentos. Neste caso, os progenitores devem rever o acordo e resubmetê-lo. Acordos devolvidos implicam atrasos de semanas ou meses."
+    },
+    {
+      "type": "heading",
+      "content": "Erros comuns que levam à rejeição pelo MP"
+    },
+    {
+      "type": "text",
+      "content": "Com base na prática, estes são os erros mais frequentes que levam o Ministério Público a devolver um acordo:"
+    },
+    {
+      "type": "ordered-list",
+      "items": [
+        "**Acordo demasiado vago:** Frases como \"os pais combinam entre si\" ou \"as visitas serão acordadas conforme possível\" não são aceites. O MP quer datas, horários e regras concretas.",
+        "**Pensão de alimentos ausente ou irrisória:** Mesmo na residência alternada, se houver disparidade de rendimentos, o MP pode exigir uma compensação. Omitir a pensão é um erro frequente.",
+        "**Falta de regulação das férias:** Não basta dizer \"as férias serão divididas\". O MP espera um plano específico para verão, Natal, Páscoa e restantes períodos.",
+        "**Ausência de referência às decisões conjuntas:** O acordo deve explicitar que as questões de particular importância são decididas em conjunto, não por um só progenitor.",
+        "**Regime de convívio excessivamente limitado:** Um acordo que preveja visitas de apenas algumas horas por mês pode ser considerado insuficiente para manter uma relação significativa.",
+        "**Falta de cláusula sobre viagens internacionais:** O MP espera ver regras claras sobre autorizações para viagens ao estrangeiro.",
+        "**Não prever a atualização da pensão:** O acordo deve incluir um mecanismo de atualização anual (tipicamente indexado à inflação ou ao IAS)."
+      ]
+    },
+    {
+      "type": "text",
+      "content": "A melhor forma de evitar estes problemas é utilizar um modelo de acordo completo e detalhado, redigido ou revisto por um profissional. O **Gerador de Minutas do Elios** produz documentos que cobrem todas estas exigências, reduzindo significativamente o risco de devolução."
+    },
+    {
+      "type": "heading",
+      "content": "O papel da mediação familiar"
+    },
+    {
+      "type": "text",
+      "content": "Quando os progenitores têm dificuldade em chegar a acordo por si próprios, a **mediação familiar** é uma alternativa valiosa antes de recorrer ao litígio. Trata-se de um processo voluntário e confidencial em que um mediador imparcial, com formação específica, ajuda os pais a comunicar, identificar os seus interesses e construir uma solução que funcione para todos."
+    },
+    {
+      "type": "text",
+      "content": "Em Portugal, o **Sistema de Mediação Familiar (SMF)** do Ministério da Justiça disponibiliza este serviço a custos acessíveis (50 euros por sessão, comparticipado pelo Estado). As sessões decorrem em gabinetes privados, com total confidencialidade, e tipicamente são necessárias entre 3 a 6 sessões para chegar a um acordo."
+    },
+    {
+      "type": "text",
+      "content": "As vantagens da mediação são claras:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Mais rápida e económica** do que o processo judicial",
+        "**Menos conflituosa** — o mediador ajuda a focar a conversa nos filhos, não nas mágoas do passado",
+        "**Maior compromisso** com o resultado, porque ambos participaram na sua construção",
+        "**Maior taxa de cumprimento** — acordos mediados tendem a ser mais respeitados do que decisões impostas por um juiz",
+        "**Flexível** — permite soluções criativas que um tribunal não consideraria"
+      ]
+    },
+    {
+      "type": "text",
+      "content": "É importante esclarecer que o mediador **não decide nem aconselha** — o seu papel é estritamente o de facilitador da comunicação. Cada progenitor deve, idealmente, ter o seu próprio advogado para rever o acordo antes de o formalizar."
+    },
+    {
+      "type": "heading",
+      "content": "Residência alternada: o que precisa de saber"
+    },
+    {
+      "type": "text",
+      "content": "A residência alternada tem vindo a ganhar terreno em Portugal e é cada vez mais recomendada tanto por especialistas em desenvolvimento infantil como pelos próprios tribunais. Estudos internacionais mostram que crianças em regimes de residência alternada apresentam **níveis de bem-estar comparáveis aos de crianças em famílias intactas**, desde que certas condições sejam reunidas."
+    },
+    {
+      "type": "text",
+      "content": "Para que a residência alternada funcione, os seguintes fatores são essenciais:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Proximidade geográfica:** Ambas as casas devem estar suficientemente próximas para que a criança possa manter a mesma escola, amigos e atividades.",
+        "**Capacidade de comunicação:** Os progenitores devem conseguir comunicar de forma funcional sobre a logística do dia a dia.",
+        "**Flexibilidade:** Vontade de ambos para adaptar horários quando necessário, sem transformar cada alteração num conflito.",
+        "**Estabilidade material:** Ambas as casas devem oferecer condições adequadas (quarto próprio ou partilhado, material escolar duplicado, roupa em ambas as casas).",
+        "**Idade da criança:** Embora não haja uma idade mínima legal, crianças muito pequenas (até aos 2-3 anos) podem beneficiar de transições mais curtas e frequentes em vez do modelo semanal."
+      ]
+    },
+    {
+      "type": "text",
+      "content": "Se optarem pela residência alternada, o acordo deve especificar com detalhe o **calendário de alternância** (dia e hora exatos das trocas), quem transporta a criança, o que acontece quando uma troca coincide com um feriado, e como se gere a logística do material escolar e atividades."
+    },
+    {
+      "type": "heading",
+      "content": "Quando e como alterar um acordo existente"
+    },
+    {
+      "type": "text",
+      "content": "A RERP não é um documento inamovível. A lei portuguesa prevê expressamente a possibilidade de **revisão da regulação das responsabilidades parentais** sempre que se verifique uma alteração relevante das circunstâncias que justificaram o acordo original (artigo 182.º da Organização Tutelar de Menores)."
+    },
+    {
+      "type": "text",
+      "content": "Situações que tipicamente justificam uma revisão:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Mudança de residência** de um dos progenitores para outra cidade ou país",
+        "**Alteração significativa de rendimentos** (desemprego, novo emprego, promoção)",
+        "**Novas necessidades da criança** (entrada na adolescência, problemas de saúde, dificuldades escolares)",
+        "**Incumprimento reiterado** do acordo por um dos progenitores",
+        "**Nova composição familiar** (novo companheiro, meios-irmãos)",
+        "**Vontade expressa da criança**, especialmente a partir dos 12 anos"
+      ]
+    },
+    {
+      "type": "text",
+      "content": "O processo de alteração segue os mesmos caminhos que a regulação original: se ambos os progenitores estiverem de acordo, podem apresentar o novo acordo na Conservatória (se foram casados) ou em tribunal. Se não houver consenso, qualquer um dos progenitores pode requerer judicialmente a alteração."
+    },
+    {
+      "type": "text",
+      "content": "Para fundamentar um pedido de alteração, é essencial ter **registos concretos** que demonstrem a mudança de circunstâncias. Um histórico organizado de despesas, comunicações, eventos e ocorrências facilita enormemente este processo — e é precisamente o que plataformas como o **Elios** permitem manter de forma segura e acessível a ambos os progenitores."
+    },
+    {
+      "type": "heading",
+      "content": "O incumprimento do acordo"
+    },
+    {
+      "type": "text",
+      "content": "Um acordo homologado tem força de sentença judicial, o que significa que o seu incumprimento pode ter consequências legais sérias. Se um dos progenitores não cumprir sistematicamente o que foi acordado — não devolvendo a criança nos horários combinados, não pagando a pensão de alimentos, ou impedindo o contacto com o outro progenitor —, o progenitor prejudicado pode requerer ao tribunal a **execução do acordo**."
+    },
+    {
+      "type": "text",
+      "content": "As consequências do incumprimento podem incluir:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Multa judicial** (sanção pecuniária compulsória)",
+        "**Indemnização** pelos danos causados",
+        "**Alteração do regime de guarda** a favor do progenitor que cumpre",
+        "**Crime de subtração de menor** em casos graves de retenção indevida",
+        "**Inibição parcial do exercício das responsabilidades parentais** em situações extremas"
+      ]
+    },
+    {
+      "type": "text",
+      "content": "Manter um registo detalhado de todos os incumprimentos — datas, horários, comunicações — é fundamental para fundamentar qualquer ação judicial. Plataformas de co-parentalidade como o Elios criam automaticamente este histórico, o que pode ser decisivo em caso de disputa."
+    },
+    {
+      "type": "heading",
+      "content": "Ferramentas práticas para elaborar e gerir a RERP"
+    },
+    {
+      "type": "text",
+      "content": "Elaborar uma RERP completa e detalhada pode parecer intimidante, mas não tem de ser feito num vazio. Existem ferramentas que simplificam significativamente o processo, desde a redação do acordo até à gestão diária da co-parentalidade."
+    },
+    {
+      "type": "text",
+      "content": "O **Elios** foi concebido especificamente para famílias nesta situação e oferece duas funcionalidades particularmente úteis neste contexto:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Gerador de Minutas:** Cria documentos de regulação das responsabilidades parentais que cobrem todas as exigências legais — residência, convívio, pensão, decisões, férias. Basta preencher os campos e o sistema gera um acordo completo, pronto para apresentar na Conservatória ou ao advogado para revisão.",
+        "**Acordo Parental Colaborativo:** Permite que ambos os progenitores preencham os seus dados de forma independente e negociem as decisões conjuntas através de um sistema de proposta, aprovação e contraproposta. Toda a negociação fica registada e encriptada, criando um processo transparente e organizado.",
+        "**Agenda Partilhada:** Após a homologação do acordo, a agenda do Elios permite gerir a custódia, marcar eventos, trocar notas de transição e pedir trocas de dias — tudo num único lugar, acessível a ambos os pais.",
+        "**Registo de Despesas:** Controlo transparente das despesas dos filhos, com divisão automática, comprovativo fotográfico e histórico completo — útil não só para o dia a dia como para eventuais revisões do acordo."
+      ]
+    },
+    {
+      "type": "text",
+      "content": "Toda a informação no Elios é **encriptada de ponta a ponta**, o que significa que apenas os membros da família podem aceder aos dados. Nem a própria plataforma tem acesso ao conteúdo."
+    },
+    {
+      "type": "heading",
+      "content": "Dicas finais para um acordo bem-sucedido"
+    },
+    {
+      "type": "text",
+      "content": "Depois de acompanhar centenas de famílias, estas são as recomendações que fazemos a qualquer pai ou mãe prestes a elaborar uma RERP:"
+    },
+    {
+      "type": "ordered-list",
+      "items": [
+        "**Seja específico, não genérico.** Em vez de \"fins de semana alternados\", escreva \"fins de semana alternados de sexta-feira às 18h00 a domingo às 19h00, com início no dia [data]\".",
+        "**Inclua uma cláusula de revisão.** Preveja que o acordo será revisto após X meses ou quando a criança atingir determinada idade.",
+        "**Defina um mecanismo de resolução de conflitos.** Antes do tribunal, acordem tentar primeiro a mediação familiar.",
+        "**Não use o acordo como arma.** O objetivo é proteger as crianças, não punir o outro progenitor.",
+        "**Consulte um advogado.** Mesmo num acordo amigável, a revisão por um profissional evita lacunas que podem causar problemas no futuro.",
+        "**Pense a longo prazo.** O acordo deve ser funcional não só para hoje, mas para os próximos anos. Considere como as necessidades da criança vão evoluir.",
+        "**Coloque tudo por escrito.** Acordos verbais não têm valor legal e são fonte garantida de conflitos."
+      ]
+    },
+    {
+      "type": "quote",
+      "content": "O melhor acordo parental não é o mais longo ou o mais detalhado — é aquele que ambos os pais entendem, aceitam e conseguem cumprir no dia a dia."
+    },
+    {
+      "type": "heading",
+      "content": "Conclusão"
+    },
+    {
+      "type": "text",
+      "content": "A Regulação das Responsabilidades Parentais é muito mais do que uma formalidade legal. É o documento que vai definir o quotidiano dos seus filhos durante anos, e merece a mesma atenção e cuidado que dedicaria a qualquer outra decisão importante na vida deles. Um acordo bem elaborado — específico, equilibrado e centrado nos interesses das crianças — não só será aprovado mais facilmente pelo Ministério Público como, acima de tudo, dará a toda a família a estabilidade e previsibilidade de que precisa para começar um novo capítulo."
+    },
+    {
+      "type": "text",
+      "content": "Se está prestes a iniciar este processo, não precisa de o fazer sozinho. As ferramentas do **Elios** — desde o Gerador de Minutas ao Acordo Parental Colaborativo — foram criadas para tornar este caminho mais simples, mais organizado e mais transparente para ambos os progenitores. Porque quando os pais se entendem, são os filhos que mais ganham."
+    }
+  ]
+}

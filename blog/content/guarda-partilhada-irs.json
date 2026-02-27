@@ -1,0 +1,43 @@
+{
+  "sections": [
+    { "type": "text", "content": "O período de entrega do IRS é, para muitos pais separados, um momento de incerteza. Quem declara os filhos? Como se dividem as despesas de educação e saúde? Se tem um regime de residência alternada (guarda partilhada), este guia explica tudo o que precisa de saber para maximizar o seu reembolso e evitar divergências com a Autoridade Tributária." },
+    { "type": "heading", "content": "1. O Conceito de Residência Alternada no IRS" },
+    { "type": "text", "content": "Em Portugal, para efeitos fiscais, a guarda partilhada é tratada como **residência alternada**. Para que ambos os pais possam beneficiar das deduções relativas aos filhos, é obrigatório que o Acordo de Regulação das Responsabilidades Parentais (RERP) preveja este regime explicitamente." },
+    { "type": "subheading", "content": "O que muda?" },
+    { "type": "text", "content": "Ao contrário do regime de residência fixa (onde apenas um progenitor inclui o dependente no seu agregado), na residência alternada o dependente faz parte de **ambos os agregados familiares**." },
+    { "type": "heading", "content": "2. Como Atualizar o Agregado Familiar" },
+    { "type": "text", "content": "Até ao dia **15 de Fevereiro** de cada ano (data crítica!), os pais devem comunicar à Autoridade Tributária, através do Portal das Finanças, a composição do agregado familiar e a existência de residência alternada." },
+    { "type": "list", "items": [
+      "Deve indicar o **NIF do outro progenitor**.",
+      "Deve indicar **qual dos pais paga a pensão de alimentos** (se aplicável).",
+      "Deve confirmar que o **regime é de residência alternada**."
+    ]},
+    { "type": "quote", "content": "Se não o fizer até 15 de fevereiro, o IRS Automático poderá ignorar estas configurações, obrigando à entrega manual do Modelo 3." },
+    { "type": "heading", "content": "3. Divisão de Despesas: A Regra dos 50/50" },
+    { "type": "text", "content": "No regime de residência alternada, o sistema do e-Fatura está preparado para dividir as deduções de forma equitativa." },
+    { "type": "list", "items": [
+      "**Educação e Saúde:** As faturas pedidas com o NIF da criança são automaticamente divididas em 50% para cada progenitor.",
+      "**A importância do NIF:** Para que o benefício seja contabilizado, é fundamental pedir sempre fatura com o NIF do seu filho.",
+      "**Despesas Extraordinárias:** Atividades extras, aparelhos dentários ou explicações devem ser registadas. Se houver um acordo diferente (ex: 60/40), este deve ser comunicado às Finanças, caso contrário a divisão será sempre metade para cada um."
+    ]},
+    { "type": "heading", "content": "4. Onde os Pais Costumam Falhar" },
+    { "type": "text", "content": "Existem três erros comuns que levam à perda de dinheiro ou a inspeções das Finanças:" },
+    { "type": "ordered-list", "items": [
+      "**Pedir faturas no NIF do pai/mãe:** Se a fatura da escola vier com o seu NIF em vez do NIF da criança, o outro progenitor não terá direito à dedução de 50%.",
+      "**Não validar o e-Fatura dos dependentes:** Muitos pais esquecem-se de entrar no Portal das Finanças com as senhas dos filhos para validar as faturas pendentes.",
+      "**Divergência de dados:** Se um pai declarar \"residência alternada\" e o outro declarar \"residência fixa\", o sistema irá disparar um alerta de divergência e ambos serão chamados a apresentar o acordo judicial."
+    ]},
+    { "type": "heading", "content": "5. Como a Elios App Facilita o Seu IRS" },
+    { "type": "text", "content": "A gestão de faturas entre duas casas pode ser caótica. Recibos que se perdem, faturas que não foram pedidas com NIF ou discussões sobre quem pagou o quê." },
+    { "type": "text", "content": "Com o módulo de **Finanças da Elios**, este problema desaparece:" },
+    { "type": "list", "items": [
+      "**Upload Imediato:** Assim que faz uma compra para o seu filho, tira uma foto à fatura e faz o upload.",
+      "**Arquivo Digital:** No final do ano, tem um repositório completo e organizado com todos os comprovativos.",
+      "**Transparência:** Ambos os pais vêem as mesmas faturas, garantindo que os dados inseridos no e-Fatura batem certo com a realidade da família."
+    ]},
+    { "type": "heading", "content": "Conclusão" },
+    { "type": "text", "content": "Declarar o IRS em regime de guarda partilhada não tem de ser um \"quebra-cabeças\". A chave está na comunicação e na organização. Ao manter um registo digital e selado de todas as despesas extraordinárias, protege-se a si e garante que o seu filho beneficia de todos os direitos fiscais previstos na lei." },
+    { "type": "text", "content": "*Este artigo tem fins meramente informativos e não substitui a consulta de um contabilista certificado ou da Autoridade Tributária e Aduaneira.*" },
+    { "type": "text", "content": "Quer organizar as contas dos seus filhos sem stress? **[Experimente a Elios aqui](https://app.elios.pt)**." }
+  ]
+}

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, user-scalable=no">
+  <meta name="theme-color" content="#3B82F6">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="description" content="Elios - Gestao familiar para pais separados">
+  <title>Elios</title>
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'media',
+      theme: {
+        extend: {
+          colors: {
+            'elios-blue': '#3B82F6',
+            'elios-orange': '#F97316',
+            'elios-dark': '#0F172A',
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- jsPDF for client-side PDF generation -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js" defer crossorigin="anonymous" integrity="sha512-qZvrmS2ekKPF2mSznTQsxqPgnpkI4DNTlrdUmTzrDgektczlKNRRhy5X5AAOnx5S09ydFYWWNSfcEqDTTHgtNA=="></script>
+
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="css/styles.css?v=4">
+</head>
+<body class="bg-mesh text-slate-900 dark:text-slate-100 overflow-x-hidden">
+  <div id="app">
+    <!-- Loading fallback -->
+    <div class="min-h-screen flex items-center justify-center p-5 text-center">
+      <div>
+        <div class="w-16 h-16 mx-auto mb-4">
+          <img src="assets/logo.svg" alt="Elios" width="64" height="64" style="border-radius: 12px;" />
+        </div>
+        <h1 class="text-2xl font-bold text-slate-900 dark:text-white mb-2">A carregar...</h1>
+        <p class="text-slate-500 dark:text-slate-400">Se esta mensagem persistir, tente recarregar a pagina ou limpar o cache do browser.</p>
+      </div>
+    </div>
+  </div>
+  <nav id="mobile-tab-bar" class="mobile-tab-bar"></nav>
+  <script type="module" src="js/app.js?v=6"></script>
+  <script>
+    // Fallback error handler - no technical details shown
+    window.onerror = function() {
+      document.getElementById('app').innerHTML =
+        '<div class="min-h-screen flex items-center justify-center p-5"><div class="bg-red-50 dark:bg-red-900/20 p-6 rounded-2xl max-w-md text-center"><h2 class="text-xl font-bold text-red-600 dark:text-red-400 mb-2">Ocorreu um Erro</h2><p class="text-red-500 dark:text-red-300 text-sm">Algo correu mal ao carregar a aplicacao.</p><p class="text-red-400 dark:text-red-500 text-xs mt-2">Tente recarregar a pagina. Se o problema persistir, limpe o cache do browser.</p></div></div>';
+      return true;
+    };
+  </script>
+</body>
+</html>

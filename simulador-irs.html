@@ -1,0 +1,1604 @@
+<!DOCTYPE html>
+<html lang="pt-pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=AW-17957417918"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'AW-17957417918');
+      gtag('config', 'G-9QCKJQ0TMZ');
+    </script>
+    <title>Simulador IRS para Pais Separados 2025 | Elios</title>
+    <meta name="description" content="Calcule o IRS de cada progenitor gratuitamente. Simule o impacto da guarda partilhada, pensão de alimentos e deduções fiscais no IRS 2025. Sem registo, 100% privado.">
+    <meta name="keywords" content="simulador irs pais separados, irs guarda partilhada, irs pensão alimentos, irs divórcio, calculadora irs 2025, deduções irs filhos, irs família monoparental">
+    <meta name="theme-color" content="#059669">
+    <link rel="canonical" href="https://elios.pt/simulador-irs">
+    <meta property="og:title" content="Simulador IRS para Pais Separados 2025 | Elios">
+    <meta property="og:description" content="Calcule o IRS de cada progenitor gratuitamente. Simule o impacto da guarda partilhada, pensão de alimentos e deduções no IRS.">
+    <meta property="og:image" content="https://elios.pt/og-image.png">
+    <meta property="og:url" content="https://elios.pt/simulador-irs">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="pt_PT">
+    <meta property="og:site_name" content="Elios">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Simulador IRS para Pais Separados 2025 | Elios">
+    <meta name="twitter:description" content="Calcule o IRS de cada progenitor gratuitamente. Simule o impacto da guarda partilhada, pensão de alimentos e deduções no IRS.">
+    <meta name="twitter:image" content="https://elios.pt/og-image.png">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'media',
+            theme: {
+                extend: {
+                    colors: {
+                        'elios-blue': '#3B82F6',
+                        'elios-orange': '#F97316',
+                        'elios-dark': '#0F172A',
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons+Outlined" rel="stylesheet">
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "Simulador IRS para Pais Separados 2025",
+        "description": "Calcule o IRS de cada progenitor gratuitamente. Simule o impacto da guarda partilhada, pensão de alimentos e deduções fiscais no IRS 2025.",
+        "url": "https://elios.pt/simulador-irs",
+        "applicationCategory": "FinanceApplication",
+        "operatingSystem": "All",
+        "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "EUR"
+        },
+        "provider": {
+            "@type": "Organization",
+            "name": "Elios",
+            "url": "https://elios.pt"
+        }
+    }
+    </script>
+    <style>
+        body { font-family: 'Plus Jakarta Sans', sans-serif; scroll-behavior: smooth; }
+        .gradient-text { background: linear-gradient(90deg, #059669, #0EA5E9); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+        .hero-gradient { background: linear-gradient(135deg, #064E3B 0%, #059669 50%, #34D399 100%); }
+        .scroll-reveal { opacity: 0; transform: translateY(30px); transition: all 1s ease-out; }
+        .scroll-reveal.visible { opacity: 1; transform: translateY(0); }
+        .field-group { margin-bottom: 1.25rem; }
+        .field-label { display: block; font-size: 0.875rem; font-weight: 600; color: #334155; margin-bottom: 0.375rem; }
+        .field-info { font-size: 0.75rem; color: #64748B; margin-bottom: 0.375rem; }
+        .field-input {
+            width: 100%;
+            padding: 0.75rem 1rem;
+            border: 1.5px solid #E2E8F0;
+            border-radius: 0.75rem;
+            font-size: 0.9375rem;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background: white;
+            color: #0F172A;
+            transition: border-color 0.2s, box-shadow 0.2s;
+        }
+        .field-input:focus {
+            outline: none;
+            border-color: #059669;
+            box-shadow: 0 0 0 3px rgba(5, 150, 105, 0.15);
+        }
+        .field-input::placeholder { color: #94A3B8; }
+        .field-input-error {
+            border-color: #EF4444 !important;
+            box-shadow: 0 0 0 2px rgba(239, 68, 68, 0.15) !important;
+        }
+        @media (prefers-color-scheme: dark) {
+            .field-label { color: #CBD5E1; }
+            .field-input {
+                background: #1E293B;
+                border-color: #334155;
+                color: #F1F5F9;
+            }
+            .field-input:focus {
+                border-color: #34D399;
+                box-shadow: 0 0 0 3px rgba(52, 211, 153, 0.2);
+            }
+            .field-input::placeholder { color: #64748B; }
+        }
+        .fade-in { animation: fadeIn 0.4s ease-out; }
+        @keyframes fadeIn { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: translateY(0); } }
+
+        /* Step indicator */
+        .step-item { display: flex; align-items: center; gap: 0.5rem; }
+        .step-circle {
+            width: 32px; height: 32px; border-radius: 50%;
+            display: flex; align-items: center; justify-content: center;
+            font-size: 0.75rem; font-weight: 700; transition: all 0.3s;
+        }
+        .step-active .step-circle { background: #059669; color: white; }
+        .step-done .step-circle { background: #059669; color: white; }
+        .step-pending .step-circle { background: #E2E8F0; color: #94A3B8; }
+        @media (prefers-color-scheme: dark) {
+            .step-pending .step-circle { background: #334155; color: #64748B; }
+        }
+        .step-connector { width: 40px; height: 2px; background: #E2E8F0; }
+        .step-connector.done { background: #059669; }
+        @media (prefers-color-scheme: dark) {
+            .step-connector { background: #334155; }
+            .step-connector.done { background: #059669; }
+        }
+
+        /* Toggle switch */
+        .toggle-switch { position: relative; display: inline-block; width: 44px; height: 24px; }
+        .toggle-switch input { opacity: 0; width: 0; height: 0; }
+        .toggle-slider {
+            position: absolute; cursor: pointer; top: 0; left: 0; right: 0; bottom: 0;
+            background-color: #CBD5E1; border-radius: 24px; transition: 0.3s;
+        }
+        .toggle-slider:before {
+            position: absolute; content: ""; height: 18px; width: 18px;
+            left: 3px; bottom: 3px; background-color: white; border-radius: 50%; transition: 0.3s;
+        }
+        .toggle-switch input:checked + .toggle-slider { background-color: #059669; }
+        .toggle-switch input:checked + .toggle-slider:before { transform: translateX(20px); }
+        @media (prefers-color-scheme: dark) {
+            .toggle-slider { background-color: #475569; }
+        }
+
+        /* Breakdown table */
+        .breakdown-row { display: flex; justify-content: space-between; padding: 0.5rem 0; border-bottom: 1px solid #F1F5F9; }
+        .breakdown-row:last-child { border-bottom: none; }
+        .breakdown-row.total { border-top: 2px solid #E2E8F0; font-weight: 700; padding-top: 0.75rem; }
+        @media (prefers-color-scheme: dark) {
+            .breakdown-row { border-bottom-color: #1E293B; }
+            .breakdown-row.total { border-top-color: #334155; }
+        }
+    </style>
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "Simulador IRS para Pais Separados 2025",
+        "description": "Calcule o IRS de cada progenitor. Simule o impacto da guarda partilhada, pensão de alimentos e deduções fiscais no IRS 2025.",
+        "url": "https://elios.pt/simulador-irs",
+        "applicationCategory": "FinanceApplication",
+        "operatingSystem": "Web",
+        "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "EUR"
+        },
+        "publisher": {
+            "@type": "Organization",
+            "name": "Elios",
+            "url": "https://elios.pt"
+        }
+    }
+    </script>
+</head>
+<body class="bg-white dark:bg-slate-900 text-slate-900 dark:text-slate-100 overflow-x-hidden">
+
+    <!-- Navigation -->
+    <div id="site-nav"></div>
+
+    <!-- HERO -->
+    <section class="hero-gradient pt-40 pb-16 px-6 relative overflow-hidden">
+        <div class="absolute top-0 right-0 w-[400px] h-[400px] bg-white/5 rounded-full -translate-y-1/2 translate-x-1/3"></div>
+        <div class="absolute bottom-0 left-0 w-[300px] h-[300px] bg-white/5 rounded-full translate-y-1/2 -translate-x-1/4"></div>
+        <div class="max-w-3xl mx-auto text-center relative">
+            <span class="inline-flex items-center gap-2 px-4 py-1.5 bg-white/20 text-white text-[10px] font-black uppercase tracking-widest rounded-full mb-6">
+                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 7h6m0 10v-3m-3 3h.01M9 17h.01M9 14h.01M12 14h.01M15 11h.01M12 11h.01M9 11h.01M7 21h10a2 2 0 002-2V5a2 2 0 00-2-2H7a2 2 0 00-2 2v14a2 2 0 002 2z"></path></svg>
+                Ferramenta Gratuita
+            </span>
+            <h1 class="text-3xl md:text-5xl font-extrabold text-white mb-4 tracking-tight leading-tight">
+                Simulador de IRS para<br>Pais Separados <span class="text-emerald-200">2025</span>
+            </h1>
+            <p class="text-emerald-100 text-base md:text-lg max-w-xl mx-auto leading-relaxed font-medium">
+                Calcule o IRS de cada progenitor e descubra como a guarda, pensão de alimentos e deduções afetam o imposto a pagar.
+            </p>
+        </div>
+    </section>
+
+    <!-- Info Banner -->
+    <div class="max-w-3xl mx-auto px-6 -mt-5 relative z-10 mb-8">
+        <div class="bg-emerald-50 dark:bg-emerald-900/30 border border-emerald-200 dark:border-emerald-800 rounded-2xl p-4 flex items-center gap-3">
+            <div class="w-8 h-8 bg-emerald-100 dark:bg-emerald-800 rounded-full flex items-center justify-center flex-shrink-0">
+                <svg class="w-4 h-4 text-emerald-700 dark:text-emerald-300" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"></path></svg>
+            </div>
+            <p class="text-emerald-800 dark:text-emerald-200 text-xs font-medium">
+                Os seus dados ficam apenas no seu browser. Não guardamos nem enviamos qualquer informação pessoal.
+            </p>
+        </div>
+    </div>
+
+    <!-- SIMULATOR -->
+    <section class="max-w-3xl mx-auto px-6 pb-16">
+
+        <!-- Step Indicator -->
+        <div id="step-indicator" class="flex items-center justify-center gap-0 mb-10 scroll-reveal">
+            <div id="step-ind-1" class="step-item step-active">
+                <div class="step-circle">1</div>
+                <span class="text-xs font-bold text-slate-700 dark:text-slate-300 hidden sm:inline">Rendimentos</span>
+            </div>
+            <div id="step-conn-1" class="step-connector mx-2"></div>
+            <div id="step-ind-2" class="step-item step-pending">
+                <div class="step-circle">2</div>
+                <span class="text-xs font-bold text-slate-400 hidden sm:inline">Filhos & Guarda</span>
+            </div>
+            <div id="step-conn-2" class="step-connector mx-2"></div>
+            <div id="step-ind-3" class="step-item step-pending">
+                <div class="step-circle">3</div>
+                <span class="text-xs font-bold text-slate-400 hidden sm:inline">Despesas</span>
+            </div>
+        </div>
+
+        <!-- STEP 1: Rendimentos -->
+        <div id="step-1" class="fade-in">
+            <h2 class="text-xl font-extrabold text-slate-900 dark:text-white mb-1">Rendimentos dos Progenitores</h2>
+            <p class="text-sm text-slate-500 dark:text-slate-400 mb-6">Indique o salário bruto mensal de cada progenitor (será multiplicado por 14 meses).</p>
+
+            <!-- Parent 1 -->
+            <div class="bg-slate-50 dark:bg-slate-800 rounded-2xl p-5 mb-4">
+                <h3 class="text-sm font-bold text-emerald-700 dark:text-emerald-400 mb-4 flex items-center gap-2">
+                    <div class="w-6 h-6 bg-emerald-100 dark:bg-emerald-900 rounded-full flex items-center justify-center text-[10px] font-black text-emerald-700 dark:text-emerald-300">1</div>
+                    Progenitor 1
+                </h3>
+                <div class="field-group">
+                    <label class="field-label">Nome (opcional)</label>
+                    <input type="text" id="p1_nome" class="field-input" placeholder="Ex: Maria">
+                </div>
+                <div class="field-group">
+                    <label class="field-label">Salário bruto mensal</label>
+                    <p class="field-info">Rendimento bruto antes de impostos e Segurança Social</p>
+                    <div class="relative">
+                        <input type="number" id="p1_salario" class="field-input pr-8" placeholder="Ex: 1200" min="0" step="50">
+                        <span class="absolute right-3 top-1/2 -translate-y-1/2 text-slate-400 text-sm font-medium">€</span>
+                    </div>
+                </div>
+                <div class="flex items-center gap-3">
+                    <label class="toggle-switch">
+                        <input type="checkbox" id="p1_monoparental" onchange="saveState()">
+                        <span class="toggle-slider"></span>
+                    </label>
+                    <div>
+                        <span class="text-sm font-semibold text-slate-700 dark:text-slate-300">Família monoparental</span>
+                        <p class="text-[11px] text-slate-400">Apenas um adulto no agregado familiar (dedução de 45% nas despesas gerais)</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Parent 2 -->
+            <div class="bg-slate-50 dark:bg-slate-800 rounded-2xl p-5 mb-6">
+                <h3 class="text-sm font-bold text-orange-600 dark:text-orange-400 mb-4 flex items-center gap-2">
+                    <div class="w-6 h-6 bg-orange-100 dark:bg-orange-900 rounded-full flex items-center justify-center text-[10px] font-black text-orange-700 dark:text-orange-300">2</div>
+                    Progenitor 2
+                </h3>
+                <div class="field-group">
+                    <label class="field-label">Nome (opcional)</label>
+                    <input type="text" id="p2_nome" class="field-input" placeholder="Ex: João">
+                </div>
+                <div class="field-group">
+                    <label class="field-label">Salário bruto mensal</label>
+                    <p class="field-info">Rendimento bruto antes de impostos e Segurança Social</p>
+                    <div class="relative">
+                        <input type="number" id="p2_salario" class="field-input pr-8" placeholder="Ex: 1500" min="0" step="50">
+                        <span class="absolute right-3 top-1/2 -translate-y-1/2 text-slate-400 text-sm font-medium">€</span>
+                    </div>
+                </div>
+                <div class="flex items-center gap-3">
+                    <label class="toggle-switch">
+                        <input type="checkbox" id="p2_monoparental" onchange="saveState()">
+                        <span class="toggle-slider"></span>
+                    </label>
+                    <div>
+                        <span class="text-sm font-semibold text-slate-700 dark:text-slate-300">Família monoparental</span>
+                        <p class="text-[11px] text-slate-400">Apenas um adulto no agregado familiar (dedução de 45% nas despesas gerais)</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="flex justify-end">
+                <button onclick="nextStep()" class="px-8 py-3 bg-emerald-600 hover:bg-emerald-700 text-white font-bold rounded-xl transition-colors flex items-center gap-2">
+                    Seguinte
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+                </button>
+            </div>
+        </div>
+
+        <!-- STEP 2: Filhos & Guarda -->
+        <div id="step-2" class="hidden fade-in">
+            <h2 class="text-xl font-extrabold text-slate-900 dark:text-white mb-1">Filhos, Guarda e Pensão</h2>
+            <p class="text-sm text-slate-500 dark:text-slate-400 mb-6">Adicione os seus filhos e indique o regime de guarda.</p>
+
+            <!-- Children -->
+            <div class="mb-5">
+                <label class="field-label mb-3">Filhos</label>
+                <div id="children-list" class="space-y-3 mb-3"></div>
+                <button onclick="addChild()" class="w-full py-3 border-2 border-dashed border-slate-200 dark:border-slate-700 rounded-xl text-sm font-bold text-slate-500 dark:text-slate-400 hover:border-emerald-400 hover:text-emerald-600 dark:hover:text-emerald-400 transition-colors flex items-center justify-center gap-2">
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4"></path></svg>
+                    Adicionar Filho
+                </button>
+            </div>
+
+            <!-- Custody Regime -->
+            <div class="field-group">
+                <label class="field-label">Regime de guarda</label>
+                <select id="regime_guarda" class="field-input" onchange="onRegimeChange()">
+                    <option value="alternada">Guarda alternada (residência alternada)</option>
+                    <option value="p1">Residência exclusiva com Progenitor 1</option>
+                    <option value="p2">Residência exclusiva com Progenitor 2</option>
+                </select>
+            </div>
+
+            <!-- Pensão (only for non-alternada) -->
+            <div id="pensao-section-input" class="hidden">
+                <div class="bg-amber-50 dark:bg-amber-900/20 border border-amber-200 dark:border-amber-800 rounded-2xl p-5 mb-4">
+                    <h4 class="text-sm font-bold text-amber-800 dark:text-amber-300 mb-3 flex items-center gap-2">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                        Pensão de Alimentos
+                    </h4>
+                    <div class="field-group mb-3">
+                        <label class="field-label">Valor mensal da pensão</label>
+                        <p class="field-info">Montante fixado por tribunal ou acordo homologado</p>
+                        <div class="relative">
+                            <input type="number" id="pensao_mensal" class="field-input pr-12" placeholder="Ex: 200" min="0" step="10">
+                            <span class="absolute right-3 top-1/2 -translate-y-1/2 text-slate-400 text-sm font-medium">€/mês</span>
+                        </div>
+                    </div>
+                    <p class="text-[11px] text-amber-700 dark:text-amber-400 leading-relaxed">
+                        <strong>Nota:</strong> O progenitor não residente paga a pensão. Esta é dedutível em 20% (sem limite) no IRS do pagador, mas impede a dedução por dependente e despesas do filho. Simulamos ambas as opções.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Custody split % for alternada -->
+            <div id="alternada-split-section" class="mb-4">
+                <div class="bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-800 rounded-2xl p-4">
+                    <p class="text-xs text-emerald-700 dark:text-emerald-300 font-medium">
+                        <strong>Guarda alternada:</strong> As deduções por dependente e despesas dos filhos são divididas 50/50 entre os progenitores.
+                    </p>
+                </div>
+            </div>
+
+            <div class="flex justify-between">
+                <button onclick="prevStep()" class="px-6 py-3 bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-300 font-bold rounded-xl transition-colors flex items-center gap-2">
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"></path></svg>
+                    Anterior
+                </button>
+                <button onclick="nextStep()" class="px-8 py-3 bg-emerald-600 hover:bg-emerald-700 text-white font-bold rounded-xl transition-colors flex items-center gap-2">
+                    Seguinte
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+                </button>
+            </div>
+        </div>
+
+        <!-- STEP 3: Despesas Dedutíveis -->
+        <div id="step-3" class="hidden fade-in">
+            <h2 class="text-xl font-extrabold text-slate-900 dark:text-white mb-1">Despesas Anuais Dedutíveis</h2>
+            <p class="text-sm text-slate-500 dark:text-slate-400 mb-2">Indique as despesas anuais de cada progenitor para calcular as deduções à coleta.</p>
+            <p class="text-xs text-slate-400 dark:text-slate-500 mb-6 italic">Campos opcionais — se não preencher, serão calculadas apenas as deduções fixas (por dependente).</p>
+
+            <div class="grid md:grid-cols-2 gap-4 mb-6">
+                <!-- P1 Expenses -->
+                <div class="bg-slate-50 dark:bg-slate-800 rounded-2xl p-5">
+                    <h3 class="text-sm font-bold text-emerald-700 dark:text-emerald-400 mb-4" id="desp-p1-title">Progenitor 1</h3>
+                    <div class="field-group">
+                        <label class="field-label">Despesas de saúde</label>
+                        <p class="field-info">Dedução: 15%, máx. 1.000€</p>
+                        <div class="relative">
+                            <input type="number" id="p1_desp_saude" class="field-input expense-input pr-8" placeholder="0" min="0">
+                            <span class="absolute right-3 top-1/2 -translate-y-1/2 text-slate-400 text-sm">€</span>
+                        </div>
+                    </div>
+                    <div class="field-group">
+                        <label class="field-label">Despesas de educação</label>
+                        <p class="field-info">Dedução: 30%, máx. 800€</p>
+                        <div class="relative">
+                            <input type="number" id="p1_desp_educacao" class="field-input expense-input pr-8" placeholder="0" min="0">
+                            <span class="absolute right-3 top-1/2 -translate-y-1/2 text-slate-400 text-sm">€</span>
+                        </div>
+                    </div>
+                    <div class="field-group">
+                        <label class="field-label">Rendas de habitação</label>
+                        <p class="field-info">Dedução: 15%, máx. 502€</p>
+                        <div class="relative">
+                            <input type="number" id="p1_desp_habitacao" class="field-input expense-input pr-8" placeholder="0" min="0">
+                            <span class="absolute right-3 top-1/2 -translate-y-1/2 text-slate-400 text-sm">€</span>
+                        </div>
+                    </div>
+                    <div class="field-group mb-0">
+                        <label class="field-label">Despesas gerais familiares</label>
+                        <p class="field-info" id="p1-gerais-info">Dedução: 35%, máx. 250€</p>
+                        <div class="relative">
+                            <input type="number" id="p1_desp_gerais" class="field-input expense-input pr-8" placeholder="0" min="0">
+                            <span class="absolute right-3 top-1/2 -translate-y-1/2 text-slate-400 text-sm">€</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- P2 Expenses -->
+                <div class="bg-slate-50 dark:bg-slate-800 rounded-2xl p-5">
+                    <h3 class="text-sm font-bold text-orange-600 dark:text-orange-400 mb-4" id="desp-p2-title">Progenitor 2</h3>
+                    <div class="field-group">
+                        <label class="field-label">Despesas de saúde</label>
+                        <p class="field-info">Dedução: 15%, máx. 1.000€</p>
+                        <div class="relative">
+                            <input type="number" id="p2_desp_saude" class="field-input expense-input pr-8" placeholder="0" min="0">
+                            <span class="absolute right-3 top-1/2 -translate-y-1/2 text-slate-400 text-sm">€</span>
+                        </div>
+                    </div>
+                    <div class="field-group">
+                        <label class="field-label">Despesas de educação</label>
+                        <p class="field-info">Dedução: 30%, máx. 800€</p>
+                        <div class="relative">
+                            <input type="number" id="p2_desp_educacao" class="field-input expense-input pr-8" placeholder="0" min="0">
+                            <span class="absolute right-3 top-1/2 -translate-y-1/2 text-slate-400 text-sm">€</span>
+                        </div>
+                    </div>
+                    <div class="field-group">
+                        <label class="field-label">Rendas de habitação</label>
+                        <p class="field-info">Dedução: 15%, máx. 502€</p>
+                        <div class="relative">
+                            <input type="number" id="p2_desp_habitacao" class="field-input expense-input pr-8" placeholder="0" min="0">
+                            <span class="absolute right-3 top-1/2 -translate-y-1/2 text-slate-400 text-sm">€</span>
+                        </div>
+                    </div>
+                    <div class="field-group mb-0">
+                        <label class="field-label">Despesas gerais familiares</label>
+                        <p class="field-info" id="p2-gerais-info">Dedução: 35%, máx. 250€</p>
+                        <div class="relative">
+                            <input type="number" id="p2_desp_gerais" class="field-input expense-input pr-8" placeholder="0" min="0">
+                            <span class="absolute right-3 top-1/2 -translate-y-1/2 text-slate-400 text-sm">€</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="flex justify-between">
+                <button onclick="prevStep()" class="px-6 py-3 bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-300 font-bold rounded-xl transition-colors flex items-center gap-2">
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"></path></svg>
+                    Anterior
+                </button>
+                <button onclick="calculate()" class="px-8 py-3 bg-emerald-600 hover:bg-emerald-700 text-white font-bold rounded-xl transition-colors flex items-center gap-2">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 7h6m0 10v-3m-3 3h.01M9 17h.01M9 14h.01M12 14h.01M15 11h.01M12 11h.01M9 11h.01M7 21h10a2 2 0 002-2V5a2 2 0 00-2-2H7a2 2 0 00-2 2v14a2 2 0 002 2z"></path></svg>
+                    Calcular IRS
+                </button>
+            </div>
+        </div>
+
+        <!-- RESULTS -->
+        <div id="results-section" class="hidden fade-in">
+            <h2 class="text-xl font-extrabold text-slate-900 dark:text-white mb-6 flex items-center gap-2">
+                <svg class="w-6 h-6 text-emerald-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                Resultado da Simulação
+            </h2>
+
+            <!-- Summary Cards -->
+            <div class="grid grid-cols-2 gap-3 mb-6">
+                <div class="bg-emerald-50 dark:bg-emerald-900/30 rounded-2xl p-4 text-center">
+                    <p class="text-[10px] font-black uppercase tracking-widest text-emerald-600 dark:text-emerald-400 mb-1">IRS <span id="res-p1-name-short">P1</span></p>
+                    <p id="res-p1-irs" class="text-2xl font-extrabold text-emerald-700 dark:text-emerald-300">€0</p>
+                    <p id="res-p1-taxa" class="text-xs text-emerald-500">Taxa efetiva: 0%</p>
+                </div>
+                <div class="bg-orange-50 dark:bg-orange-900/30 rounded-2xl p-4 text-center">
+                    <p class="text-[10px] font-black uppercase tracking-widest text-orange-600 dark:text-orange-400 mb-1">IRS <span id="res-p2-name-short">P2</span></p>
+                    <p id="res-p2-irs" class="text-2xl font-extrabold text-orange-700 dark:text-orange-300">€0</p>
+                    <p id="res-p2-taxa" class="text-xs text-orange-500">Taxa efetiva: 0%</p>
+                </div>
+            </div>
+
+            <!-- P1 Breakdown -->
+            <div class="bg-white dark:bg-slate-800 border border-slate-100 dark:border-slate-700 rounded-2xl p-5 mb-4">
+                <h3 id="res-p1-title" class="text-sm font-bold text-emerald-700 dark:text-emerald-400 mb-4">Progenitor 1 — Detalhe</h3>
+                <div id="res-p1-breakdown" class="text-sm text-slate-600 dark:text-slate-300"></div>
+            </div>
+
+            <!-- P2 Breakdown -->
+            <div class="bg-white dark:bg-slate-800 border border-slate-100 dark:border-slate-700 rounded-2xl p-5 mb-4">
+                <h3 id="res-p2-title" class="text-sm font-bold text-orange-600 dark:text-orange-400 mb-4">Progenitor 2 — Detalhe</h3>
+                <div id="res-p2-breakdown" class="text-sm text-slate-600 dark:text-slate-300"></div>
+            </div>
+
+            <!-- Optimization (pensão comparison) -->
+            <div id="res-optimization" class="hidden bg-blue-50 dark:bg-blue-900/20 border border-blue-200 dark:border-blue-800 rounded-2xl p-5 mb-4">
+                <h3 class="text-sm font-bold text-blue-800 dark:text-blue-300 mb-3 flex items-center gap-2">
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                    Otimização — Pensão vs. Despesas
+                </h3>
+                <div id="res-optimization-content" class="text-sm text-blue-700 dark:text-blue-300"></div>
+            </div>
+
+            <!-- Key Insights -->
+            <div id="res-insights" class="bg-slate-50 dark:bg-slate-800 rounded-2xl p-5 mb-6">
+                <h3 class="text-sm font-bold text-slate-700 dark:text-slate-300 mb-3 flex items-center gap-2">
+                    <svg class="w-4 h-4 text-emerald-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"></path></svg>
+                    Informações Úteis
+                </h3>
+                <div id="res-insights-list" class="space-y-2 text-xs text-slate-600 dark:text-slate-400"></div>
+            </div>
+
+            <!-- Disclaimer -->
+            <div class="bg-amber-50 dark:bg-amber-900/20 border border-amber-200 dark:border-amber-700 rounded-2xl p-5 mb-6">
+                <div class="flex gap-3">
+                    <svg class="w-5 h-5 text-amber-500 flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-2.5L13.732 4c-.77-.833-1.964-.833-2.732 0L4.082 16.5c-.77.833.192 2.5 1.732 2.5z"></path></svg>
+                    <div>
+                        <p class="text-sm font-bold text-amber-800 dark:text-amber-300 mb-1">Aviso Legal</p>
+                        <p class="text-xs text-amber-700 dark:text-amber-400 leading-relaxed">
+                            Este simulador é uma ferramenta meramente indicativa e não substitui aconselhamento fiscal profissional. Os valores são estimativas simplificadas baseadas nos escalões de IRS 2025 e nas regras gerais de deduções. Não são considerados: taxa adicional de solidariedade, rendimentos de outras categorias, teto global de deduções ou situações fiscais especiais. Consulte um contabilista ou as Finanças para valores exatos.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Action buttons -->
+            <div class="flex flex-col sm:flex-row gap-3">
+                <button id="download-pdf-btn" onclick="downloadPDF()" class="flex-1 px-6 py-3.5 bg-emerald-600 hover:bg-emerald-700 text-white font-bold rounded-xl transition-colors flex items-center justify-center gap-2">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path></svg>
+                    Descarregar PDF
+                </button>
+                <button onclick="recalculate()" class="flex-1 px-6 py-3.5 bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-300 font-bold rounded-xl transition-colors flex items-center justify-center gap-2">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z"></path></svg>
+                    Recalcular
+                </button>
+                <button onclick="newSimulation()" class="px-6 py-3.5 text-slate-500 hover:text-red-500 font-bold rounded-xl transition-colors text-sm">
+                    Nova Simulação
+                </button>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- RELATED ARTICLES -->
+    <section class="py-16 px-6 bg-slate-50 dark:bg-slate-800/50">
+        <div class="max-w-5xl mx-auto">
+            <div class="text-center mb-10">
+                <span class="text-emerald-600 dark:text-emerald-400 font-black tracking-widest uppercase text-xs mb-3 block">Artigos Relacionados</span>
+                <h2 class="text-2xl md:text-3xl font-extrabold text-slate-900 dark:text-white tracking-tight">Saiba mais sobre IRS e finanças familiares</h2>
+            </div>
+            <div class="grid md:grid-cols-3 gap-6">
+                <a href="/blog/guarda-partilhada-irs" class="group bg-white dark:bg-slate-800 rounded-2xl border border-slate-200 dark:border-slate-700 p-6 hover:shadow-lg hover:border-emerald-300 dark:hover:border-emerald-600 transition-all">
+                    <span class="text-xs font-bold text-emerald-600 dark:text-emerald-400 uppercase tracking-wider">Finanças</span>
+                    <h3 class="text-lg font-bold text-slate-900 dark:text-white mt-2 mb-2 group-hover:text-emerald-600 dark:group-hover:text-emerald-400 transition-colors">Guarda Partilhada e IRS: Como Declarar os Filhos Sem Erros</h3>
+                    <p class="text-slate-500 dark:text-slate-400 text-sm line-clamp-2">Como declarar dependentes em residência alternada, dividir despesas no e-Fatura e evitar erros com a AT.</p>
+                    <span class="inline-flex items-center gap-1 text-emerald-600 dark:text-emerald-400 text-sm font-bold mt-3">Ler artigo <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg></span>
+                </a>
+                <a href="/blog/despesas-partilhadas-separacao" class="group bg-white dark:bg-slate-800 rounded-2xl border border-slate-200 dark:border-slate-700 p-6 hover:shadow-lg hover:border-emerald-300 dark:hover:border-emerald-600 transition-all">
+                    <span class="text-xs font-bold text-emerald-600 dark:text-emerald-400 uppercase tracking-wider">Finanças</span>
+                    <h3 class="text-lg font-bold text-slate-900 dark:text-white mt-2 mb-2 group-hover:text-emerald-600 dark:group-hover:text-emerald-400 transition-colors">Gestão de Despesas Partilhadas Após a Separação</h3>
+                    <p class="text-slate-500 dark:text-slate-400 text-sm line-clamp-2">Como dividir despesas escolares, médicas e extracurriculares de forma justa entre ambos os pais.</p>
+                    <span class="inline-flex items-center gap-1 text-emerald-600 dark:text-emerald-400 text-sm font-bold mt-3">Ler artigo <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg></span>
+                </a>
+                <a href="/blog/pensao-alimentos-portugal" class="group bg-white dark:bg-slate-800 rounded-2xl border border-slate-200 dark:border-slate-700 p-6 hover:shadow-lg hover:border-emerald-300 dark:hover:border-emerald-600 transition-all">
+                    <span class="text-xs font-bold text-emerald-600 dark:text-emerald-400 uppercase tracking-wider">Legal</span>
+                    <h3 class="text-lg font-bold text-slate-900 dark:text-white mt-2 mb-2 group-hover:text-emerald-600 dark:group-hover:text-emerald-400 transition-colors">Pensão de Alimentos em Portugal: Guia Completo 2026</h3>
+                    <p class="text-slate-500 dark:text-slate-400 text-sm line-clamp-2">Como se calcula, como é fixada, o que fazer em caso de incumprimento e como pedir revisão do valor.</p>
+                    <span class="inline-flex items-center gap-1 text-emerald-600 dark:text-emerald-400 text-sm font-bold mt-3">Ler artigo <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg></span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- TODO: Uncomment when ready to promote the app
+    <section class="py-16 px-6 bg-gradient-to-br from-slate-50 to-emerald-50/50 dark:from-slate-800 dark:to-emerald-950/30 scroll-reveal">
+        <div class="max-w-2xl mx-auto text-center">
+            <h2 class="text-2xl md:text-3xl font-extrabold text-slate-900 dark:text-white mb-4">Quer gerir as finanças familiares mês a mês?</h2>
+            <p class="text-slate-500 dark:text-slate-400 mb-8 max-w-lg mx-auto">A Elios ajuda pais separados a gerir despesas partilhadas, calendário de guarda e documentos — tudo encriptado e seguro.</p>
+            <a href="https://app.elios.pt" class="inline-flex items-center gap-3 px-8 py-4 bg-slate-900 dark:bg-white text-white dark:text-slate-900 rounded-2xl font-bold hover:bg-black dark:hover:bg-slate-100 transition-all transform hover:-translate-y-1">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+                Experimentar a Elios
+            </a>
+        </div>
+    </section>
+    -->
+
+    <!-- Footer -->
+    <div id="site-footer"></div>
+    <script src="/js/site-components.js"></script>
+
+    <script>
+    ;(function() {
+        'use strict';
+
+        // ============================================
+        // Constants
+        // ============================================
+
+        var STORAGE_KEY = 'elios_simulador_irs';
+        var currentStep = 1;
+        var children = [];
+        var lastResult = null;
+
+        // IRS 2025 Tax Brackets
+        var BRACKETS = [
+            { min: 0,     max: 8059,    rate: 0.125, parcela: 0 },
+            { min: 8059,  max: 12160,   rate: 0.160, parcela: 282.06 },
+            { min: 12160, max: 17233,   rate: 0.215, parcela: 950.86 },
+            { min: 17233, max: 22306,   rate: 0.244, parcela: 1450.62 },
+            { min: 22306, max: 28400,   rate: 0.314, parcela: 3012.02 },
+            { min: 28400, max: 41629,   rate: 0.349, parcela: 5005.62 },
+            { min: 41629, max: 44987,   rate: 0.431, parcela: 8418.40 },
+            { min: 44987, max: 83696,   rate: 0.446, parcela: 9093.54 },
+            { min: 83696, max: Infinity, rate: 0.480, parcela: 11937.90 }
+        ];
+
+        var MINIMO_EXISTENCIA = 12180;
+        var DEDUCAO_ESPECIFICA_PADRAO = 4104;
+        var SS_RATE = 0.11; // 11% Segurança Social
+
+        // ============================================
+        // Helpers
+        // ============================================
+
+        function gv(id) {
+            var el = document.getElementById(id);
+            return el ? el.value : '';
+        }
+        function sv(id, val) {
+            var el = document.getElementById(id);
+            if (el) el.value = val || '';
+        }
+        function formatCurrency(val) {
+            return new Intl.NumberFormat('pt-PT', { style: 'currency', currency: 'EUR', minimumFractionDigits: 2 }).format(val || 0);
+        }
+        function escapeHtml(s) {
+            var d = document.createElement('div');
+            d.textContent = s || '';
+            return d.innerHTML;
+        }
+
+        // ============================================
+        // localStorage
+        // ============================================
+
+        function saveState() {
+            try {
+                var data = {
+                    timestamp: Date.now(),
+                    currentStep: currentStep,
+                    p1_nome: gv('p1_nome'),
+                    p1_salario: gv('p1_salario'),
+                    p1_monoparental: document.getElementById('p1_monoparental').checked,
+                    p2_nome: gv('p2_nome'),
+                    p2_salario: gv('p2_salario'),
+                    p2_monoparental: document.getElementById('p2_monoparental').checked,
+                    children: children,
+                    regime_guarda: gv('regime_guarda'),
+                    pensao_mensal: gv('pensao_mensal'),
+                    p1_desp_saude: gv('p1_desp_saude'),
+                    p1_desp_educacao: gv('p1_desp_educacao'),
+                    p1_desp_habitacao: gv('p1_desp_habitacao'),
+                    p1_desp_gerais: gv('p1_desp_gerais'),
+                    p2_desp_saude: gv('p2_desp_saude'),
+                    p2_desp_educacao: gv('p2_desp_educacao'),
+                    p2_desp_habitacao: gv('p2_desp_habitacao'),
+                    p2_desp_gerais: gv('p2_desp_gerais')
+                };
+                localStorage.setItem(STORAGE_KEY, JSON.stringify(data));
+            } catch(e) {}
+        }
+        function loadState() {
+            try { return JSON.parse(localStorage.getItem(STORAGE_KEY)); } catch(e) { return null; }
+        }
+        function clearState() {
+            try { localStorage.removeItem(STORAGE_KEY); } catch(e) {}
+        }
+
+        // ============================================
+        // Step Navigation
+        // ============================================
+
+        function showStep(step) {
+            currentStep = step;
+            for (var i = 1; i <= 3; i++) {
+                var el = document.getElementById('step-' + i);
+                if (el) el.classList.toggle('hidden', i !== step);
+            }
+            document.getElementById('results-section').classList.add('hidden');
+            updateStepIndicator();
+            window.scrollTo({ top: 200, behavior: 'smooth' });
+            saveState();
+        }
+
+        function showResults() {
+            for (var i = 1; i <= 3; i++) {
+                document.getElementById('step-' + i).classList.add('hidden');
+            }
+            document.getElementById('results-section').classList.remove('hidden');
+            updateStepIndicator();
+            window.scrollTo({ top: 200, behavior: 'smooth' });
+        }
+
+        function updateStepIndicator() {
+            for (var i = 1; i <= 3; i++) {
+                var ind = document.getElementById('step-ind-' + i);
+                var label = ind.querySelector('span');
+                ind.className = 'step-item ' + (i < currentStep ? 'step-done' : (i === currentStep ? 'step-active' : 'step-pending'));
+                if (label) {
+                    label.className = 'text-xs font-bold hidden sm:inline ' + (i <= currentStep ? 'text-slate-700 dark:text-slate-300' : 'text-slate-400');
+                }
+                if (i < 3) {
+                    var conn = document.getElementById('step-conn-' + i);
+                    conn.className = 'step-connector mx-2' + (i < currentStep ? ' done' : '');
+                }
+            }
+        }
+
+        function nextStepAction() {
+            if (!validateStep(currentStep)) return;
+            if (currentStep < 3) showStep(currentStep + 1);
+        }
+
+        function prevStepAction() {
+            if (currentStep > 1) showStep(currentStep - 1);
+        }
+
+        // ============================================
+        // Validation
+        // ============================================
+
+        function validateStep(step) {
+            if (step === 1) {
+                var s1 = parseFloat(gv('p1_salario'));
+                var s2 = parseFloat(gv('p2_salario'));
+                if (!s1 && s1 !== 0) {
+                    highlightField('p1_salario');
+                    alert('Por favor, indique o salário bruto mensal do Progenitor 1.');
+                    return false;
+                }
+                if (!s2 && s2 !== 0) {
+                    highlightField('p2_salario');
+                    alert('Por favor, indique o salário bruto mensal do Progenitor 2.');
+                    return false;
+                }
+                return true;
+            }
+            if (step === 2) {
+                if (children.length === 0) {
+                    alert('Por favor, adicione pelo menos um filho.');
+                    return false;
+                }
+                for (var i = 0; i < children.length; i++) {
+                    if (!children[i].idade && children[i].idade !== 0) {
+                        alert('Por favor, indique a idade do Filho ' + (i + 1) + '.');
+                        return false;
+                    }
+                }
+                return true;
+            }
+            return true;
+        }
+
+        function highlightField(id) {
+            var el = document.getElementById(id);
+            if (el) {
+                el.classList.add('field-input-error');
+                el.focus();
+                setTimeout(function() { el.classList.remove('field-input-error'); }, 2000);
+            }
+        }
+
+        // ============================================
+        // Children Management
+        // ============================================
+
+        function addChildAction() {
+            children.push({ nome: '', idade: '' });
+            renderChildren();
+            saveState();
+        }
+
+        function removeChild(idx) {
+            children.splice(idx, 1);
+            renderChildren();
+            saveState();
+        }
+
+        function updateChild(idx, field, value) {
+            if (children[idx]) {
+                children[idx][field] = value;
+                saveState();
+            }
+        }
+
+        function renderChildren() {
+            var container = document.getElementById('children-list');
+            if (children.length === 0) {
+                container.innerHTML = '<p class="text-center text-slate-400 dark:text-slate-500 py-6 text-sm">Nenhum filho adicionado. Clique no botão abaixo para adicionar.</p>';
+                return;
+            }
+            container.innerHTML = children.map(function(child, idx) {
+                return '<div class="bg-slate-50 dark:bg-slate-700/50 rounded-2xl p-4 fade-in">'
+                    + '<div class="flex items-center justify-between mb-3">'
+                    + '<span class="text-sm font-bold text-slate-600 dark:text-slate-300">Filho ' + (idx + 1) + '</span>'
+                    + '<button onclick="removeChild(' + idx + ')" class="text-slate-400 hover:text-red-500 transition-colors p-1">'
+                    + '<svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>'
+                    + '</button>'
+                    + '</div>'
+                    + '<div class="grid grid-cols-2 gap-3">'
+                    + '<div class="field-group mb-0">'
+                    + '<label class="field-label">Nome (opcional)</label>'
+                    + '<input type="text" class="field-input" value="' + escapeHtml(child.nome) + '" placeholder="Ex: Ana" oninput="updateChild(' + idx + ', \'nome\', this.value)">'
+                    + '</div>'
+                    + '<div class="field-group mb-0">'
+                    + '<label class="field-label">Idade</label>'
+                    + '<input type="number" class="field-input" value="' + escapeHtml(String(child.idade)) + '" placeholder="Ex: 8" min="0" max="25" oninput="updateChild(' + idx + ', \'idade\', this.value)">'
+                    + '</div>'
+                    + '</div>'
+                    + '</div>';
+            }).join('');
+        }
+
+        // ============================================
+        // Regime change handler
+        // ============================================
+
+        function onRegimeChangeAction() {
+            var regime = gv('regime_guarda');
+            var pensaoSection = document.getElementById('pensao-section-input');
+            var alternadaSection = document.getElementById('alternada-split-section');
+            if (regime === 'alternada') {
+                pensaoSection.classList.add('hidden');
+                alternadaSection.classList.remove('hidden');
+            } else {
+                pensaoSection.classList.remove('hidden');
+                alternadaSection.classList.add('hidden');
+            }
+            saveState();
+        }
+
+        // ============================================
+        // IRS Calculation Engine
+        // ============================================
+
+        function getColeta(rendimentoColetavel) {
+            if (rendimentoColetavel <= 0) return 0;
+            for (var i = BRACKETS.length - 1; i >= 0; i--) {
+                if (rendimentoColetavel > BRACKETS[i].min) {
+                    return Math.max(0, rendimentoColetavel * BRACKETS[i].rate - BRACKETS[i].parcela);
+                }
+            }
+            return 0;
+        }
+
+        function getEscalao(rendimentoColetavel) {
+            for (var i = BRACKETS.length - 1; i >= 0; i--) {
+                if (rendimentoColetavel > BRACKETS[i].min) return i + 1;
+            }
+            return 1;
+        }
+
+        function getDependentDeduction(childAges, custodyFactor) {
+            var total = 0;
+            for (var i = 0; i < childAges.length; i++) {
+                var age = parseInt(childAges[i]) || 0;
+                if (age <= 3 && i === 0) {
+                    total += 726 * custodyFactor;
+                } else if (age <= 6 && i >= 1) {
+                    total += 900 * custodyFactor;
+                } else {
+                    total += 600 * custodyFactor;
+                }
+            }
+            return total;
+        }
+
+        function calculateParentIRS(params) {
+            // params: { salarioMensal, isMonoparental, childAges, custodyFactor, canDeductChildren,
+            //           pensaoPagaAnual, pensaoRecebidaAnual, despSaude, despEducacao, despHabitacao, despGerais }
+
+            var rendimentoBrutoAnual = params.salarioMensal * 14;
+
+            // Specific deduction: max(4104, actual SS contributions)
+            var ssContributions = rendimentoBrutoAnual * SS_RATE;
+            var deducaoEspecifica = Math.max(DEDUCAO_ESPECIFICA_PADRAO, ssContributions);
+
+            var rendimentoColetavel = Math.max(0, rendimentoBrutoAnual - deducaoEspecifica);
+
+            // Add received pensão as income (Categoria H)
+            var pensaoRecebidaTributavel = 0;
+            if (params.pensaoRecebidaAnual > 0) {
+                var deducaoPensaoRecebida = 4350.24;
+                pensaoRecebidaTributavel = Math.max(0, params.pensaoRecebidaAnual - deducaoPensaoRecebida);
+                // We'll calculate two scenarios for the receiver too:
+                // 1. Englobamento: add to rendimento coletável
+                // 2. Taxa autónoma: 20% flat on the taxable amount
+            }
+
+            // Scenario 1: Englobamento (add pensão to income)
+            var rcEnglobamento = rendimentoColetavel + pensaoRecebidaTributavel;
+            var coletaEnglobamento = getColeta(rcEnglobamento);
+
+            // Scenario 2: Separação (taxa autónoma 20%)
+            var coletaSeparacao = getColeta(rendimentoColetavel) + (pensaoRecebidaTributavel * 0.20);
+
+            // Choose better option for pensão received
+            var usarEnglobamento = coletaEnglobamento <= coletaSeparacao;
+            var rendimentoColetavelFinal = usarEnglobamento ? rcEnglobamento : rendimentoColetavel;
+            var coleta = usarEnglobamento ? coletaEnglobamento : coletaSeparacao;
+
+            // Deductions
+            var deducoes = {};
+
+            // Per dependent
+            if (params.canDeductChildren) {
+                deducoes.dependentes = getDependentDeduction(params.childAges, params.custodyFactor);
+            } else {
+                deducoes.dependentes = 0;
+            }
+
+            // Health (15%, max 1000)
+            deducoes.saude = Math.min((params.despSaude || 0) * 0.15, 1000);
+
+            // Education (30%, max 800) - only if can deduct children
+            if (params.canDeductChildren) {
+                deducoes.educacao = Math.min((params.despEducacao || 0) * 0.30, 800);
+            } else {
+                deducoes.educacao = 0;
+            }
+
+            // Housing rent (15%, max 502)
+            deducoes.habitacao = Math.min((params.despHabitacao || 0) * 0.15, 502);
+
+            // General expenses (35% max 250, or 45% max 335 for monoparental)
+            if (params.isMonoparental) {
+                deducoes.gerais = Math.min((params.despGerais || 0) * 0.45, 335);
+            } else {
+                deducoes.gerais = Math.min((params.despGerais || 0) * 0.35, 250);
+            }
+
+            // Pensão paid deduction (20%, no cap)
+            deducoes.pensao = (params.pensaoPagaAnual || 0) * 0.20;
+
+            // Total deductions
+            var totalDeducoes = deducoes.dependentes + deducoes.saude + deducoes.educacao + deducoes.habitacao + deducoes.gerais + deducoes.pensao;
+
+            // Coleta líquida
+            var coletaLiquida = Math.max(0, coleta - totalDeducoes);
+
+            // Mínimo de existência check
+            if (rendimentoBrutoAnual > 0 && rendimentoBrutoAnual <= MINIMO_EXISTENCIA) {
+                coletaLiquida = 0;
+            }
+
+            // Also check: if after IRS the net would be below mínimo
+            if (rendimentoBrutoAnual > MINIMO_EXISTENCIA) {
+                var netAfterIRS = rendimentoBrutoAnual - coletaLiquida;
+                if (netAfterIRS < MINIMO_EXISTENCIA) {
+                    coletaLiquida = rendimentoBrutoAnual - MINIMO_EXISTENCIA;
+                    if (coletaLiquida < 0) coletaLiquida = 0;
+                }
+            }
+
+            var taxaEfetiva = rendimentoBrutoAnual > 0 ? (coletaLiquida / rendimentoBrutoAnual * 100) : 0;
+
+            return {
+                rendimentoBrutoAnual: rendimentoBrutoAnual,
+                ssContributions: ssContributions,
+                deducaoEspecifica: deducaoEspecifica,
+                rendimentoColetavel: rendimentoColetavelFinal,
+                escalao: getEscalao(rendimentoColetavelFinal),
+                coleta: coleta,
+                deducoes: deducoes,
+                totalDeducoes: totalDeducoes,
+                coletaLiquida: coletaLiquida,
+                taxaEfetiva: taxaEfetiva,
+                rendimentoLiquido: rendimentoBrutoAnual - ssContributions - coletaLiquida,
+                salarioLiquidoMensal: (rendimentoBrutoAnual - ssContributions - coletaLiquida) / 14,
+                usarEnglobamento: usarEnglobamento,
+                pensaoRecebidaTributavel: pensaoRecebidaTributavel
+            };
+        }
+
+        // ============================================
+        // Main calculation
+        // ============================================
+
+        function calculateAction() {
+            if (!validateStep(2)) return;
+
+            var p1Salario = parseFloat(gv('p1_salario')) || 0;
+            var p2Salario = parseFloat(gv('p2_salario')) || 0;
+            var p1Mono = document.getElementById('p1_monoparental').checked;
+            var p2Mono = document.getElementById('p2_monoparental').checked;
+            var regime = gv('regime_guarda');
+            var pensaoMensal = parseFloat(gv('pensao_mensal')) || 0;
+            var pensaoAnual = pensaoMensal * 12;
+
+            var childAges = children.map(function(c) { return parseInt(c.idade) || 0; });
+
+            var p1Name = gv('p1_nome') || 'Progenitor 1';
+            var p2Name = gv('p2_nome') || 'Progenitor 2';
+
+            // Determine who pays/receives pensão and custody factors
+            var p1PensaoPaga = 0, p1PensaoRecebida = 0;
+            var p2PensaoPaga = 0, p2PensaoRecebida = 0;
+            var p1CustodyFactor = 0.5, p2CustodyFactor = 0.5;
+            var p1CanDeductChildren = true, p2CanDeductChildren = true;
+
+            if (regime === 'alternada') {
+                p1CustodyFactor = 0.5;
+                p2CustodyFactor = 0.5;
+            } else if (regime === 'p1') {
+                // P1 has custody, P2 pays pensão
+                p1CustodyFactor = 1;
+                p2CustodyFactor = 0;
+                p2PensaoPaga = pensaoAnual;
+                p1PensaoRecebida = pensaoAnual;
+                p1CanDeductChildren = true;
+                // P2: choose between pensão deduction OR child deduction
+                // We'll calculate both and recommend
+            } else {
+                // P2 has custody, P1 pays pensão
+                p1CustodyFactor = 0;
+                p2CustodyFactor = 1;
+                p1PensaoPaga = pensaoAnual;
+                p2PensaoRecebida = pensaoAnual;
+                p2CanDeductChildren = true;
+                // P1: choose between pensão deduction OR child deduction
+            }
+
+            // Calculate IRS for P1 — with pensão deduction (if payer)
+            var p1ResultWithPensao = calculateParentIRS({
+                salarioMensal: p1Salario,
+                isMonoparental: p1Mono,
+                childAges: childAges,
+                custodyFactor: p1CustodyFactor,
+                canDeductChildren: regime === 'p2' ? false : p1CanDeductChildren, // If P1 pays pensão, can't deduct children in this scenario
+                pensaoPagaAnual: p1PensaoPaga,
+                pensaoRecebidaAnual: p1PensaoRecebida,
+                despSaude: parseFloat(gv('p1_desp_saude')) || 0,
+                despEducacao: parseFloat(gv('p1_desp_educacao')) || 0,
+                despHabitacao: parseFloat(gv('p1_desp_habitacao')) || 0,
+                despGerais: parseFloat(gv('p1_desp_gerais')) || 0
+            });
+
+            // Calculate P1 — without pensão deduction (deduct children instead)
+            var p1ResultWithChildren = null;
+            if (p1PensaoPaga > 0) {
+                p1ResultWithChildren = calculateParentIRS({
+                    salarioMensal: p1Salario,
+                    isMonoparental: p1Mono,
+                    childAges: childAges,
+                    custodyFactor: 1, // Can deduct full children
+                    canDeductChildren: true,
+                    pensaoPagaAnual: 0, // Don't deduct pensão
+                    pensaoRecebidaAnual: 0,
+                    despSaude: parseFloat(gv('p1_desp_saude')) || 0,
+                    despEducacao: parseFloat(gv('p1_desp_educacao')) || 0,
+                    despHabitacao: parseFloat(gv('p1_desp_habitacao')) || 0,
+                    despGerais: parseFloat(gv('p1_desp_gerais')) || 0
+                });
+            }
+
+            // Choose best option for P1
+            var p1Result = p1ResultWithPensao;
+            var p1BestOption = 'pensao';
+            if (p1ResultWithChildren && p1ResultWithChildren.coletaLiquida < p1ResultWithPensao.coletaLiquida) {
+                p1Result = p1ResultWithChildren;
+                p1BestOption = 'despesas';
+            }
+
+            // Calculate IRS for P2 — with pensão deduction (if payer)
+            var p2ResultWithPensao = calculateParentIRS({
+                salarioMensal: p2Salario,
+                isMonoparental: p2Mono,
+                childAges: childAges,
+                custodyFactor: p2CustodyFactor,
+                canDeductChildren: regime === 'p1' ? false : p2CanDeductChildren,
+                pensaoPagaAnual: p2PensaoPaga,
+                pensaoRecebidaAnual: p2PensaoRecebida,
+                despSaude: parseFloat(gv('p2_desp_saude')) || 0,
+                despEducacao: parseFloat(gv('p2_desp_educacao')) || 0,
+                despHabitacao: parseFloat(gv('p2_desp_habitacao')) || 0,
+                despGerais: parseFloat(gv('p2_desp_gerais')) || 0
+            });
+
+            // Calculate P2 — without pensão deduction
+            var p2ResultWithChildren = null;
+            if (p2PensaoPaga > 0) {
+                p2ResultWithChildren = calculateParentIRS({
+                    salarioMensal: p2Salario,
+                    isMonoparental: p2Mono,
+                    childAges: childAges,
+                    custodyFactor: 1,
+                    canDeductChildren: true,
+                    pensaoPagaAnual: 0,
+                    pensaoRecebidaAnual: 0,
+                    despSaude: parseFloat(gv('p2_desp_saude')) || 0,
+                    despEducacao: parseFloat(gv('p2_desp_educacao')) || 0,
+                    despHabitacao: parseFloat(gv('p2_desp_habitacao')) || 0,
+                    despGerais: parseFloat(gv('p2_desp_gerais')) || 0
+                });
+            }
+
+            // Choose best option for P2
+            var p2Result = p2ResultWithPensao;
+            var p2BestOption = 'pensao';
+            if (p2ResultWithChildren && p2ResultWithChildren.coletaLiquida < p2ResultWithPensao.coletaLiquida) {
+                p2Result = p2ResultWithChildren;
+                p2BestOption = 'despesas';
+            }
+
+            // Store results
+            lastResult = {
+                p1Name: p1Name, p2Name: p2Name,
+                p1: p1Result, p2: p2Result,
+                p1BestOption: p1BestOption, p2BestOption: p2BestOption,
+                p1WithPensao: p1ResultWithPensao, p1WithChildren: p1ResultWithChildren,
+                p2WithPensao: p2ResultWithPensao, p2WithChildren: p2ResultWithChildren,
+                regime: regime, pensaoMensal: pensaoMensal,
+                children: children.slice(), childAges: childAges,
+                p1Mono: p1Mono, p2Mono: p2Mono
+            };
+
+            // Render results
+            renderResults();
+            saveState();
+            showResults();
+        }
+
+        // ============================================
+        // Render Results
+        // ============================================
+
+        function renderResults() {
+            var r = lastResult;
+
+            // Summary cards
+            document.getElementById('res-p1-name-short').textContent = r.p1Name;
+            document.getElementById('res-p2-name-short').textContent = r.p2Name;
+            document.getElementById('res-p1-irs').textContent = formatCurrency(r.p1.coletaLiquida);
+            document.getElementById('res-p2-irs').textContent = formatCurrency(r.p2.coletaLiquida);
+            document.getElementById('res-p1-taxa').textContent = 'Taxa efetiva: ' + r.p1.taxaEfetiva.toFixed(1) + '%';
+            document.getElementById('res-p2-taxa').textContent = 'Taxa efetiva: ' + r.p2.taxaEfetiva.toFixed(1) + '%';
+
+            // Breakdowns
+            document.getElementById('res-p1-title').textContent = r.p1Name + ' — Detalhe';
+            document.getElementById('res-p2-title').textContent = r.p2Name + ' — Detalhe';
+            document.getElementById('res-p1-breakdown').innerHTML = renderBreakdown(r.p1, r.p1Name);
+            document.getElementById('res-p2-breakdown').innerHTML = renderBreakdown(r.p2, r.p2Name);
+
+            // Optimization section
+            var optSection = document.getElementById('res-optimization');
+            var optContent = document.getElementById('res-optimization-content');
+
+            if (r.regime !== 'alternada' && r.pensaoMensal > 0) {
+                optSection.classList.remove('hidden');
+                var payerName = r.regime === 'p1' ? r.p2Name : r.p1Name;
+                var payerWithPensao = r.regime === 'p1' ? r.p2WithPensao : r.p1WithPensao;
+                var payerWithChildren = r.regime === 'p1' ? r.p2WithChildren : r.p1WithChildren;
+                var bestOpt = r.regime === 'p1' ? r.p2BestOption : r.p1BestOption;
+
+                if (payerWithChildren) {
+                    var diff = Math.abs(payerWithPensao.coletaLiquida - payerWithChildren.coletaLiquida);
+                    optContent.innerHTML = '<div class="space-y-3">'
+                        + '<p class="font-semibold">' + payerName + ' paga pensão de ' + formatCurrency(r.pensaoMensal) + '/mês (' + formatCurrency(r.pensaoMensal * 12) + '/ano)</p>'
+                        + '<div class="grid grid-cols-2 gap-3">'
+                        + '<div class="bg-white dark:bg-slate-800 rounded-xl p-3 ' + (bestOpt === 'pensao' ? 'ring-2 ring-emerald-500' : '') + '">'
+                        + '<p class="text-[10px] font-black uppercase tracking-widest text-slate-400 mb-1">Opção A: Deduzir Pensão</p>'
+                        + '<p class="text-lg font-bold">' + formatCurrency(payerWithPensao.coletaLiquida) + '</p>'
+                        + '<p class="text-[10px] text-slate-400">Dedução: ' + formatCurrency(payerWithPensao.deducoes.pensao) + '</p>'
+                        + (bestOpt === 'pensao' ? '<span class="text-[9px] font-bold text-emerald-600 bg-emerald-100 dark:bg-emerald-900 px-2 py-0.5 rounded-full mt-1 inline-block">RECOMENDADO</span>' : '')
+                        + '</div>'
+                        + '<div class="bg-white dark:bg-slate-800 rounded-xl p-3 ' + (bestOpt === 'despesas' ? 'ring-2 ring-emerald-500' : '') + '">'
+                        + '<p class="text-[10px] font-black uppercase tracking-widest text-slate-400 mb-1">Opção B: Deduzir Filhos</p>'
+                        + '<p class="text-lg font-bold">' + formatCurrency(payerWithChildren.coletaLiquida) + '</p>'
+                        + '<p class="text-[10px] text-slate-400">Dedução: ' + formatCurrency(payerWithChildren.totalDeducoes) + '</p>'
+                        + (bestOpt === 'despesas' ? '<span class="text-[9px] font-bold text-emerald-600 bg-emerald-100 dark:bg-emerald-900 px-2 py-0.5 rounded-full mt-1 inline-block">RECOMENDADO</span>' : '')
+                        + '</div>'
+                        + '</div>'
+                        + '<p class="text-xs"><strong>Diferença:</strong> ' + formatCurrency(diff) + '/ano — '
+                        + (bestOpt === 'pensao' ? 'compensa deduzir a pensão de alimentos.' : 'compensa deduzir as despesas dos filhos.')
+                        + '</p>'
+                        + '</div>';
+                }
+            } else {
+                optSection.classList.add('hidden');
+            }
+
+            // Insights
+            var insights = [];
+            if (r.p1.rendimentoBrutoAnual <= MINIMO_EXISTENCIA) {
+                insights.push(r.p1Name + ' está isento de IRS (rendimento abaixo do mínimo de existência de ' + formatCurrency(MINIMO_EXISTENCIA) + '/ano).');
+            }
+            if (r.p2.rendimentoBrutoAnual <= MINIMO_EXISTENCIA) {
+                insights.push(r.p2Name + ' está isento de IRS (rendimento abaixo do mínimo de existência de ' + formatCurrency(MINIMO_EXISTENCIA) + '/ano).');
+            }
+            if (r.regime === 'alternada') {
+                insights.push('Na guarda alternada, as deduções por dependente são divididas 50/50 entre os progenitores.');
+            }
+            if (r.p1Mono || r.p2Mono) {
+                var monoName = r.p1Mono ? r.p1Name : r.p2Name;
+                insights.push(monoName + ' beneficia de dedução majorada de despesas gerais (45% até 335€) como família monoparental.');
+            }
+            if (r.p1.usarEnglobamento !== undefined && r.p1.pensaoRecebidaTributavel > 0) {
+                insights.push(r.p1Name + ': ' + (r.p1.usarEnglobamento ? 'compensa englobar' : 'compensa não englobar') + ' a pensão recebida no IRS.');
+            }
+            if (r.p2.usarEnglobamento !== undefined && r.p2.pensaoRecebidaTributavel > 0) {
+                insights.push(r.p2Name + ': ' + (r.p2.usarEnglobamento ? 'compensa englobar' : 'compensa não englobar') + ' a pensão recebida no IRS.');
+            }
+            insights.push('Rendimentos de 2025, declaração a entregar entre abril e junho de 2026.');
+            insights.push('Comunique o agregado familiar no Portal das Finanças até março de 2026.');
+
+            var insightsList = document.getElementById('res-insights-list');
+            insightsList.innerHTML = insights.map(function(tip) {
+                return '<div class="flex items-start gap-2">'
+                    + '<svg class="w-3.5 h-3.5 text-emerald-500 flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>'
+                    + '<span>' + tip + '</span>'
+                    + '</div>';
+            }).join('');
+        }
+
+        function renderBreakdown(result, name) {
+            var rows = '';
+            rows += bRow('Rendimento bruto anual', formatCurrency(result.rendimentoBrutoAnual));
+            rows += bRow('Segurança Social (11%)', '- ' + formatCurrency(result.ssContributions));
+            rows += bRow('Dedução específica', '- ' + formatCurrency(result.deducaoEspecifica));
+            rows += bRow('Rendimento coletável', formatCurrency(result.rendimentoColetavel), true);
+            rows += bRow('Escalão', result.escalao + '.º (' + (BRACKETS[result.escalao - 1].rate * 100).toFixed(1) + '%)');
+            rows += bRow('Coleta', formatCurrency(result.coleta));
+
+            // Deductions detail
+            if (result.deducoes.dependentes > 0) rows += bRow('   Dedução por dependentes', '- ' + formatCurrency(result.deducoes.dependentes), false, 'text-emerald-600 dark:text-emerald-400');
+            if (result.deducoes.pensao > 0) rows += bRow('   Dedução pensão (20%)', '- ' + formatCurrency(result.deducoes.pensao), false, 'text-emerald-600 dark:text-emerald-400');
+            if (result.deducoes.saude > 0) rows += bRow('   Dedução saúde (15%)', '- ' + formatCurrency(result.deducoes.saude), false, 'text-emerald-600 dark:text-emerald-400');
+            if (result.deducoes.educacao > 0) rows += bRow('   Dedução educação (30%)', '- ' + formatCurrency(result.deducoes.educacao), false, 'text-emerald-600 dark:text-emerald-400');
+            if (result.deducoes.habitacao > 0) rows += bRow('   Dedução habitação (15%)', '- ' + formatCurrency(result.deducoes.habitacao), false, 'text-emerald-600 dark:text-emerald-400');
+            if (result.deducoes.gerais > 0) rows += bRow('   Dedução despesas gerais', '- ' + formatCurrency(result.deducoes.gerais), false, 'text-emerald-600 dark:text-emerald-400');
+
+            rows += bRow('Total de deduções à coleta', '- ' + formatCurrency(result.totalDeducoes));
+            rows += bRow('IRS a pagar (anual)', formatCurrency(result.coletaLiquida), true, 'text-red-600 dark:text-red-400');
+            rows += bRow('IRS mensal (÷14)', formatCurrency(result.coletaLiquida / 14));
+            rows += bRow('Rendimento líquido anual', formatCurrency(result.rendimentoLiquido), true, 'text-emerald-700 dark:text-emerald-300');
+            rows += bRow('Salário líquido mensal (÷14)', formatCurrency(result.salarioLiquidoMensal), false, 'text-emerald-600 dark:text-emerald-400');
+
+            return rows;
+        }
+
+        function bRow(label, value, isTotal, valueClass) {
+            var cls = isTotal ? 'breakdown-row total' : 'breakdown-row';
+            var vCls = valueClass || '';
+            return '<div class="' + cls + '">'
+                + '<span class="text-slate-500 dark:text-slate-400">' + label + '</span>'
+                + '<span class="font-semibold ' + vCls + '">' + value + '</span>'
+                + '</div>';
+        }
+
+        // ============================================
+        // Actions
+        // ============================================
+
+        function recalculateAction() {
+            showStep(3);
+        }
+
+        function newSimulationAction() {
+            if (!confirm('Tem a certeza que deseja iniciar uma nova simulação? Todos os dados serão apagados.')) return;
+            clearState();
+            children = [];
+            lastResult = null;
+
+            var inputs = document.querySelectorAll('.field-input');
+            for (var i = 0; i < inputs.length; i++) {
+                if (inputs[i].tagName === 'SELECT') {
+                    inputs[i].selectedIndex = 0;
+                } else if (inputs[i].type === 'checkbox') {
+                    inputs[i].checked = false;
+                } else {
+                    inputs[i].value = '';
+                }
+            }
+            document.getElementById('p1_monoparental').checked = false;
+            document.getElementById('p2_monoparental').checked = false;
+
+            renderChildren();
+            onRegimeChangeAction();
+            showStep(1);
+        }
+
+        // ============================================
+        // PDF Generation
+        // ============================================
+
+        async function downloadPDFAction() {
+            if (!lastResult) return;
+
+            // Notify lead
+            try {
+                fetch('https://elios.pt/api/elios_api.php?action=notify_lead', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ type: 'simulador_irs_download', details: 'Simulador IRS Pais Separados' })
+                }).catch(function() {});
+            } catch(e) {}
+
+            var btn = document.getElementById('download-pdf-btn');
+            var originalHtml = btn.innerHTML;
+            btn.disabled = true;
+            btn.innerHTML = '<svg class="animate-spin w-5 h-5" fill="none" viewBox="0 0 24 24"><circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle><path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path></svg> A gerar PDF...';
+
+            try {
+                if (!window.jspdf) {
+                    await new Promise(function(resolve, reject) {
+                        var script = document.createElement('script');
+                        script.src = 'https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js';
+                        script.onload = resolve;
+                        script.onerror = function() { reject(new Error('Erro ao carregar biblioteca')); };
+                        document.head.appendChild(script);
+                    });
+                }
+
+                var r = lastResult;
+                var pdf = new window.jspdf.jsPDF({ unit: 'mm', format: 'a4', orientation: 'portrait' });
+                var pageWidth = pdf.internal.pageSize.getWidth();
+                var pageHeight = pdf.internal.pageSize.getHeight();
+                var margin = 20;
+                var contentWidth = pageWidth - margin * 2;
+                var y = margin;
+
+                function checkPage(needed) {
+                    if (y + needed > pageHeight - margin) {
+                        pdf.addPage();
+                        y = margin;
+                    }
+                }
+
+                function writeText(text, fontSize, opts) {
+                    opts = opts || {};
+                    pdf.setFontSize(fontSize);
+                    var style = opts.bold ? 'bold' : 'normal';
+                    pdf.setFont('times', style);
+                    var c = opts.color || [0, 0, 0];
+                    if (typeof c === 'number') c = [c, c, c];
+                    pdf.setTextColor(c[0], c[1], c[2]);
+                    var maxW = opts.maxWidth || contentWidth;
+                    var lines = pdf.splitTextToSize(text.trim(), maxW);
+                    var lineHeight = fontSize * 0.5;
+                    checkPage(lines.length * lineHeight);
+                    var align = opts.align || 'left';
+                    var xPos = opts.x || (align === 'center' ? pageWidth / 2 : margin);
+                    pdf.text(lines, xPos, y, { align: align, maxWidth: maxW });
+                    y += lines.length * lineHeight;
+                }
+
+                // Title
+                y += 5;
+                writeText('SIMULAÇÃO DE IRS — PAIS SEPARADOS 2025', 18, { bold: true, align: 'center' });
+                y += 3;
+                writeText('Gerado em ' + new Date().toLocaleDateString('pt-PT'), 10, { color: [150, 150, 150], align: 'center' });
+                y += 10;
+
+                pdf.setDrawColor(200);
+                pdf.line(margin, y, pageWidth - margin, y);
+                y += 8;
+
+                // Children
+                writeText('FILHOS E REGIME DE GUARDA', 13, { bold: true });
+                y += 4;
+                for (var ci = 0; ci < r.children.length; ci++) {
+                    var ch = r.children[ci];
+                    var childText = (ch.nome || 'Filho ' + (ci + 1));
+                    if (ch.idade) childText += ' (' + ch.idade + ' anos)';
+                    writeText('- ' + childText, 11);
+                    y += 1;
+                }
+                y += 2;
+                var regimeLabel = r.regime === 'alternada' ? 'Guarda Alternada' : (r.regime === 'p1' ? 'Residência com ' + r.p1Name : 'Residência com ' + r.p2Name);
+                writeText('Regime: ' + regimeLabel, 11);
+                if (r.pensaoMensal > 0) {
+                    y += 2;
+                    writeText('Pensão de alimentos: ' + formatCurrency(r.pensaoMensal) + '/mês', 11);
+                }
+                y += 8;
+
+                // P1 breakdown
+                function writePdfBreakdown(name, result, color) {
+                    writeText(name.toUpperCase(), 13, { bold: true, color: color });
+                    y += 4;
+                    writeText('Rendimento bruto anual: ' + formatCurrency(result.rendimentoBrutoAnual), 11);
+                    y += 2;
+                    writeText('Segurança Social: ' + formatCurrency(result.ssContributions), 11);
+                    y += 2;
+                    writeText('Dedução específica: ' + formatCurrency(result.deducaoEspecifica), 11);
+                    y += 2;
+                    writeText('Rendimento coletável: ' + formatCurrency(result.rendimentoColetavel), 11, { bold: true });
+                    y += 2;
+                    writeText('Escalão: ' + result.escalao + '.º (' + (BRACKETS[result.escalao - 1].rate * 100).toFixed(1) + '%)', 11);
+                    y += 2;
+                    writeText('Coleta: ' + formatCurrency(result.coleta), 11);
+                    y += 2;
+                    writeText('Deduções à coleta: ' + formatCurrency(result.totalDeducoes), 11);
+                    y += 3;
+                    writeText('IRS a pagar: ' + formatCurrency(result.coletaLiquida), 12, { bold: true });
+                    y += 2;
+                    writeText('Taxa efetiva: ' + result.taxaEfetiva.toFixed(1) + '%', 11);
+                    y += 2;
+                    writeText('Rendimento líquido anual: ' + formatCurrency(result.rendimentoLiquido), 11, { bold: true });
+                    y += 2;
+                    writeText('Salário líquido mensal: ' + formatCurrency(result.salarioLiquidoMensal), 11);
+                    y += 8;
+                }
+
+                writePdfBreakdown(r.p1Name, r.p1, [5, 150, 105]);
+                writePdfBreakdown(r.p2Name, r.p2, [249, 115, 22]);
+
+                // Optimization
+                if (r.regime !== 'alternada' && r.pensaoMensal > 0) {
+                    checkPage(30);
+                    var payerName = r.regime === 'p1' ? r.p2Name : r.p1Name;
+                    var payerWithPensao = r.regime === 'p1' ? r.p2WithPensao : r.p1WithPensao;
+                    var payerWithChildren = r.regime === 'p1' ? r.p2WithChildren : r.p1WithChildren;
+                    var bestOpt = r.regime === 'p1' ? r.p2BestOption : r.p1BestOption;
+
+                    if (payerWithChildren) {
+                        writeText('OTIMIZAÇÃO — PENSÃO VS. DESPESAS', 13, { bold: true, color: [30, 58, 138] });
+                        y += 4;
+                        writeText('Opção A (deduzir pensão): IRS = ' + formatCurrency(payerWithPensao.coletaLiquida), 11);
+                        y += 2;
+                        writeText('Opção B (deduzir filhos): IRS = ' + formatCurrency(payerWithChildren.coletaLiquida), 11);
+                        y += 3;
+                        var diff = Math.abs(payerWithPensao.coletaLiquida - payerWithChildren.coletaLiquida);
+                        writeText('Recomendação: ' + (bestOpt === 'pensao' ? 'deduzir pensão' : 'deduzir despesas dos filhos') + ' (poupança de ' + formatCurrency(diff) + '/ano)', 11, { bold: true });
+                        y += 8;
+                    }
+                }
+
+                // Disclaimer
+                y += 5;
+                checkPage(30);
+                pdf.setDrawColor(200);
+                pdf.line(margin, y, pageWidth - margin, y);
+                y += 6;
+                writeText('AVISO LEGAL', 10, { bold: true, color: [120, 120, 120] });
+                y += 3;
+                writeText('Este simulador é uma ferramenta meramente indicativa e não substitui aconselhamento fiscal profissional. Os valores são estimativas simplificadas baseadas nos escalões de IRS 2025. Não são considerados: taxa adicional de solidariedade, rendimentos de outras categorias, teto global de deduções ou situações fiscais especiais. Consulte um contabilista para valores exatos.', 9, { color: [120, 120, 120] });
+
+                // Footer
+                y += 10;
+                checkPage(10);
+                pdf.setDrawColor(200);
+                pdf.line(margin, y, pageWidth - margin, y);
+                y += 5;
+                writeText('Documento gerado por Elios (elios.pt) em ' + new Date().toLocaleDateString('pt-PT'), 9, { color: [150, 150, 150], align: 'center' });
+
+                pdf.save('Simulacao_IRS_Pais_Separados_2025.pdf');
+            } catch(e) {
+                console.error('PDF generation error:', e);
+                alert('Erro ao gerar o PDF. Por favor tente novamente.');
+            } finally {
+                btn.disabled = false;
+                btn.innerHTML = originalHtml;
+            }
+        }
+
+        // ============================================
+        // Auto-save on input
+        // ============================================
+
+        function attachAutoSave() {
+            var inputs = document.querySelectorAll('#step-1 .field-input, #step-2 .field-input, #step-3 .field-input');
+            for (var i = 0; i < inputs.length; i++) {
+                inputs[i].addEventListener('input', saveState);
+                inputs[i].addEventListener('change', saveState);
+            }
+        }
+
+        // ============================================
+        // Restore State
+        // ============================================
+
+        function restoreState() {
+            var saved = loadState();
+            if (!saved) {
+                children = [{ nome: '', idade: '' }];
+                renderChildren();
+                return;
+            }
+
+            var age = Date.now() - (saved.timestamp || 0);
+            if (age > 7 * 24 * 60 * 60 * 1000) {
+                clearState();
+                children = [{ nome: '', idade: '' }];
+                renderChildren();
+                return;
+            }
+
+            sv('p1_nome', saved.p1_nome);
+            sv('p1_salario', saved.p1_salario);
+            if (saved.p1_monoparental) document.getElementById('p1_monoparental').checked = true;
+            sv('p2_nome', saved.p2_nome);
+            sv('p2_salario', saved.p2_salario);
+            if (saved.p2_monoparental) document.getElementById('p2_monoparental').checked = true;
+            sv('regime_guarda', saved.regime_guarda);
+            sv('pensao_mensal', saved.pensao_mensal);
+            sv('p1_desp_saude', saved.p1_desp_saude);
+            sv('p1_desp_educacao', saved.p1_desp_educacao);
+            sv('p1_desp_habitacao', saved.p1_desp_habitacao);
+            sv('p1_desp_gerais', saved.p1_desp_gerais);
+            sv('p2_desp_saude', saved.p2_desp_saude);
+            sv('p2_desp_educacao', saved.p2_desp_educacao);
+            sv('p2_desp_habitacao', saved.p2_desp_habitacao);
+            sv('p2_desp_gerais', saved.p2_desp_gerais);
+
+            children = saved.children || [{ nome: '', idade: '' }];
+            renderChildren();
+            onRegimeChangeAction();
+
+            // Update monoparental info text
+            updateMonoparentalInfo();
+
+            if (saved.currentStep && saved.currentStep > 1) {
+                var resumeStep = Math.min(saved.currentStep, 3);
+                if (confirm('Tem uma simulação em progresso. Deseja continuar de onde parou?')) {
+                    showStep(resumeStep);
+                }
+            }
+        }
+
+        function updateMonoparentalInfo() {
+            var p1Mono = document.getElementById('p1_monoparental').checked;
+            var p2Mono = document.getElementById('p2_monoparental').checked;
+            document.getElementById('p1-gerais-info').textContent = p1Mono ? 'Dedução: 45%, máx. 335€ (monoparental)' : 'Dedução: 35%, máx. 250€';
+            document.getElementById('p2-gerais-info').textContent = p2Mono ? 'Dedução: 45%, máx. 335€ (monoparental)' : 'Dedução: 35%, máx. 250€';
+        }
+
+        // ============================================
+        // Expose to global scope
+        // ============================================
+
+        window.nextStep = nextStepAction;
+        window.prevStep = prevStepAction;
+        window.addChild = addChildAction;
+        window.removeChild = removeChild;
+        window.updateChild = updateChild;
+        window.onRegimeChange = onRegimeChangeAction;
+        window.calculate = calculateAction;
+        window.recalculate = recalculateAction;
+        window.newSimulation = newSimulationAction;
+        window.downloadPDF = downloadPDFAction;
+
+        // ============================================
+        // Initialize
+        // ============================================
+
+        restoreState();
+        attachAutoSave();
+
+        // Listen to monoparental toggle
+        document.getElementById('p1_monoparental').addEventListener('change', updateMonoparentalInfo);
+        document.getElementById('p2_monoparental').addEventListener('change', updateMonoparentalInfo);
+
+        // Scroll reveal
+        var observer = new IntersectionObserver(function(entries) {
+            entries.forEach(function(entry) { if (entry.isIntersecting) entry.target.classList.add('visible'); });
+        }, { threshold: 0.1 });
+        document.querySelectorAll('.scroll-reveal').forEach(function(el) { observer.observe(el); });
+
+        // Cookie / localStorage banner
+        ;(function() {
+            if (localStorage.getItem('elios_cookie_ok')) return;
+            var banner = document.createElement('div');
+            banner.id = 'cookie-banner';
+            banner.style.cssText = 'position:fixed;bottom:0;left:0;right:0;z-index:9999;padding:0 1rem 1rem;pointer-events:none;';
+            banner.innerHTML = '<div style="max-width:540px;margin:0 auto;pointer-events:auto;background:white;border:1px solid #e2e8f0;border-radius:1rem;padding:1.25rem 1.5rem;box-shadow:0 -4px 24px rgba(0,0,0,.08);display:flex;align-items:flex-start;gap:0.875rem;" class="dark:!bg-slate-800 dark:!border-slate-700">'
+                + '<div style="min-width:36px;width:36px;height:36px;border-radius:50%;background:#ECFDF5;display:flex;align-items:center;justify-content:center;margin-top:2px;" class="dark:!bg-emerald-900/40">'
+                + '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#059669" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg>'
+                + '</div>'
+                + '<div style="flex:1;min-width:0;">'
+                + '<p style="margin:0 0 4px;font-weight:700;font-size:13px;color:#0f172a;" class="dark:!text-white">Armazenamento local</p>'
+                + '<p style="margin:0;font-size:12px;line-height:1.5;color:#64748b;" class="dark:!text-slate-400">Este site utiliza apenas o armazenamento local do seu navegador (localStorage) para guardar o progresso da sua simulação. <strong style="color:#334155;" class="dark:!text-slate-300">Não usamos cookies de rastreamento nem partilhamos dados com terceiros.</strong></p>'
+                + '</div>'
+                + '<button onclick="localStorage.setItem(\'elios_cookie_ok\',\'1\');document.getElementById(\'cookie-banner\').remove()" style="min-width:72px;padding:8px 14px;border:none;border-radius:0.5rem;background:#059669;color:white;font-weight:700;font-size:12px;cursor:pointer;white-space:nowrap;margin-top:2px;" onmouseover="this.style.background=\'#047857\'" onmouseout="this.style.background=\'#059669\'">Entendido</button>'
+                + '</div>';
+            document.body.appendChild(banner);
+        })();
+    })();
+    </script>
+</body>
+</html>
