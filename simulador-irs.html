@@ -28,25 +28,14 @@
     <meta name="twitter:title" content="Simulador IRS para Pais Separados 2025 | Elios">
     <meta name="twitter:description" content="Calcule o IRS de cada progenitor gratuitamente. Simule o impacto da guarda partilhada, pensão de alimentos e deduções no IRS.">
     <meta name="twitter:image" content="https://elios.pt/og-image.png">
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script>
-        tailwind.config = {
-            darkMode: 'media',
-            theme: {
-                extend: {
-                    colors: {
-                        'elios-blue': '#3B82F6',
-                        'elios-orange': '#F97316',
-                        'elios-dark': '#0F172A',
-                    }
-                }
-            }
-        }
-    </script>
+    <link rel="stylesheet" href="/css/tailwind.css?v=1">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/icon?family=Material+Icons+Outlined" rel="stylesheet">
+    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+    <noscript><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet"></noscript>
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons+Outlined" rel="stylesheet" media="print" onload="this.media='all'">
+    <noscript><link href="https://fonts.googleapis.com/icon?family=Material+Icons+Outlined" rel="stylesheet"></noscript>
     <script type="application/ld+json">
     {
         "@context": "https://schema.org",
@@ -1001,6 +990,9 @@
 
         function calculateAction() {
             if (!validateStep(2)) return;
+
+            // Anonymous conversion event
+            if (typeof gtag === 'function') gtag('event', 'simulador_used', { 'event_category': 'irs' });
 
             var p1Salario = parseFloat(gv('p1_salario')) || 0;
             var p2Salario = parseFloat(gv('p2_salario')) || 0;

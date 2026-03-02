@@ -28,24 +28,12 @@
     <meta name="twitter:title" content="Blog - Elios | Recursos sobre Co-parentalidade">
     <meta name="twitter:description" content="Artigos e recursos sobre co-parentalidade, guarda partilhada, direitos legais e bem-estar familiar.">
     <meta name="twitter:image" content="https://elios.pt/og-image.png">
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script>
-        tailwind.config = {
-            darkMode: 'media',
-            theme: {
-                extend: {
-                    colors: {
-                        'elios-blue': '#3B82F6',
-                        'elios-orange': '#F97316',
-                        'elios-dark': '#0F172A',
-                    }
-                }
-            }
-        }
-    </script>
+    <link rel="stylesheet" href="/css/tailwind.css?v=1">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+    <noscript><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet"></noscript>
     <style>
         body { font-family: 'Plus Jakarta Sans', sans-serif; scroll-behavior: smooth; }
         .gradient-text { background: linear-gradient(90deg, #3B82F6, #F97316); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
@@ -177,6 +165,21 @@
                             <p class="text-xs text-slate-400">${dateStr} &middot; ${post.readTime} min</p>
                             <span class="text-blue-600 dark:text-blue-400 font-bold text-sm">Ler mais &rarr;</span>
                         </div>
+                        <!-- Audio row (hidden until MP3 detected) -->
+                        <div class="card-audio hidden mt-4 pt-4 border-t border-slate-100 dark:border-slate-700" data-slug="${post.slug}">
+                            <div class="flex items-center gap-2.5">
+                                <button class="card-play-btn w-8 h-8 bg-blue-600 hover:bg-blue-700 rounded-full flex items-center justify-center flex-shrink-0 transition-colors" onclick="event.preventDefault();event.stopPropagation();playFromCard(this.closest('.card-audio'))" title="Ouvir artigo">
+                                    <svg class="play-icon w-3.5 h-3.5 text-white ml-0.5" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+                                    <svg class="pause-icon w-3.5 h-3.5 text-white hidden" fill="currentColor" viewBox="0 0 24 24"><path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/></svg>
+                                    <svg class="loading-icon w-3.5 h-3.5 text-white hidden animate-spin" fill="none" viewBox="0 0 24 24"><circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"/><path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4z"/></svg>
+                                </button>
+                                <span class="card-audio-label text-xs font-medium text-slate-500 dark:text-slate-400">Ouvir</span>
+                                <span class="card-audio-time text-xs text-slate-400 ml-auto"></span>
+                            </div>
+                            <div class="card-timeline mt-2 w-full h-1 bg-slate-200 dark:bg-slate-700 rounded-full overflow-hidden cursor-pointer" onclick="event.preventDefault();event.stopPropagation();seekCard(event)">
+                                <div class="card-progress h-full bg-blue-600 rounded-full transition-[width] duration-150" style="width:0%"></div>
+                            </div>
+                        </div>
                     </div>
                 </a>
             </article>`;
@@ -198,12 +201,150 @@
             });
         }
 
+        // Check which posts have audio and show play rows
+        document.querySelectorAll('.card-audio').forEach(function(row) {
+            var slug = row.dataset.slug;
+            fetch('/assets/blog/audio/' + slug + '.mp3', { method: 'HEAD' }).then(function(r) {
+                if (r.ok) row.classList.remove('hidden');
+            }).catch(function() {});
+        });
+
         // Scroll reveal
         const observer = new IntersectionObserver((entries) => {
             entries.forEach(entry => { if (entry.isIntersecting) entry.target.classList.add('visible'); });
         }, { threshold: 0.1 });
         document.querySelectorAll('.scroll-reveal').forEach(el => observer.observe(el));
     })();
+
+    // Card audio player (lazy — só faz download ao clicar)
+    var cardAudio = null;
+    var cardAudioRow = null;
+
+    function fmtTime(s) {
+        var m = Math.floor(s / 60);
+        var sec = Math.floor(s % 60);
+        return m + ':' + (sec < 10 ? '0' : '') + sec;
+    }
+
+    function playFromCard(row) {
+        var slug = row.dataset.slug;
+
+        // If clicking a different card, stop the current one
+        if (cardAudio && cardAudioRow !== row) {
+            cardAudio.pause();
+            cardAudio = null;
+            resetAllCards();
+        }
+
+        if (!cardAudio) {
+            cardAudioRow = row;
+            row.querySelector('.play-icon').classList.add('hidden');
+            row.querySelector('.loading-icon').classList.remove('hidden');
+            row.querySelector('.card-audio-label').textContent = 'A carregar...';
+
+            cardAudio = new Audio('/assets/blog/audio/' + slug + '.mp3');
+            if (typeof gtag === 'function') gtag('event', 'blog_audio_play', { 'event_label': slug });
+
+            cardAudio.addEventListener('canplay', function() {
+                row.querySelector('.loading-icon').classList.add('hidden');
+                row.querySelector('.pause-icon').classList.remove('hidden');
+                row.querySelector('.card-audio-label').textContent = 'A ouvir...';
+                row.querySelector('.card-audio-time').textContent = '0:00 / ' + fmtTime(cardAudio.duration);
+                cardAudio.play();
+            }, { once: true });
+
+            cardAudio.addEventListener('timeupdate', function() {
+                if (!cardAudio.duration) return;
+                var pct = (cardAudio.currentTime / cardAudio.duration) * 100;
+                row.querySelector('.card-progress').style.width = pct + '%';
+                row.querySelector('.card-audio-time').textContent = fmtTime(cardAudio.currentTime) + ' / ' + fmtTime(cardAudio.duration);
+            });
+
+            cardAudio.addEventListener('ended', function() {
+                resetAllCards();
+                row.querySelector('.card-progress').style.width = '100%';
+                row.querySelector('.card-audio-label').textContent = 'Ouvir novamente';
+                cardAudio = null;
+                cardAudioRow = null;
+            });
+
+            cardAudio.addEventListener('error', function() {
+                row.querySelector('.loading-icon').classList.add('hidden');
+                row.querySelector('.play-icon').classList.remove('hidden');
+                row.querySelector('.card-audio-label').textContent = 'Erro';
+                cardAudio = null;
+                cardAudioRow = null;
+            });
+            return;
+        }
+
+        // Toggle play/pause
+        if (cardAudio.paused) {
+            cardAudio.play();
+            row.querySelector('.play-icon').classList.add('hidden');
+            row.querySelector('.pause-icon').classList.remove('hidden');
+            row.querySelector('.card-audio-label').textContent = 'A ouvir...';
+        } else {
+            cardAudio.pause();
+            row.querySelector('.pause-icon').classList.add('hidden');
+            row.querySelector('.play-icon').classList.remove('hidden');
+            row.querySelector('.card-audio-label').textContent = 'Pausa';
+        }
+    }
+
+    var cardDragging = false;
+    var cardDragBar = null;
+
+    function seekCard(e) {
+        if (!cardAudio || !cardAudio.duration) return;
+        var bar = cardDragBar || e.currentTarget;
+        var rect = bar.getBoundingClientRect();
+        var clientX = e.touches ? e.touches[0].clientX : e.clientX;
+        var pct = Math.max(0, Math.min(1, (clientX - rect.left) / rect.width));
+        cardAudio.currentTime = pct * cardAudio.duration;
+    }
+
+    // Drag support for card timelines (delegated)
+    document.addEventListener('mousedown', function(e) {
+        var bar = e.target.closest('.card-timeline');
+        if (!bar || !cardAudio || !cardAudio.duration) return;
+        cardDragging = true;
+        cardDragBar = bar;
+        seekCard(e);
+        e.preventDefault();
+    });
+    document.addEventListener('mousemove', function(e) {
+        if (!cardDragging) return;
+        seekCard(e);
+        e.preventDefault();
+    });
+    document.addEventListener('mouseup', function() { cardDragging = false; cardDragBar = null; });
+
+    document.addEventListener('touchstart', function(e) {
+        var bar = e.target.closest('.card-timeline');
+        if (!bar || !cardAudio || !cardAudio.duration) return;
+        cardDragging = true;
+        cardDragBar = bar;
+        seekCard(e);
+        e.preventDefault();
+    }, { passive: false });
+    document.addEventListener('touchmove', function(e) {
+        if (!cardDragging) return;
+        seekCard(e);
+        e.preventDefault();
+    }, { passive: false });
+    document.addEventListener('touchend', function() { cardDragging = false; cardDragBar = null; });
+
+    function resetAllCards() {
+        document.querySelectorAll('.card-audio').forEach(function(r) {
+            r.querySelector('.play-icon').classList.remove('hidden');
+            r.querySelector('.pause-icon').classList.add('hidden');
+            r.querySelector('.loading-icon').classList.add('hidden');
+            r.querySelector('.card-audio-label').textContent = 'Ouvir';
+            r.querySelector('.card-audio-time').textContent = '';
+            r.querySelector('.card-progress').style.width = '0%';
+        });
+    }
     </script>
 </body>
 </html>

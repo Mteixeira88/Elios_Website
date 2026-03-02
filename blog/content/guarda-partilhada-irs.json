@@ -27,9 +27,9 @@
       "**Não validar o e-Fatura dos dependentes:** Muitos pais esquecem-se de entrar no Portal das Finanças com as senhas dos filhos para validar as faturas pendentes.",
       "**Divergência de dados:** Se um pai declarar \"residência alternada\" e o outro declarar \"residência fixa\", o sistema irá disparar um alerta de divergência e ambos serão chamados a apresentar o acordo judicial."
     ]},
-    { "type": "heading", "content": "5. Como a Elios App Facilita o Seu IRS" },
+    { "type": "heading", "content": "5. Como uma Plataforma de Co-parentalidade Facilita o Seu IRS" },
     { "type": "text", "content": "A gestão de faturas entre duas casas pode ser caótica. Recibos que se perdem, faturas que não foram pedidas com NIF ou discussões sobre quem pagou o quê." },
-    { "type": "text", "content": "Com o módulo de **Finanças da Elios**, este problema desaparece:" },
+    { "type": "text", "content": "Com o módulo de **finanças de uma plataforma de co-parentalidade**, este problema desaparece:" },
     { "type": "list", "items": [
       "**Upload Imediato:** Assim que faz uma compra para o seu filho, tira uma foto à fatura e faz o upload.",
       "**Arquivo Digital:** No final do ano, tem um repositório completo e organizado com todos os comprovativos.",
@@ -38,6 +38,6 @@
     { "type": "heading", "content": "Conclusão" },
     { "type": "text", "content": "Declarar o IRS em regime de guarda partilhada não tem de ser um \"quebra-cabeças\". A chave está na comunicação e na organização. Ao manter um registo digital e selado de todas as despesas extraordinárias, protege-se a si e garante que o seu filho beneficia de todos os direitos fiscais previstos na lei." },
     { "type": "text", "content": "*Este artigo tem fins meramente informativos e não substitui a consulta de um contabilista certificado ou da Autoridade Tributária e Aduaneira.*" },
-    { "type": "text", "content": "Quer organizar as contas dos seus filhos sem stress? **[Experimente a Elios aqui](https://app.elios.pt)**." }
+    { "type": "text", "content": "Quer organizar as contas dos seus filhos sem stress? Experimente uma **plataforma de co-parentalidade** com gestão de despesas integrada." }
   ]
 }

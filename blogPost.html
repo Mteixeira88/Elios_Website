@@ -29,24 +29,12 @@
     <meta name="twitter:title" content="Blog - Elios">
     <meta name="twitter:description" content="">
     <meta name="twitter:image" content="https://elios.pt/og-image.png">
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script>
-        tailwind.config = {
-            darkMode: 'media',
-            theme: {
-                extend: {
-                    colors: {
-                        'elios-blue': '#3B82F6',
-                        'elios-orange': '#F97316',
-                        'elios-dark': '#0F172A',
-                    }
-                }
-            }
-        }
-    </script>
+    <link rel="stylesheet" href="/css/tailwind.css?v=1">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+    <noscript><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet"></noscript>
     <style>
         body { font-family: 'Plus Jakarta Sans', sans-serif; scroll-behavior: smooth; }
         .gradient-text { background: linear-gradient(90deg, #3B82F6, #F97316); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
@@ -115,8 +103,26 @@
         <div class="max-w-[680px] mx-auto">
             <span id="category-badge" class="inline-block px-3 py-1 text-xs font-bold rounded-full mb-4"></span>
             <h1 id="article-title" class="text-3xl md:text-5xl font-extrabold text-slate-900 dark:text-white leading-tight tracking-tight mb-8"></h1>
-            <div id="article-meta" class="flex items-center gap-4 text-sm text-slate-400 mb-12"></div>
-            <div id="article-image" class="rounded-2xl overflow-hidden mb-16 h-64 md:h-96 relative"></div>
+            <div id="article-meta" class="flex items-center gap-4 text-sm text-slate-400 mb-6"></div>
+            <div id="article-image" class="rounded-2xl overflow-hidden h-64 md:h-96 relative"></div>
+            <!-- Audio Player (lazy — só carrega ao clicar) -->
+            <div id="audio-player" style="display:none;" class="mb-16">
+                <!-- Timeline (100% width) -->
+                <div id="audio-timeline" class="relative w-full h-1.5 bg-slate-200 dark:bg-slate-700 cursor-pointer group" onclick="seekAudio(event)">
+                    <div id="audio-progress" class="h-full bg-blue-600 rounded-r-full transition-[width] duration-150" style="width:0%"></div>
+                    <div id="audio-thumb" class="absolute top-1/2 -translate-y-1/2 w-3.5 h-3.5 bg-blue-600 rounded-full shadow-md opacity-0 group-hover:opacity-100 transition-opacity pointer-events-none" style="left:0%"></div>
+                </div>
+                <!-- Controls row -->
+                <div class="flex items-center gap-3 mt-3">
+                    <button id="audio-btn" onclick="toggleAudio()" class="w-9 h-9 bg-blue-600 hover:bg-blue-700 rounded-full flex items-center justify-center flex-shrink-0 transition-colors">
+                        <svg id="audio-icon-play" class="w-4 h-4 text-white ml-0.5" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+                        <svg id="audio-icon-pause" class="w-4 h-4 text-white hidden" fill="currentColor" viewBox="0 0 24 24"><path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/></svg>
+                        <svg id="audio-icon-loading" class="w-4 h-4 text-white hidden animate-spin" fill="none" viewBox="0 0 24 24"><circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"/><path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4z"/></svg>
+                    </button>
+                    <span id="audio-label" class="text-sm font-medium text-slate-600 dark:text-slate-300">Ouvir artigo</span>
+                    <span id="audio-time" class="text-xs text-slate-400 ml-auto"></span>
+                </div>
+            </div>
             <div id="minutas-callout" style="display:none;"></div>
             <div id="article-content" class="article-content"></div>
         </div>
@@ -392,12 +398,127 @@
             }
         }
 
+        // Audio player — check if MP3 exists
+        const audioUrl = '/assets/blog/audio/' + slug + '.mp3';
+        fetch(audioUrl, { method: 'HEAD' }).then(r => {
+            if (r.ok) document.getElementById('audio-player').style.display = '';
+        }).catch(() => {});
+
         // Scroll reveal observer
         const observer = new IntersectionObserver((entries) => {
             entries.forEach(entry => { if (entry.isIntersecting) entry.target.classList.add('visible'); });
         }, { threshold: 0.1 });
         document.querySelectorAll('.scroll-reveal').forEach(el => observer.observe(el));
     })();
+
+    // Audio player logic (lazy load)
+    var blogAudio = null;
+    var audioPlaying = false;
+
+    function fmtTime(s) {
+        var m = Math.floor(s / 60);
+        var sec = Math.floor(s % 60);
+        return m + ':' + (sec < 10 ? '0' : '') + sec;
+    }
+
+    function updateProgress() {
+        if (!blogAudio || !blogAudio.duration) return;
+        var pct = (blogAudio.currentTime / blogAudio.duration) * 100;
+        document.getElementById('audio-progress').style.width = pct + '%';
+        document.getElementById('audio-thumb').style.left = pct + '%';
+        document.getElementById('audio-time').textContent = fmtTime(blogAudio.currentTime) + ' / ' + fmtTime(blogAudio.duration);
+    }
+
+    function seekAudio(e) {
+        if (!blogAudio || !blogAudio.duration) return;
+        var bar = document.getElementById('audio-timeline');
+        var rect = bar.getBoundingClientRect();
+        var clientX = e.touches ? e.touches[0].clientX : e.clientX;
+        var pct = Math.max(0, Math.min(1, (clientX - rect.left) / rect.width));
+        blogAudio.currentTime = pct * blogAudio.duration;
+        updateProgress();
+    }
+
+    // Drag support for post timeline
+    (function() {
+        var timeline = document.getElementById('audio-timeline');
+        var dragging = false;
+
+        function onDown(e) {
+            if (!blogAudio || !blogAudio.duration) return;
+            dragging = true;
+            seekAudio(e);
+            e.preventDefault();
+        }
+        function onMove(e) {
+            if (!dragging) return;
+            seekAudio(e);
+            e.preventDefault();
+        }
+        function onUp() { dragging = false; }
+
+        timeline.addEventListener('mousedown', onDown);
+        document.addEventListener('mousemove', onMove);
+        document.addEventListener('mouseup', onUp);
+        timeline.addEventListener('touchstart', onDown, { passive: false });
+        document.addEventListener('touchmove', onMove, { passive: false });
+        document.addEventListener('touchend', onUp);
+    })();
+
+    function toggleAudio() {
+        if (!blogAudio) {
+            var slug = window.location.pathname.replace(/\/$/, '').split('/').pop();
+            var url = '/assets/blog/audio/' + slug + '.mp3';
+            blogAudio = new Audio(url);
+
+            document.getElementById('audio-icon-play').classList.add('hidden');
+            document.getElementById('audio-icon-loading').classList.remove('hidden');
+            document.getElementById('audio-label').textContent = 'A carregar...';
+
+            if (typeof gtag === 'function') gtag('event', 'blog_audio_play', { 'event_label': slug });
+
+            blogAudio.addEventListener('canplay', function() {
+                document.getElementById('audio-icon-loading').classList.add('hidden');
+                document.getElementById('audio-icon-pause').classList.remove('hidden');
+                document.getElementById('audio-label').textContent = 'A ouvir...';
+                document.getElementById('audio-time').textContent = '0:00 / ' + fmtTime(blogAudio.duration);
+                blogAudio.play();
+                audioPlaying = true;
+            }, { once: true });
+
+            blogAudio.addEventListener('timeupdate', updateProgress);
+
+            blogAudio.addEventListener('ended', function() {
+                audioPlaying = false;
+                document.getElementById('audio-icon-pause').classList.add('hidden');
+                document.getElementById('audio-icon-play').classList.remove('hidden');
+                document.getElementById('audio-label').textContent = 'Ouvir novamente';
+                document.getElementById('audio-progress').style.width = '100%';
+                document.getElementById('audio-thumb').style.left = '100%';
+            });
+
+            blogAudio.addEventListener('error', function() {
+                document.getElementById('audio-icon-loading').classList.add('hidden');
+                document.getElementById('audio-icon-play').classList.remove('hidden');
+                document.getElementById('audio-label').textContent = 'Erro ao carregar';
+            });
+            return;
+        }
+
+        if (audioPlaying) {
+            blogAudio.pause();
+            audioPlaying = false;
+            document.getElementById('audio-icon-pause').classList.add('hidden');
+            document.getElementById('audio-icon-play').classList.remove('hidden');
+            document.getElementById('audio-label').textContent = 'Continuar';
+        } else {
+            blogAudio.play();
+            audioPlaying = true;
+            document.getElementById('audio-icon-play').classList.add('hidden');
+            document.getElementById('audio-icon-pause').classList.remove('hidden');
+            document.getElementById('audio-label').textContent = 'A ouvir...';
+        }
+    }
     </script>
 </body>
 </html>

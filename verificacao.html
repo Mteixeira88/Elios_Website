@@ -27,13 +27,12 @@
     <meta name="twitter:title" content="Verificar Documento - Elios">
     <meta name="twitter:description" content="Verifique a autenticidade de documentos gerados pela Elios. Insira o código de verificação para confirmar a validade do documento.">
     <meta name="twitter:image" content="https://elios.pt/og-image.png">
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script>
-        tailwind.config = { darkMode: 'media' }
-    </script>
+    <link rel="stylesheet" href="/css/tailwind.css?v=1">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+    <noscript><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet"></noscript>
     <style>
         body { font-family: 'Plus Jakarta Sans', sans-serif; }
         .scroll-reveal { opacity: 0; transform: translateY(30px); transition: all 1s ease-out; }

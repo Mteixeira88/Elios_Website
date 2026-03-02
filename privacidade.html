@@ -27,11 +27,12 @@
     <meta name="twitter:title" content="Política de Privacidade - Elios">
     <meta name="twitter:description" content="Política de privacidade da Elios. Como recolhemos, usamos e protegemos os seus dados pessoais em conformidade com o RGPD.">
     <meta name="twitter:image" content="https://elios.pt/og-image.png">
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script>
-        tailwind.config = { darkMode: 'media' }
-    </script>
-    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/css/tailwind.css?v=1">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+    <noscript><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet"></noscript>
     <style>body { font-family: 'Plus Jakarta Sans', sans-serif; }</style>
     <script type="application/ld+json">
     {
@@ -56,13 +57,13 @@
     <main class="pt-32 pb-24 px-6">
         <div class="max-w-3xl mx-auto">
             <h1 class="text-4xl md:text-5xl font-extrabold text-slate-900 mb-4 tracking-tight">Política de Privacidade</h1>
-            <p class="text-slate-500 mb-12">Última atualização: Janeiro de 2026</p>
+            <p class="text-slate-500 mb-12">Última atualização: Março de 2026</p>
 
             <div class="prose prose-lg prose-slate max-w-none">
                 <section class="mb-12">
                     <h2 class="text-2xl font-bold text-slate-900 mb-4">1. Introdução</h2>
                     <p class="text-slate-600 leading-relaxed mb-4">
-                        A Elios ("nós", "nosso" ou "Elios") está comprometida em proteger a privacidade dos seus utilizadores. Esta Política de Privacidade explica como recolhemos, utilizamos, armazenamos e protegemos as suas informações pessoais quando utiliza a nossa aplicação móvel e serviços associados.
+                        A Elios ("nós", "nosso" ou "Elios") está comprometida em proteger a privacidade dos seus utilizadores. Esta Política de Privacidade explica como recolhemos, utilizamos, armazenamos e protegemos as suas informações pessoais quando utiliza o nosso site e serviços.
                     </p>
                     <p class="text-slate-600 leading-relaxed">
                         Ao utilizar a Elios, concorda com as práticas descritas nesta política. Recomendamos a leitura atenta deste documento.
@@ -75,7 +76,6 @@
                     <ul class="list-disc list-inside text-slate-600 mb-4 space-y-2">
                         <li>Nome completo</li>
                         <li>Endereço de email</li>
-                        <li>Palavra-passe (armazenada de forma encriptada com bcrypt)</li>
                         <li>Número de telefone (opcional)</li>
                     </ul>
 
@@ -96,7 +96,7 @@
                     <ul class="list-disc list-inside text-slate-600 space-y-2">
                         <li>Endereço IP</li>
                         <li>Tipo de dispositivo e sistema operativo</li>
-                        <li>Versão da aplicação</li>
+                        <li>Versão do navegador</li>
                         <li>Logs de erro para diagnóstico técnico</li>
                     </ul>
                 </section>
@@ -107,7 +107,7 @@
                     <ul class="list-disc list-inside text-slate-600 space-y-2">
                         <li>Fornecer e melhorar os serviços da Elios</li>
                         <li>Processar transações e subscrições</li>
-                        <li>Enviar notificações relacionadas com a aplicação</li>
+                        <li>Enviar notificações por email relacionadas com o serviço</li>
                         <li>Garantir a segurança e prevenir fraudes</li>
                         <li>Cumprir obrigações legais</li>
                         <li>Fornecer suporte ao cliente</li>
@@ -167,8 +167,8 @@
                     <h2 class="text-2xl font-bold text-slate-900 mb-4">6. Partilha de Dados</h2>
                     <p class="text-slate-600 leading-relaxed mb-4">Não vendemos os seus dados. Podemos partilhar informações apenas nas seguintes circunstâncias:</p>
                     <ul class="list-disc list-inside text-slate-600 space-y-2">
-                        <li><strong>Com o outro membro da família:</strong> Dados partilhados na aplicação são visíveis para ambos os membros.</li>
-                        <li><strong>Processadores de pagamento:</strong> RevenueCat e Apple/Google para gestão de subscrições.</li>
+                        <li><strong>Com o outro membro da família:</strong> Dados partilhados na plataforma são visíveis para ambos os membros.</li>
+                        <li><strong>Processadores de pagamento:</strong> Stripe para processamento seguro de pagamentos.</li>
                         <li><strong>Obrigação legal:</strong> Quando exigido por lei ou ordem judicial.</li>
                         <li><strong>Elios Legal:</strong> Com parceiros jurídicos (Solicitadores) apenas quando utiliza o serviço de legalização.</li>
                     </ul>
@@ -199,7 +199,7 @@
                 <section class="mb-12">
                     <h2 class="text-2xl font-bold text-slate-900 mb-4">9. Alterações a esta Política</h2>
                     <p class="text-slate-600 leading-relaxed">
-                        Podemos atualizar esta Política de Privacidade periodicamente. Notificaremos os utilizadores sobre alterações significativas através da aplicação ou por email. A continuação do uso da Elios após as alterações constitui aceitação da nova política.
+                        Podemos atualizar esta Política de Privacidade periodicamente. Notificaremos os utilizadores sobre alterações significativas por email. A continuação do uso da Elios após as alterações constitui aceitação da nova política.
                     </p>
                 </section>
 

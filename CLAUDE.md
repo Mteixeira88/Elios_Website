@@ -588,3 +588,34 @@ When displaying the family code, show a subtle tip about sharing the PIN:
 - **Family page**: Use `text-slate-500` with `opacity-70`, centered
 
 Keep it subtle - info style, not warning style.
+
+---
+
+## Blog Audio (TTS — Edge TTS)
+
+Each blog post has an auto-generated MP3 narration using Microsoft Edge TTS neural voices (PT-PT).
+
+**Voices:**
+- `pt-PT-RaquelNeural` (feminina) — comunicação, bem-estar, relacional
+- `pt-PT-DuarteNeural` (masculino) — legal, financeiro, formal
+
+**Files:** `/assets/blog/audio/{slug}.mp3`
+
+**Generation script:** `scripts/generate-blog-audio.py`
+```bash
+python3 scripts/generate-blog-audio.py           # All posts
+python3 scripts/generate-blog-audio.py slug-name  # One post
+```
+
+**Requires:** `pip3 install edge-tts`
+
+### When creating a new blog post (MANDATORY)
+
+After adding a new post to `posts.json` and creating the content JSON:
+
+1. Choose the voice based on topic — add to `VOICE_MAP` in `scripts/generate-blog-audio.py`
+2. Run: `python3 scripts/generate-blog-audio.py new-post-slug`
+3. Verify the MP3 exists in `assets/blog/audio/`
+4. The player UI auto-detects the file (HEAD request) — no HTML changes needed
+
+**Analytics:** `blog_audio_play` event fired on first play (both blog listing and post page).
