@@ -652,6 +652,20 @@
         </div>
     </section>
 
+    <!-- NEXT STEP -->
+    <section class="py-12 px-6">
+        <div class="max-w-3xl mx-auto">
+            <div class="bg-gradient-to-br from-blue-600 to-blue-800 rounded-[24px] p-8 text-center text-white">
+                <h3 class="text-xl font-extrabold mb-2">Próximo passo</h3>
+                <p class="text-blue-100 text-sm mb-6">Já simulou a pensão? Formalize os valores no seu acordo parental ou explore mais ferramentas.</p>
+                <div class="flex flex-col sm:flex-row gap-3 justify-center">
+                    <a href="/acordo-parental-digital-automatico" class="px-6 py-3 bg-white text-blue-700 rounded-xl font-bold text-sm hover:bg-blue-50 transition-all">Criar Acordo Parental</a>
+                    <a href="/simulador-irs" class="px-6 py-3 bg-white/20 text-white rounded-xl font-bold text-sm hover:bg-white/30 transition-all">Simular IRS Separados</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
     <!-- TODO: Uncomment when ready to promote the app
     <section class="py-24 px-6 bg-slate-50 dark:bg-slate-800/50 scroll-reveal">
         <div class="max-w-3xl mx-auto text-center">
@@ -976,7 +990,7 @@
             if (!validateStep(3)) return;
 
             // Anonymous conversion event
-            if (typeof gtag === 'function') gtag('event', 'simulador_used', { 'event_category': 'pensao' });
+            if (typeof gtag === 'function') gtag('event', 'simulador_used', { 'event_category': 'pensao', 'num_filhos': children.length });
 
             var p1Income = parseFloat(gv('p1_rendimento')) || 0;
             var p2Income = parseFloat(gv('p2_rendimento')) || 0;

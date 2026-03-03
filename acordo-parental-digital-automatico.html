@@ -484,6 +484,50 @@
     </section>
     -->
 
+    <!-- RELATED ARTICLES -->
+    <section class="py-16 px-6 bg-slate-50 dark:bg-slate-800/50">
+        <div class="max-w-5xl mx-auto">
+            <div class="text-center mb-10">
+                <span class="text-blue-600 dark:text-blue-400 font-black tracking-widest uppercase text-xs mb-3 block">Artigos Relacionados</span>
+                <h2 class="text-2xl md:text-3xl font-extrabold text-slate-900 dark:text-white tracking-tight">Saiba mais sobre acordos parentais</h2>
+            </div>
+            <div class="grid md:grid-cols-3 gap-6">
+                <a href="/blog/acordo-parental-entendimento" class="group bg-white dark:bg-slate-800 rounded-2xl border border-slate-200 dark:border-slate-700 p-6 hover:shadow-lg hover:border-blue-300 dark:hover:border-blue-600 transition-all">
+                    <span class="text-xs font-bold text-blue-600 dark:text-blue-400 uppercase tracking-wider">Legal</span>
+                    <h3 class="text-lg font-bold text-slate-900 dark:text-white mt-2 mb-2 group-hover:text-blue-600 dark:group-hover:text-blue-400 transition-colors">Acordo Parental: Como Chegar a um Entendimento</h3>
+                    <p class="text-slate-500 dark:text-slate-400 text-sm line-clamp-2">Guia prático sobre como negociar e formalizar um acordo parental justo para ambos os pais e as crianças.</p>
+                    <span class="inline-flex items-center gap-1 text-blue-600 dark:text-blue-400 text-sm font-bold mt-3">Ler artigo <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg></span>
+                </a>
+                <a href="/blog/direitos-criancas-divorcio" class="group bg-white dark:bg-slate-800 rounded-2xl border border-slate-200 dark:border-slate-700 p-6 hover:shadow-lg hover:border-blue-300 dark:hover:border-blue-600 transition-all">
+                    <span class="text-xs font-bold text-blue-600 dark:text-blue-400 uppercase tracking-wider">Direitos</span>
+                    <h3 class="text-lg font-bold text-slate-900 dark:text-white mt-2 mb-2 group-hover:text-blue-600 dark:group-hover:text-blue-400 transition-colors">Direitos das Crianças no Divórcio em Portugal</h3>
+                    <p class="text-slate-500 dark:text-slate-400 text-sm line-clamp-2">O que a lei portuguesa garante às crianças quando os pais se separam — guarda, contacto e proteção.</p>
+                    <span class="inline-flex items-center gap-1 text-blue-600 dark:text-blue-400 text-sm font-bold mt-3">Ler artigo <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg></span>
+                </a>
+                <a href="/blog/regulacao-responsabilidades-parentais" class="group bg-white dark:bg-slate-800 rounded-2xl border border-slate-200 dark:border-slate-700 p-6 hover:shadow-lg hover:border-blue-300 dark:hover:border-blue-600 transition-all">
+                    <span class="text-xs font-bold text-blue-600 dark:text-blue-400 uppercase tracking-wider">Legal</span>
+                    <h3 class="text-lg font-bold text-slate-900 dark:text-white mt-2 mb-2 group-hover:text-blue-600 dark:group-hover:text-blue-400 transition-colors">Regulação das Responsabilidades Parentais</h3>
+                    <p class="text-slate-500 dark:text-slate-400 text-sm line-clamp-2">Como funciona o processo de regulação parental, prazos, documentação e o papel do tribunal.</p>
+                    <span class="inline-flex items-center gap-1 text-blue-600 dark:text-blue-400 text-sm font-bold mt-3">Ler artigo <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg></span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- NEXT STEP -->
+    <section class="py-12 px-6">
+        <div class="max-w-3xl mx-auto">
+            <div class="bg-gradient-to-br from-blue-600 to-blue-800 rounded-[24px] p-8 text-center text-white">
+                <h3 class="text-xl font-extrabold mb-2">Próximo passo</h3>
+                <p class="text-blue-100 text-sm mb-6">Complete o seu acordo parental com as ferramentas gratuitas da Elios.</p>
+                <div class="flex flex-col sm:flex-row gap-3 justify-center">
+                    <a href="/minutas-gratuitas" class="px-6 py-3 bg-white text-blue-700 rounded-xl font-bold text-sm hover:bg-blue-50 transition-all">14 Minutas de Autorização</a>
+                    <a href="/simulador-pensao-alimentos" class="px-6 py-3 bg-white/20 text-white rounded-xl font-bold text-sm hover:bg-white/30 transition-all">Simular Pensão de Alimentos</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
     <!-- Footer (injected by site-components.js) -->
     <div id="site-footer"></div>
     <script src="/js/site-components.js"></script>
@@ -860,6 +904,7 @@
 
         window.acknowledgeDownload = function() {
             document.getElementById('download-complete-overlay').style.display = 'none'
+            if (typeof gtag === 'function') gtag('event', 'acordo_pdf_downloaded');
             // Clear all data: localStorage progress + session payment flag
             clearProgress(STORAGE_KEY)
             sessionStorage.removeItem(PAYMENT_KEY)

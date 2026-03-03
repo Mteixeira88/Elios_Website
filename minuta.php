@@ -532,6 +532,68 @@ if ($isCategoryPage) {
     </section>
     -->
 
+<?php if (!$isCategoryPage): ?>
+    <!-- RELATED ARTICLES (dynamic based on category) -->
+    <section class="py-16 px-6 bg-slate-50 dark:bg-slate-800/50">
+        <div class="max-w-5xl mx-auto">
+            <div class="text-center mb-10">
+                <span class="text-blue-600 dark:text-blue-400 font-black tracking-widest uppercase text-xs mb-3 block">Artigos Relacionados</span>
+                <h2 class="text-2xl md:text-3xl font-extrabold text-slate-900 dark:text-white tracking-tight">Saiba mais sobre este tema</h2>
+            </div>
+            <div class="grid md:grid-cols-3 gap-6">
+<?php
+$articlesByCategory = [
+    'travel' => [
+        ['url' => '/blog/guarda-partilhada-portugal', 'cat' => 'Legal', 'title' => 'Guarda Partilhada em Portugal: Guia Completo', 'desc' => 'Como funciona a guarda partilhada, os direitos de cada progenitor e como formalizar o regime.'],
+        ['url' => '/blog/direitos-criancas-divorcio', 'cat' => 'Direitos', 'title' => 'Direitos das Crianças no Divórcio em Portugal', 'desc' => 'O que a lei portuguesa garante às crianças quando os pais se separam.'],
+        ['url' => '/blog/regulacao-responsabilidades-parentais', 'cat' => 'Legal', 'title' => 'Regulação das Responsabilidades Parentais', 'desc' => 'Como funciona o processo de regulação parental, prazos e documentação.'],
+    ],
+    'health' => [
+        ['url' => '/blog/regulacao-responsabilidades-parentais', 'cat' => 'Legal', 'title' => 'Regulação das Responsabilidades Parentais', 'desc' => 'Como funciona o processo de regulação parental, prazos e documentação.'],
+        ['url' => '/blog/direitos-criancas-divorcio', 'cat' => 'Direitos', 'title' => 'Direitos das Crianças no Divórcio em Portugal', 'desc' => 'O que a lei portuguesa garante às crianças quando os pais se separam.'],
+        ['url' => '/blog/co-parentalidade-positiva', 'cat' => 'Bem-estar', 'title' => 'Co-parentalidade Positiva: Como Manter a Harmonia', 'desc' => 'Estratégias para uma co-parentalidade saudável focada no bem-estar das crianças.'],
+    ],
+    'expenses' => [
+        ['url' => '/blog/pensao-alimentos-portugal', 'cat' => 'Legal', 'title' => 'Pensão de Alimentos em Portugal: Guia Completo 2026', 'desc' => 'Como se calcula, como é fixada e o que fazer em caso de incumprimento.'],
+        ['url' => '/blog/despesas-partilhadas-separacao', 'cat' => 'Finanças', 'title' => 'Gestão de Despesas Partilhadas Após a Separação', 'desc' => 'Como dividir despesas escolares, médicas e extracurriculares de forma justa.'],
+        ['url' => '/blog/guarda-partilhada-irs', 'cat' => 'Finanças', 'title' => 'Guarda Partilhada e IRS: Como Declarar os Filhos Sem Erros', 'desc' => 'Como declarar dependentes em residência alternada e dividir despesas no e-Fatura.'],
+    ],
+];
+// Default articles for categories without specific mapping
+$defaultArticles = [
+    ['url' => '/blog/guarda-partilhada-portugal', 'cat' => 'Legal', 'title' => 'Guarda Partilhada em Portugal: Guia Completo', 'desc' => 'Como funciona a guarda partilhada, os direitos de cada progenitor e como formalizar o regime.'],
+    ['url' => '/blog/acordo-parental-entendimento', 'cat' => 'Legal', 'title' => 'Acordo Parental: Como Chegar a um Entendimento', 'desc' => 'Guia prático sobre como negociar e formalizar um acordo parental justo.'],
+    ['url' => '/blog/pensao-alimentos-portugal', 'cat' => 'Legal', 'title' => 'Pensão de Alimentos em Portugal: Guia Completo 2026', 'desc' => 'Como se calcula, como é fixada e o que fazer em caso de incumprimento.'],
+];
+$articles = $articlesByCategory[$categoryId] ?? $defaultArticles;
+foreach ($articles as $article):
+?>
+                <a href="<?php echo $article['url']; ?>" class="group bg-white dark:bg-slate-800 rounded-2xl border border-slate-200 dark:border-slate-700 p-6 hover:shadow-lg hover:border-blue-300 dark:hover:border-blue-600 transition-all">
+                    <span class="text-xs font-bold text-blue-600 dark:text-blue-400 uppercase tracking-wider"><?php echo htmlspecialchars($article['cat']); ?></span>
+                    <h3 class="text-lg font-bold text-slate-900 dark:text-white mt-2 mb-2 group-hover:text-blue-600 dark:group-hover:text-blue-400 transition-colors"><?php echo htmlspecialchars($article['title']); ?></h3>
+                    <p class="text-slate-500 dark:text-slate-400 text-sm line-clamp-2"><?php echo htmlspecialchars($article['desc']); ?></p>
+                    <span class="inline-flex items-center gap-1 text-blue-600 dark:text-blue-400 text-sm font-bold mt-3">Ler artigo <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg></span>
+                </a>
+<?php endforeach; ?>
+            </div>
+        </div>
+    </section>
+
+    <!-- NEXT STEP -->
+    <section class="py-12 px-6">
+        <div class="max-w-3xl mx-auto">
+            <div class="bg-gradient-to-br from-blue-600 to-blue-800 rounded-[24px] p-8 text-center text-white">
+                <h3 class="text-xl font-extrabold mb-2">Próximo passo</h3>
+                <p class="text-blue-100 text-sm mb-6">Explore as outras ferramentas gratuitas da Elios para pais separados.</p>
+                <div class="flex flex-col sm:flex-row gap-3 justify-center">
+                    <a href="/minutas-gratuitas" class="px-6 py-3 bg-white text-blue-700 rounded-xl font-bold text-sm hover:bg-blue-50 transition-all">Ver Todas as 14 Minutas</a>
+                    <a href="/acordo-parental-digital-automatico" class="px-6 py-3 bg-white/20 text-white rounded-xl font-bold text-sm hover:bg-white/30 transition-all">Criar Acordo Parental</a>
+                </div>
+            </div>
+        </div>
+    </section>
+<?php endif; ?>
+
     <!-- Footer (injected by site-components.js) -->
     <div id="site-footer"></div>
     <script src="/js/site-components.js"></script>
