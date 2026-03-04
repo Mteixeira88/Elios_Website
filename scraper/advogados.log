@@ -1,0 +1,30 @@
+[2026-03-03 23:37:04] Starting advogados scraper
+[2026-03-03 23:37:05] Explore page fetched: 89168 bytes
+[2026-03-03 23:37:05] Nonce extracted: 28efe89d08
+[2026-03-03 23:37:07] Total listings: 372, pages: 4
+[2026-03-03 23:37:07] Page 0 fetched: 374616 bytes
+[2026-03-03 23:37:10] Page 1 fetched: 381807 bytes
+[2026-03-03 23:37:14] Page 2 fetched: 384548 bytes
+[2026-03-03 23:37:17] Page 3 fetched: 276889 bytes
+[2026-03-03 23:37:17] Raw listing blocks: 372
+[2026-03-03 23:37:17] Parsed listings: 372
+[2026-03-03 23:37:17] After filtering 'Família e Menores': 221
+[2026-03-03 23:37:17] After geo filter: 220 (skipped 1 outside Portugal)
+[2026-03-03 23:37:17] After dedup: 219
+[2026-03-03 23:37:17] Backup: advogados.json.bak.20260303
+[2026-03-03 23:37:17] Success: 219 advogados written
+[2026-03-03 23:41:13] Starting advogados scraper
+[2026-03-03 23:41:14] Explore page fetched: 89168 bytes
+[2026-03-03 23:41:14] Nonce extracted: 28efe89d08
+[2026-03-03 23:41:16] Total listings: 372, pages: 4
+[2026-03-03 23:41:16] Page 0 fetched: 374616 bytes
+[2026-03-03 23:41:19] Page 1 fetched: 381807 bytes
+[2026-03-03 23:41:22] Page 2 fetched: 384548 bytes
+[2026-03-03 23:41:25] Page 3 fetched: 276889 bytes
+[2026-03-03 23:41:25] Raw listing blocks: 372
+[2026-03-03 23:41:25] Parsed listings: 372
+[2026-03-03 23:41:25] After filtering 'Família e Menores': 221
+[2026-03-03 23:41:25] After geo filter: 220 (skipped 1 outside Portugal)
+[2026-03-03 23:41:25] After dedup: 219
+[2026-03-03 23:41:25] Backup: advogados.json.bak.20260303
+[2026-03-03 23:41:25] Success: 219 advogados written

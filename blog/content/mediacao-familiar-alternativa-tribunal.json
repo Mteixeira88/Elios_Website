@@ -1,0 +1,74 @@
+{
+  "sections": [
+    { "type": "text", "content": "Quando os pais não conseguem chegar a acordo sobre a guarda dos filhos, a pensão de alimentos ou o regime de visitas, a primeira ideia costuma ser: vamos para tribunal. Mas existe uma alternativa que muitos desconhecem — a **mediação familiar**. É mais rápida, mais barata e, na maioria dos casos, produz acordos mais duradouros. Neste artigo, explicamos tudo o que precisa de saber." },
+
+    { "type": "heading", "content": "O Que é a Mediação Familiar?" },
+    { "type": "text", "content": "A mediação familiar é um processo voluntário e confidencial em que um **mediador certificado** — um profissional neutro e imparcial — ajuda ambos os pais a comunicar e a negociar um acordo sobre as questões relacionadas com os filhos e a separação." },
+    { "type": "text", "content": "O mediador não decide por si, não dá pareceres jurídicos e não toma partido. O seu papel é facilitar o diálogo, ajudar a identificar os interesses de cada um e guiar a conversa para soluções que funcionem para toda a família — especialmente para as crianças." },
+    { "type": "quote", "content": "A mediação familiar não é terapia de casal nem reconciliação. É uma negociação estruturada, focada em resultados práticos e no interesse superior das crianças." },
+
+    { "type": "heading", "content": "Como Funciona o Processo?" },
+    { "type": "text", "content": "O processo de mediação segue, geralmente, estas etapas:" },
+    { "type": "ordered-list", "items": [
+      "**Sessão informativa** — Ambos os pais são recebidos pelo mediador, que explica as regras (confidencialidade, voluntariedade, imparcialidade). Esta sessão é gratuita no sistema público.",
+      "**Sessões de mediação** — Normalmente entre 3 e 6 sessões de 90 minutos, com intervalo de 1 a 2 semanas. Cada sessão aborda temas específicos: residência, calendário, pensão, despesas, férias.",
+      "**Redação do acordo** — Se houver consenso, o mediador redige um protocolo de acordo que ambos assinam. Este documento pode depois ser homologado pelo Ministério Público ou pelo tribunal, ganhando força legal.",
+      "**Consulta de advogado** — É recomendável que cada progenitor consulte o seu advogado antes de assinar, para garantir que os termos estão juridicamente corretos."
+    ]},
+    { "type": "text", "content": "O processo completo demora, em média, **1 a 3 meses** — muito menos do que um processo litigioso, que pode arrastar-se durante 1 a 2 anos." },
+
+    { "type": "heading", "content": "Vantagens Face ao Tribunal" },
+    { "type": "text", "content": "Os benefícios da mediação são substanciais, tanto a nível prático como emocional:" },
+    { "type": "list", "items": [
+      "**Rapidez** — Em poucas sessões pode ter um acordo completo, em vez de esperar meses (ou anos) por uma decisão judicial.",
+      "**Custo reduzido** — A mediação pública é gratuita. Mesmo na mediação privada, os custos são uma fração do que se gasta em tribunal.",
+      "**Controlo sobre o resultado** — São os pais que decidem, não o juiz. Isto gera acordos mais personalizados e mais fáceis de cumprir.",
+      "**Menor conflito** — A mediação reduz a tensão entre os pais, o que beneficia diretamente as crianças. O processo litigioso tende a polarizar posições.",
+      "**Confidencialidade** — Nada do que é dito na mediação pode ser usado em tribunal. Isto permite uma comunicação mais honesta e aberta.",
+      "**Acordos mais duradouros** — Estudos mostram que os acordos alcançados por mediação têm taxas de cumprimento significativamente superiores aos impostos por sentença."
+    ]},
+
+    { "type": "heading", "content": "Quando Recorrer à Mediação?" },
+    { "type": "text", "content": "A mediação é adequada sempre que ambos os pais estejam dispostos a dialogar, mesmo que discordem em muitos pontos. É particularmente eficaz em situações como:" },
+    { "type": "list", "items": [
+      "Definir o regime de guarda e residência dos filhos.",
+      "Negociar o valor da pensão de alimentos.",
+      "Estabelecer o calendário de férias e dias festivos.",
+      "Resolver desentendimentos sobre despesas extraordinárias.",
+      "Alterar um acordo existente que já não se adequa à realidade.",
+      "Gerir a transição após um novo companheiro ou mudança de residência."
+    ]},
+
+    { "type": "heading", "content": "Quando NÃO é Adequada" },
+    { "type": "text", "content": "A mediação tem limites claros. **Não é recomendada** quando:" },
+    { "type": "list", "items": [
+      "**Existe violência doméstica** — física, psicológica ou sexual. O desequilíbrio de poder impede uma negociação justa.",
+      "**Uma das partes recusa participar** — A mediação é voluntária. Se um dos pais não está disposto, não é possível avançar.",
+      "**Há abuso ou negligência dos filhos** — Estas situações exigem intervenção judicial e proteção imediata.",
+      "**Existem problemas graves de saúde mental ou dependências** que impeçam uma participação consciente e informada."
+    ]},
+    { "type": "text", "content": "Nestes casos, o recurso a tribunal e a um advogado é o caminho adequado. A segurança vem sempre em primeiro lugar." },
+
+    { "type": "heading", "content": "O Sistema de Mediação Familiar Público (SMF)" },
+    { "type": "text", "content": "Portugal tem um **Sistema de Mediação Familiar (SMF)** público e gratuito, gerido pela DGPJ (Direção-Geral da Política de Justiça). O que precisa de saber:" },
+    { "type": "list", "items": [
+      "**É gratuito** — Não paga pela sessão informativa nem pelas sessões de mediação.",
+      "**Mediadores certificados** — Todos os mediadores da lista pública têm formação específica e certificação pela DGPJ.",
+      "**Cobertura nacional** — Existem mediadores em todos os distritos. Pode consultar a lista em smf.mj.pt.",
+      "**Como pedir** — O pedido pode ser feito por qualquer dos pais, diretamente à DGPJ (online, telefone ou presencialmente). Também pode ser sugerido pelo tribunal durante um processo em curso.",
+      "**Não precisa de advogado** — Pode participar na mediação sem advogado, embora seja aconselhável consultar um antes de assinar o acordo final."
+    ]},
+    { "type": "text", "content": "Para além do SMF, existem mediadores privados certificados que oferecem serviços semelhantes, geralmente com maior flexibilidade de horários e prazos." },
+
+    { "type": "heading", "content": "Como a Elios Ajuda" },
+    { "type": "text", "content": "A mediação produz o acordo — a Elios ajuda a cumpri-lo no dia-a-dia. As duas ferramentas complementam-se perfeitamente:" },
+    { "type": "list", "items": [
+      "**Antes da mediação** — Use o Simulador de Pensão de Alimentos para ter uma referência antes de negociar. Consulte minutas e exemplos de acordos para saber o que incluir.",
+      "**Durante a mediação** — Tenha os registos de despesas organizados para apresentar valores concretos nas sessões.",
+      "**Depois da mediação** — Implemente o acordo na plataforma: calendário partilhado, registo de despesas com comprovativos, notas de transição e comunicação estruturada.",
+      "**Diretório de mediadores** — Encontre mediadores familiares certificados na sua zona, com contactos verificados."
+    ]},
+
+    { "type": "text", "content": "*Este artigo tem fins meramente informativos e não substitui aconselhamento jurídico. A mediação familiar é regulada pela Lei n.º 29/2013, de 19 de abril.*" }
+  ]
+}

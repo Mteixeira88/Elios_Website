@@ -44,6 +44,9 @@ VOICE_MAP = {
     'regulacao-responsabilidades-parentais': 'pt-PT-DuarteNeural',
     'guarda-partilhada-irs':            'pt-PT-DuarteNeural',
     'pensao-alimentos-portugal':        'pt-PT-DuarteNeural',
+    'advogado-familia-quando-precisa':  'pt-PT-DuarteNeural',
+    'mediacao-familiar-alternativa-tribunal': 'pt-PT-DuarteNeural',
+    'psicologo-separacao-familia':      'pt-PT-RaquelNeural',
 }
 DEFAULT_VOICE = 'pt-PT-RaquelNeural'
 

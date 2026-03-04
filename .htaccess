@@ -6,6 +6,9 @@ RewriteEngine On
 RewriteCond %{HTTPS} off
 RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
 
+# Dynamic sitemap
+RewriteRule ^sitemap\.xml$ sitemap.php [L]
+
 # Clean URLs - specific rules (blog catches both /blog and /blog/)
 RewriteRule ^blog/?$ blog.html [L]
 RewriteRule ^blog/([a-z0-9-]+)/?$ blogPost.html [L]
@@ -20,6 +23,9 @@ RewriteRule ^minutas-gratuitas$ minutas-gratuitas.html [L]
 RewriteRule ^simulador-pensao-alimentos$ simulador-pensao-alimentos.html [L]
 RewriteRule ^simulador-irs$ simulador-irs.html [L]
 RewriteRule ^faq$ faq.html [L]
+RewriteRule ^profissionais/?$ profissionais.html [L]
+RewriteRule ^profissionais/([a-z0-9-]+)/?$ profissionais.html?distrito=$1 [L,QSA]
+RewriteRule ^profissional/([a-z0-9-]+)/?$ profissional.php?slug=$1 [L,QSA]
 RewriteRule ^minutas/([a-z0-9-]+)/([a-z0-9-]+)/?$ minuta.php?categoria=$1&slug=$2 [L,QSA]
 RewriteRule ^minutas/([a-z0-9-]+)/?$ minuta.php?categoria=$1 [L,QSA]
 
@@ -33,7 +39,7 @@ RewriteRule ^([^\.]+)$ $1.html [L]
     Header set X-Frame-Options "SAMEORIGIN"
     Header set X-Content-Type-Options "nosniff"
     Header set Referrer-Policy "strict-origin-when-cross-origin"
-    Header set Permissions-Policy "camera=(), microphone=(), geolocation=()"
+    Header set Permissions-Policy "camera=(), microphone=(), geolocation=(self)"
 
     # Cache-Control for versioned assets (?v=1)
     <FilesMatch "\.(css|js)$">
@@ -66,13 +72,25 @@ RewriteRule ^([^\.]+)$ $1.html [L]
 </IfModule>
 
 # Block sensitive files
-<FilesMatch "\.(env|log|sql|md|json)$">
+<FilesMatch "\.(env|log|sql)$">
     Order allow,deny
     Deny from all
 </FilesMatch>
-<Files "robots.txt">
+
+# Block markdown files (but not robots.txt/sitemap)
+<FilesMatch "\.md$">
+    Order allow,deny
+    Deny from all
+</FilesMatch>
+
+# Block JSON files by default
+<FilesMatch "\.json$">
+    Order allow,deny
+    Deny from all
+</FilesMatch>
+
+# Allow data JSON files (profissionais directory)
+<FilesMatch "^(mediadores|advogados|psicologos)\.json$">
+    Order deny,allow
     Allow from all
-</Files>
-<Files "sitemap.xml">
-    Allow from all
-</Files>
+</FilesMatch>

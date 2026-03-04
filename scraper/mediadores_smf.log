@@ -1,0 +1,11 @@
+[2026-03-03 21:13:59] Starting mediadores extraction
+[2026-03-03 21:14:00] PDF extracted: 91 pages
+[2026-03-03 21:14:00] Raw entries parsed: 407
+[2026-03-03 21:14:00] After deduplication: 100
+[2026-03-03 21:14:00] Success: 100 mediadores written to mediadores.json
+[2026-03-03 21:14:31] Starting mediadores extraction
+[2026-03-03 21:14:31] PDF extracted: 91 pages
+[2026-03-03 21:14:31] Raw entries parsed: 407
+[2026-03-03 21:14:31] After deduplication: 100
+[2026-03-03 21:14:31] Backup created: mediadores.json.bak.20260303
+[2026-03-03 21:14:31] Success: 97 mediadores written to mediadores.json

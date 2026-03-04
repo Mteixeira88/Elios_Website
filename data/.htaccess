@@ -1,0 +1,11 @@
+# Allow JSON files in data directory (needed for profissionais)
+<FilesMatch "\.json$">
+    Order deny,allow
+    Allow from all
+</FilesMatch>
+
+# Block backup and sensitive files
+<FilesMatch "\.(php|sh|log|bak)$">
+    Order allow,deny
+    Deny from all
+</FilesMatch>

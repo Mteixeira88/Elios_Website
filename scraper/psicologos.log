@@ -1,0 +1,49 @@
+[2026-03-03 21:41:58] Starting psicólogos scraper
+[2026-03-03 21:42:00] Fetched 2522100 bytes
+[2026-03-03 21:42:00] ERROR: Could not find markersOnMap array in response
+[2026-03-03 21:42:04] Starting psicólogos scraper
+[2026-03-03 21:42:05] Fetched 2522100 bytes
+[2026-03-03 21:42:05] ERROR: Could not find markersOnMap array in response
+[2026-03-03 21:44:14] Starting psicólogos scraper
+[2026-03-03 21:44:17] Fetched 2522100 bytes
+[2026-03-03 21:44:17] ERROR: Could not find markersOnMap array in response
+[2026-03-03 21:45:09] Starting psicólogos scraper
+[2026-03-03 21:45:10] Fetched 2522100 bytes
+[2026-03-03 21:45:10] Raw entries found: 5298
+[2026-03-03 21:45:10] Parsed: 5298 psicólogos, skipped: 0
+[2026-03-03 21:45:10] After dedup: 5298
+[2026-03-03 21:45:10] Success: 5298 psicólogos written
+[2026-03-03 22:38:02] Starting psicólogos scraper
+[2026-03-03 22:38:06] Fetched 2522100 bytes
+[2026-03-03 22:38:06] Raw entries found: 5298
+[2026-03-03 22:38:06] Parsed: 5246 psicólogos, skipped: 52
+[2026-03-03 22:38:06] After dedup: 5246
+[2026-03-03 22:38:06] Backup: psicologos.json.bak.20260303
+[2026-03-03 22:38:06] Success: 5246 psicólogos written
+[2026-03-04 00:07:49] Starting psicólogos scraper (Cheque Psicólogo)
+[2026-03-04 00:07:49] CSV downloaded: 133803 bytes
+[2026-03-04 00:07:49] CSV header: Designacao, Nome, Cedula Profissional, Morada, Codigo Postal, Localidade, Concelho, Distrito, Email, Telefone, Online
+[2026-03-04 00:07:49] CSV data lines: 966
+[2026-03-04 00:07:49] Parsed: 961 psicólogos, skipped: 4
+[2026-03-04 00:07:49] Geocoding: concelho=961, distrito=0, none=0
+[2026-03-04 00:07:49] After dedup: 775
+[2026-03-04 00:07:49] Backup: psicologos.json.bak.20260304
+[2026-03-04 00:07:49] Success: 775 psicólogos written
+[2026-03-04 00:07:53] Starting psicólogos scraper (Cheque Psicólogo)
+[2026-03-04 00:07:53] CSV downloaded: 133803 bytes
+[2026-03-04 00:07:53] CSV header: Designacao, Nome, Cedula Profissional, Morada, Codigo Postal, Localidade, Concelho, Distrito, Email, Telefone, Online
+[2026-03-04 00:07:53] CSV data lines: 966
+[2026-03-04 00:07:53] Parsed: 961 psicólogos, skipped: 4
+[2026-03-04 00:07:53] Geocoding: concelho=961, distrito=0, none=0
+[2026-03-04 00:07:53] After dedup: 775
+[2026-03-04 00:07:53] Backup: psicologos.json.bak.20260304
+[2026-03-04 00:07:53] Success: 775 psicólogos written
+[2026-03-04 00:08:11] Starting psicólogos scraper (Cheque Psicólogo)
+[2026-03-04 00:08:12] CSV downloaded: 133803 bytes
+[2026-03-04 00:08:12] CSV header: Designacao, Nome, Cedula Profissional, Morada, Codigo Postal, Localidade, Concelho, Distrito, Email, Telefone, Online
+[2026-03-04 00:08:12] CSV data lines: 966
+[2026-03-04 00:08:12] Parsed: 961 psicólogos, skipped: 4
+[2026-03-04 00:08:12] Geocoding: concelho=961, distrito=0, none=0
+[2026-03-04 00:08:12] After dedup: 775
+[2026-03-04 00:08:12] Backup: psicologos.json.bak.20260304
+[2026-03-04 00:08:12] Success: 775 psicólogos written

@@ -300,6 +300,79 @@
         { "title": "Simulador IRS", "url": "/simulador-irs" }
       ],
       "showAcordo": true
+    },
+    {
+      "slug": "advogado-familia-quando-precisa",
+      "url": "/blog/advogado-familia-quando-precisa",
+      "canonical": "https://elios.pt/blog/advogado-familia-quando-precisa",
+      "title": "Advogado de Família: Quando Precisa e Como Escolher",
+      "description": "Saiba quando precisa de um advogado de família em Portugal: divórcio, regulação parental, pensão de alimentos, incumprimento. Como escolher, custos e apoio judiciário.",
+      "excerpt": "Divórcio, regulação parental, pensão em atraso — descubra quando precisa de um advogado de família, como escolher e quanto custa.",
+      "category": "legal",
+      "breadcrumb": "Advogado de Família",
+      "image": "/assets/blog/advogado_familia/main.png",
+      "imageAlt": "Advogado de família a aconselhar pais separados sobre regulação parental",
+      "date": "2026-03-04",
+      "readTime": 8,
+      "relatedSlugs": ["regulacao-responsabilidades-parentais", "pensao-alimentos-portugal", "acordo-parental-entendimento"],
+      "relatedMinutas": [
+        { "title": "Dívida de Pensão de Alimentos", "url": "/minutas/notificacoes-alimentos/divida-pensao-alimentos" },
+        { "title": "Autorização de Saída do País", "url": "/minutas/viagens-deslocacoes/autorizacao-saida-pais-menor" },
+        { "title": "Incumprimento de Horário", "url": "/minutas/compliance/incumprimento-horario-guarda" }
+      ],
+      "relatedSimulators": [
+        { "title": "Simulador Pensão de Alimentos", "url": "/simulador-pensao-alimentos" },
+        { "title": "Encontrar Advogado", "url": "/profissionais?tipo=advogado" }
+      ],
+      "showAcordo": true
+    },
+    {
+      "slug": "mediacao-familiar-alternativa-tribunal",
+      "url": "/blog/mediacao-familiar-alternativa-tribunal",
+      "canonical": "https://elios.pt/blog/mediacao-familiar-alternativa-tribunal",
+      "title": "Mediação Familiar: A Alternativa ao Tribunal Que Precisa de Conhecer",
+      "description": "Descubra como funciona a mediação familiar em Portugal: processo, vantagens face ao tribunal, quando recorrer, Sistema de Mediação Familiar público e gratuito.",
+      "excerpt": "Mais rápida, mais barata e menos conflituosa que o tribunal. Conheça a mediação familiar e o sistema público gratuito em Portugal.",
+      "category": "legal",
+      "breadcrumb": "Mediação Familiar",
+      "image": "/assets/blog/mediacao_familiar/main.png",
+      "imageAlt": "Sessão de mediação familiar com mediador neutro e dois pais",
+      "date": "2026-03-04",
+      "readTime": 9,
+      "relatedSlugs": ["acordo-parental-entendimento", "comunicacao-ex-parceiro", "co-parentalidade-positiva"],
+      "relatedMinutas": [
+        { "title": "Plano de Férias Anual", "url": "/minutas/alteracoes-guarda/plano-ferias-filhos" },
+        { "title": "Troca Temporária de Dias", "url": "/minutas/alteracoes-guarda/troca-dias-guarda" },
+        { "title": "Autorização de Saída do País", "url": "/minutas/viagens-deslocacoes/autorizacao-saida-pais-menor" }
+      ],
+      "relatedSimulators": [
+        { "title": "Simulador Pensão de Alimentos", "url": "/simulador-pensao-alimentos" },
+        { "title": "Encontrar Mediador", "url": "/profissionais?tipo=mediador-familiar" }
+      ],
+      "showAcordo": true
+    },
+    {
+      "slug": "psicologo-separacao-familia",
+      "url": "/blog/psicologo-separacao-familia",
+      "canonical": "https://elios.pt/blog/psicologo-separacao-familia",
+      "title": "Psicólogo na Separação: Apoio Emocional Para Toda a Família",
+      "description": "Quando procurar apoio psicológico durante a separação: sinais de alerta, apoio para adultos e crianças por idade, consulta online e Cheque Psicólogo do SNS.",
+      "excerpt": "Sinais de que precisa de apoio, como ajudar as crianças por idade, consulta online e o Cheque Psicólogo gratuito do SNS.",
+      "category": "bem-estar",
+      "breadcrumb": "Psicólogo na Separação",
+      "image": "/assets/blog/psicologo_separacao/main.png",
+      "imageAlt": "Psicólogo a apoiar família durante o processo de separação",
+      "date": "2026-03-04",
+      "readTime": 8,
+      "relatedSlugs": ["co-parentalidade-positiva", "rotina-estavel-duas-casas", "problemas-comuns-co-parentalidade"],
+      "relatedMinutas": [
+        { "title": "Comunicação de Saúde/Alergia", "url": "/minutas/saude-bem-estar/comunicacao-saude-alergia" },
+        { "title": "Consentimento Ato Médico", "url": "/minutas/health/consentimento-ato-medico-menor" }
+      ],
+      "relatedSimulators": [
+        { "title": "Encontrar Psicólogo", "url": "/profissionais?tipo=psicologo" }
+      ],
+      "showAcordo": false
     }
   ]
 }

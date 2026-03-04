@@ -109,6 +109,7 @@
         + '                    </a>'
         + '                </div>'
         + '            </div>'
+        + '            <a href="/profissionais" class="hover:text-blue-600 transition-colors">Profissionais</a>'
         + '            <a href="/blog" class="hover:text-blue-600 transition-colors">Blog</a>'
         // TODO: Uncomment when ready to promote the app (Verificar nav link)
         // + '            <a href="/verificar" class="hover:text-green-600 transition-colors flex items-center gap-2">'
@@ -139,6 +140,7 @@
         // + '            <a href="/#security" class="py-2">Seguran\u00e7a</a>'
         // + '            <a href="/#premium" class="py-2">Premium</a>'
         + '            <a href="/blog" class="py-2">Blog</a>'
+        + '            <a href="/profissionais" class="py-2">Profissionais</a>'
         + '            <p class="text-[10px] font-black uppercase tracking-widest text-slate-400 dark:text-slate-500 pt-2">Documentos</p>'
         + '            <a href="/acordo-parental-digital-automatico" class="py-2">Acordo Parental</a>'
         + '            <a href="/minutas-gratuitas" class="py-2">Minutas Gratuitas</a>'
@@ -192,6 +194,7 @@
         + '                    <h4 class="text-white font-bold mb-4">Recursos</h4>'
         + '                    <ul class="space-y-3 text-slate-400 text-sm">'
         + '                        <li><a href="/blog" class="hover:text-white transition-colors">Blog</a></li>'
+        + '                        <li><a href="/profissionais" class="hover:text-white transition-colors">Profissionais</a></li>'
         + '                        <li><a href="/acordo-parental-digital-automatico" class="hover:text-white transition-colors">Acordo Parental</a></li>'
         + '                        <li><a href="/minutas-gratuitas" class="hover:text-white transition-colors">Minutas Gratuitas</a></li>'
         + '                        <li><a href="/simulador-pensao-alimentos" class="hover:text-white transition-colors">Simulador Pens\u00e3o</a></li>'

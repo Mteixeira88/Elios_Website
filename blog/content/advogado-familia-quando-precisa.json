@@ -1,0 +1,66 @@
+{
+  "sections": [
+    { "type": "text", "content": "Divórcio, regulação parental, pensão de alimentos, incumprimento de acordos — quando estes temas entram na sua vida, a primeira pergunta costuma ser: preciso mesmo de um advogado? A resposta curta é **quase sempre sim**, pelo menos para uma consulta inicial. Neste artigo, explicamos o que faz um advogado de família, quando deve procurar um, como escolher e quanto pode esperar pagar." },
+
+    { "type": "heading", "content": "O Que Faz um Advogado de Família?" },
+    { "type": "text", "content": "O advogado especializado em Direito da Família e Menores intervém em todas as questões jurídicas relacionadas com a vida familiar. Não se limita ao divórcio — acompanha regulação de responsabilidades parentais, partilha de bens, uniões de facto, adoção, violência doméstica e proteção de menores." },
+    { "type": "text", "content": "Na prática, o advogado pode:" },
+    { "type": "list", "items": [
+      "**Aconselhar sobre direitos e deveres** — antes de tomar qualquer decisão, saber exatamente o que a lei prevê para o seu caso.",
+      "**Redigir e rever acordos** — desde o acordo de regulação até protocolos sobre despesas extraordinárias.",
+      "**Representar em tribunal** — quando não há acordo possível, o advogado apresenta e defende a sua posição perante o juiz.",
+      "**Negociar com a parte contrária** — muitas vezes, o contacto entre advogados evita que o conflito escale."
+    ]},
+
+    { "type": "heading", "content": "Quando Precisa de um Advogado de Família?" },
+    { "type": "text", "content": "Nem todas as situações exigem contratação imediata, mas existem cenários em que a orientação jurídica é essencial:" },
+    { "type": "subheading", "content": "Divórcio (por mútuo acordo ou litigioso)" },
+    { "type": "text", "content": "Mesmo no divórcio por mútuo acordo — que pode ser feito na Conservatória — é recomendável ter aconselhamento jurídico para garantir que o acordo protege os seus interesses e os dos filhos. No divórcio litigioso, a representação é obrigatória." },
+    { "type": "subheading", "content": "Regulação das Responsabilidades Parentais" },
+    { "type": "text", "content": "Se não consegue chegar a acordo com o outro progenitor sobre guarda, residência, pensão de alimentos ou regime de visitas, o processo segue para o Tribunal de Família e Menores. Aqui, o advogado é fundamental para apresentar a sua proposta de forma estruturada." },
+    { "type": "subheading", "content": "Pensão de alimentos" },
+    { "type": "text", "content": "Quer seja para fixar, rever ou cobrar uma pensão em atraso, o advogado conhece os mecanismos legais disponíveis — desde a ação de execução até ao recurso ao Fundo de Garantia de Alimentos Devidos a Menores." },
+    { "type": "subheading", "content": "Incumprimento de acordos" },
+    { "type": "text", "content": "Quando o outro progenitor não cumpre o regime de visitas, não paga a pensão ou toma decisões unilaterais sobre os filhos, o advogado pode requerer ao tribunal medidas coercivas, incluindo a alteração do regime ou sanções." },
+
+    { "type": "heading", "content": "Advogado vs. Mediador: Qual a Diferença?" },
+    { "type": "text", "content": "É comum confundir os dois papéis, mas são fundamentalmente diferentes:" },
+    { "type": "list", "items": [
+      "**O advogado defende uma das partes.** Representa os interesses de quem o contrata e trabalha para obter o melhor resultado possível para o seu cliente.",
+      "**O mediador é neutro.** Facilita a comunicação entre ambas as partes para que cheguem a um acordo por si próprias. Não dá pareceres jurídicos nem toma partido.",
+      "**Podem complementar-se.** Muitos casais recorrem à mediação para negociar o acordo e, depois, cada um consulta o seu advogado para rever os termos antes de formalizar."
+    ]},
+    { "type": "text", "content": "Se existe um nível razoável de diálogo entre os pais, a mediação pode ser um primeiro passo mais rápido e económico. Quando o conflito é elevado ou existe um desequilíbrio de poder (por exemplo, situações de violência), o advogado é indispensável." },
+
+    { "type": "heading", "content": "Como Escolher um Advogado de Família" },
+    { "type": "text", "content": "Nem todos os advogados são iguais, e a especialização faz diferença. Eis o que deve considerar:" },
+    { "type": "ordered-list", "items": [
+      "**Especialização declarada** — Procure advogados com especialidade em Direito da Família e Menores registada na Ordem dos Advogados. Isto garante formação e experiência comprovadas na área.",
+      "**Experiência em casos semelhantes** — Na primeira consulta, pergunte quantos casos de regulação parental ou divórcio já acompanhou e qual a abordagem habitual.",
+      "**Comunicação clara** — Um bom advogado explica o processo em linguagem acessível, define expectativas realistas e mantém-no informado sobre prazos.",
+      "**Honorários transparentes** — Peça sempre um orçamento por escrito antes de avançar. Pergunte se cobra por hora, por processo ou um valor fixo.",
+      "**Proximidade geográfica** — Embora não seja obrigatório, ter um advogado na comarca do tribunal pode facilitar a logística."
+    ]},
+
+    { "type": "heading", "content": "Custos e Apoio Judiciário" },
+    { "type": "text", "content": "Os honorários de um advogado de família variam significativamente, mas como referência geral:" },
+    { "type": "list", "items": [
+      "**Consulta inicial** — Entre 50€ e 150€ (muitos oferecem a primeira consulta gratuita ou a preço reduzido).",
+      "**Divórcio por mútuo acordo** — Entre 300€ e 800€ de honorários, mais cerca de 275€ de custos na Conservatória.",
+      "**Regulação parental litigiosa** — Entre 1.000€ e 3.000€, dependendo da complexidade e duração do processo.",
+      "**Ação de execução de pensão** — Entre 500€ e 1.500€."
+    ]},
+    { "type": "text", "content": "Se não tem meios para suportar estes custos, tem direito a **apoio judiciário**. Este pode incluir dispensa total ou parcial de custas e nomeação de advogado pela Segurança Social. O pedido é feito online ou presencialmente nos serviços da Segurança Social, e a decisão é baseada nos seus rendimentos e composição do agregado familiar." },
+
+    { "type": "heading", "content": "Como a Elios Ajuda" },
+    { "type": "text", "content": "A Elios não substitui o advogado — complementa-o. Enquanto o advogado trata da vertente jurídica, a Elios ajuda no dia-a-dia da co-parentalidade:" },
+    { "type": "list", "items": [
+      "**Documentação organizada** — Registo de despesas com comprovativos, comunicações escritas e histórico de trocas. Se precisar de provas para tribunal, está tudo num único lugar.",
+      "**Minutas legais prontas** — Desde interpelações de dívida de pensão até autorizações de saída do país, tem modelos profissionais disponíveis.",
+      "**Simulador de Pensão de Alimentos** — Calcule um valor indicativo antes da negociação, com base nos critérios usados pelos tribunais.",
+      "**Diretório de profissionais** — Encontre advogados especializados em Direito da Família na sua zona, com contactos verificados."
+    ]},
+
+    { "type": "text", "content": "*Este artigo tem fins meramente informativos e não substitui a consulta de um advogado. Cada caso é único e merece análise jurídica individualizada.*" }
+  ]
+}
